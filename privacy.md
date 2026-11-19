@@ -3,13 +3,13 @@ title: Privacy Policy
 ---
 # Alagos Privacy Policy
 
-**Effective:** November 12, 2026
+**Effective:** November 27, 2026
 
 Alagos is a Discord bot that helps gaming leagues, guilds and alliances run their events, attendance, rosters and rotations. It is run by Jason Lagasse, Indiana, United States ("we", "us").
 
 This policy explains what Alagos keeps about you, why, who can see it, how long it is kept and how to have it removed.
 
-**Contact:** alagos@nestaron.com, or the Alagos support server.
+**Contact:** privacy@alagos.gg, or the Alagos support server.
 
 ## The short version
 
@@ -41,6 +41,8 @@ A **league's records** (its roster, characters, events, sign-ups, attendance, ro
 - your Discord user ID, when you sign up for an event, claim a character, press one of its buttons, or take an action as an officer;
 - your server display name at the moment you sign up, if you have not linked an in-game character (so the sign-up list can show who you are);
 - the IDs and names of the server, and of the channels and roles its officers set up.
+
+**Channels Alagos makes.** Alagos asks for Discord's **Manage Channels** permission so that, when a server's officers ask it to, it can make its own channels (such as #audit-log and #events) with the right permissions. It only ever changes or removes channels it made itself, and keeps a record of which ones those are and who asked for them. It never touches a server's other channels.
 
 **Entered by your league's officers, or by you.**
 
@@ -102,11 +104,11 @@ We do not sell personal information, do not use it for advertising, and do not u
 |---|---|---|---|
 | Discord | The platform Alagos runs on | Everything Alagos posts, and what Discord sends it | United States |
 | Our own server | Runs the bot and its database | All of the above | United States |
-| Proton (Proton AG) | Encrypted off-site copies of the backups; the alagos@nestaron.com inbox | Encrypted backups (Proton cannot read them); emails you send us | Switzerland |
+| Proton (Proton AG) | Encrypted off-site copies of the backups; the privacy@alagos.gg and support@alagos.gg inboxes | Encrypted backups (Proton cannot read them); emails you send us | Switzerland |
 | GitHub | Hosts these policy pages | Visits to the pages | United States |
 | Venmo (PayPal) | Only if you pay us by Venmo | The payment, under PayPal's own privacy policy | United States |
 
-**Paying for a plan.** Subscriptions are bought through Discord, which handles the payment. Alagos receives from Discord which server is subscribed, to which plan, when it started and ends, and the Discord ID of the person who bought it, never any payment details. If you pay us another way (for example by Venmo, part of PayPal), we keep a record of that payment: the name it came from, the amount, the server and the months it covers.
+**Paying for a plan.** Subscriptions are bought through Discord, which handles the payment. Alagos receives from Discord which server is subscribed, to which plan, when it started and ends, and the Discord ID of the person who bought it, never any payment details. A **Premium pass** (a one-time purchase through Discord) is recorded with the Discord ID of the person who bought it and its length; once applied, also the server's Discord ID, who applied it and its dates. We may send the buyer one direct message saying how to apply it. If you pay us another way (for example by Venmo, part of PayPal), we keep a record of that payment: the name it came from, the amount, the server and the months it covers.
 
 We may share information if the law requires it, or to establish or defend a legal claim. If the service is ever transferred to someone else, this policy goes with the data, and we will announce the change before anything about it changes.
 
@@ -126,6 +128,7 @@ Banners are stored on our server and attached to event posts in Discord. Once po
 | Beta codes: which server used one, who entered it, when | Kept as a record of the beta; the person's ID is removed when they ask us to remove their data, and the server's link when the server's data is deleted |
 | Free trials: the server's Discord ID and the trial's dates | Kept, so each server has one free trial; holds no member data |
 | Trial codes: which server used one, who entered it, when | Kept as a record of the trial; the person's ID is removed when they ask us to remove their data |
+| Premium passes: who bought one, its length, the server it was applied to, who applied it, its dates | Kept as a payment record, even after the server's other data is deleted; the people's IDs are removed when they ask us to remove their data |
 | The record of changes (who changed what) | 24 months, then deleted automatically |
 | Anonymous feedback | 30 to 90 days (the server chooses) after officers mark it handled; until then, until it is handled |
 | A server's subscription (plan, dates, who bought it) | While the server uses Alagos; deleted with the server's data |
@@ -148,7 +151,7 @@ Depending on where you live, you may have the right to see what we hold about yo
 
 **See or correct it.** Much of it is visible in `/my-profile` and on your league's posts, and your league's officers can correct roster details. You can also email us for a copy of what Alagos holds about you.
 
-**Remove your own data.** Email alagos@nestaron.com or ask on the support server. We remove your Discord account from the records of **every** server that uses Alagos: your character links, sign-ups and verification links are deleted, and your ID is replaced with "removed" everywhere you took an action. We aim to do this within 30 days. Before acting, we may ask you to confirm through Discord that the account is yours, so that nobody can have someone else's data deleted.
+**Remove your own data.** Email privacy@alagos.gg or ask on the support server. We remove your Discord account from the records of **every** server that uses Alagos: your character links, sign-ups and verification links are deleted, and your ID is replaced with "removed" everywhere you took an action. We aim to do this within 30 days. Before acting, we may ask you to confirm through Discord that the account is yours, so that nobody can have someone else's data deleted.
 
 What a removal does not cover:
 - your in-game character's attendance and history belong to the league that recorded them; ask its officers if you want them removed from its roster;
@@ -181,6 +184,7 @@ Discord requires its users to be at least 13, or older in some countries. Alagos
 When this policy changes, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- November 27, 2026: Premium passes (what is kept about a one-time purchase, and for how long); the contact address is now privacy@alagos.gg; the Manage Channels permission, and the channels Alagos makes when asked.
 - November 12, 2026: in-house games (teams, captains, results) and match check-ins.
 - November 12, 2026: leagues of teams (match results, disputes), and competitive players' in-game IDs and their clan's scrim results.
 - November 12, 2026: championships (entries, results, penalties), incident reports, and Sim Racing drivers' IDs.
@@ -192,4 +196,4 @@ When this policy changes, the date at the top changes, the change is listed belo
 
 ## 14. Contact
 
-Jason Lagasse, Indiana, United States. alagos@nestaron.com
+Jason Lagasse, Indiana, United States. privacy@alagos.gg

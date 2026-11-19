@@ -81,17 +81,37 @@ Roles with a moderation or admin permission, and roles you have given an Alagos 
 
 ## 4. Pick your channels
 
-On the **Channels** tab, the two buttons open forms with a channel picker for each kind of channel. The ones that matter most:
+**The easy way: let Alagos make its channels.** Press **🪄 Make Alagos's channels** on the **Channels** tab (or on the wizard's channel step) and tick the channels you want. Alagos makes an **Alagos** category with them, sets the permissions so nothing can block it, and switches your server to them:
 
-- **Officer Log**: where the bot reports problems and sends officer notices. Set this first.
+| Channel | For | Who sees it |
+|---|---|---|
+| **#audit-log** | problems only an admin or the owner can fix: permissions, channels, roles, your plan | the roles with Alagos's **Admin** permission, and the server owner |
+| **#officer-log** | game and event problems an officer can fix, reports and alerts | **Officer** and **Admin** roles, and the owner |
+| **#events** | event posts and reminders | everyone; only Alagos posts, and members answer with the buttons |
+| **#announcements** | scheduled announcements | everyone; only Alagos posts |
+| **#claim-requests** | members' character claims | Officer and Admin roles, and the owner |
+| **#feedback** | anonymous feedback | Officer and Admin roles, and the owner |
+
+With **two or more games** on, each game can have its own events channel too (for example #wow-mop-events beside #dcdl-events), and each game's settings tab gets its own **Event Post** setting: a new event of that game starts there.
+
+Alagos needs Discord's **Manage Channels** permission for this. If it was added before that was part of its invite, the button shows a **Give Alagos the permission** link that opens Discord's own screen for your server; press **Authorize**, then the button again. Alagos only ever changes channels it made itself. If you change your Officer or Admin roles later, who can see the private channels follows. You can rename the channels or move the category; if one is deleted, Alagos tells you and does not remake it until you press the button again.
+
+**Or pick your own channels.** On the **Channels** tab, the two other buttons open forms with a channel picker for each kind of channel. The ones that matter most:
+
+- **Officer Log**: game and event problems an officer can fix, and reports. Set this first.
+- **Audit Log**: problems only an admin or the owner can fix (permissions, channels, roles, your plan). Keep it to admins. Each log is the other's fallback.
 - **Event Post**: where new events are posted.
 - **Event Reminder**: where reminders go. Without it, reminders go to the event's own channel.
+- **Announcements**: where a new scheduled announcement starts.
 - **Claim Requests**: where members' character claims wait for an officer. Without it, they go to the Officer Log.
 - **Anonymous Feedback**: where members' anonymous feedback arrives. Without it, it goes to the Officer Log.
 - **Feedback Answers**: where public replies to feedback are posted. Pick a channel your members can read; this one has no fallback.
-- **Audit Log**: a running record of what the bot did and who asked it to. Optional.
 
 Make sure the bot can see and post in each channel you pick; if it cannot, the panel says so as soon as you save. Leaving a picker empty clears that channel.
+
+**If Alagos cannot post somewhere.** Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** in every channel it posts in. A private channel, or a channel in a private category, keeps Alagos out until you add it: right-click the channel → **Edit Channel** → **Permissions** → add the **Alagos** role → allow those five → **Save Changes**. If Alagos is ever blocked, your officers' log channel gets one message a day per channel saying which channel, what for and what is missing. **🔍 Check channels** on the Channels tab checks every channel Alagos uses, including your events' own channels, and shows what to fix. Once a channel works again, the warning stops by itself. Or skip the steps: **🪄 Make Alagos's channels** replaces a blocked channel with one Alagos makes.
+
+If Alagos cannot post in your **Audit Log** channel, its notices go to your **Officer Log** instead, with a line saying so. If it cannot post in either, it cannot tell your officers anything, so it **sends the server owner a direct message** with the steps and a **🪄 Make Alagos's channels** button (at most once a day). The owner can switch these off on the Notifications tab of `/my-profile`.
 
 ## 5. Decide who can do what (optional)
 
@@ -169,6 +189,8 @@ Run `/guild-settings modules` and press **Switch on** beside DC Dark Legion. Its
 New servers start on the **Free** plan: up to 5 upcoming one-off events and 3 repeating events at a time. Weekly occurrences of a repeating event do not count. `/tier view` shows your plan and what you are using.
 
 **A free trial of Premium.** If the Alagos team gave you a code, press **🎟️ Redeem a code** on `/tier view` (on the Free plan, for whoever manages settings). Premium is on until the date shown there, and your officers' log channel is told three days before it ends. When it ends, the server goes back to Free and nothing is deleted. Each server can have one free trial.
+
+**A Premium pass.** Sometimes, for example on Black Friday, Premium is sold for 3, 6 or 12 months as a one-time purchase that does not renew. Whoever buys it presses **🎟️ Apply my Premium pass** on `/tier view` in the server it is for (they need to be able to change its settings). Once applied it stays with that server. A second pass starts when the first ends. Your officers' log channel is told a month before it ends and again 3 days before; when it ends, the server goes back to Free and nothing is deleted.
 
 `/tier view` also has **🎫 Get support server token**. Join the Alagos support server, press **Verify your server** on its pinned message and paste the token: you get the role for your plan, and can report bugs, request features and ask for help there. A token works once and lasts 24 hours.
 

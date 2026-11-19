@@ -24,7 +24,7 @@ A scheduled announcement is a message Alagos posts for you: once, or on a repeat
 
 Open **📢 Announcements** from `/guild-settings show` → **Features & limits**, or from the officer panel if your admins added the button. Press **➕ New announcement**:
 
-1. **The message**: a title (optional), the text (up to 2,000 characters; Discord formatting works), the channel to post in, a role to ping (optional), and whether to **delete the previous copy** when it posts the next one, which keeps a channel tidy.
+1. **The message**: a title (optional), the text (up to 2,000 characters; Discord formatting works), the channel to post in, a role to ping (optional), and two options: **delete the previous copy** when it posts the next one, which keeps a channel tidy, and **open a thread under each post** for members to talk about it (Alagos needs **Create Public Threads** in the channel). The channel starts as your server's **Announcements** channel, if you have one.
 2. **🕒 Set when**: the first day, the time, and how it repeats.
 
 Until you set when, it is saved but does not post.

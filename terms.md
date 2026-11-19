@@ -3,13 +3,13 @@ title: Terms of Service
 ---
 # Alagos Terms of Service
 
-**Effective:** November 9, 2026
+**Effective:** November 27, 2026
 
 These terms are an agreement between you and Jason Lagasse, Indiana, United States ("we", "us"), who run Alagos. They apply to anyone who adds Alagos to a Discord server or uses it. By doing either, you accept them. If you do not, do not add or use Alagos.
 
 The [Privacy Policy](privacy.md) explains how we handle personal information and is part of these terms.
 
-**Contact:** alagos@nestaron.com
+**Contact:** support@alagos.gg
 
 ## 1. What Alagos is
 
@@ -63,7 +63,7 @@ You are responsible for your content: you confirm you have the right to use it, 
 
 **Banners and links.** Uploaded banners are posted in Discord, where anyone given an image's link may be able to see it. Do not upload anything you would not want seen outside your league.
 
-**Copyright complaints.** If you believe something posted through Alagos infringes your copyright or other rights, email alagos@nestaron.com with: a description of the work, where the content appears (server and message, or a link), your contact details, and a statement that you believe in good faith the use is not authorised. We will look into it and remove infringing content, and may end access for anyone who infringes repeatedly.
+**Copyright complaints.** If you believe something posted through Alagos infringes your copyright or other rights, email support@alagos.gg with: a description of the work, where the content appears (server and message, or a link), your contact details, and a statement that you believe in good faith the use is not authorised. We will look into it and remove infringing content, and may end access for anyone who infringes repeatedly.
 
 ## 6. Our content
 
@@ -82,6 +82,7 @@ Alagos has a free plan with limits, such as how many events may be scheduled at 
 - **Refunds** are handled by Discord under its refund policy. A refunded subscription ends at once.
 - **Consumers in the EU and UK** have a right to cancel within 14 days under consumer law. Discord's checkout explains how it applies to your purchase.
 - **Price changes:** we announce a change on the Alagos support server at least 30 days before it applies to an existing subscription. A founder price does not change.
+- **Premium passes:** from time to time we sell Premium for a set time (for example 3, 6 or 12 months) as a **one-time purchase** through Discord. A pass **does not renew** and is not a subscription. It belongs to the person who buys it until they apply it to a Discord server where they may change Alagos's settings; once applied it stays with that server and cannot be moved or undone. A pass applied while another is running starts when that one ends. We remind the server a month before its pass ends and again 3 days before; when it ends, the server returns to its own plan and nothing is deleted. Refunds are handled by Discord under its refund policy; a refunded pass ends at once. A pass bought during a sale keeps its full length after the sale ends.
 - **Free trials:** a free trial of Premium ends by itself on the date shown in `/tier view`. No payment details are taken and nothing is charged. Each server can have one; when it ends, the server returns to its own plan, and nothing is deleted.
 - **Paying another way:** if we agree to take payment another way (for example by Venmo), we confirm in writing which plan and which months it covers; refunds of such a payment are by agreement.
 
@@ -110,6 +111,7 @@ To the extent the law allows, we are not liable for indirect or consequential lo
 When these terms change, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. If you keep using Alagos after a change takes effect, you accept the new terms; if you do not accept them, remove Alagos. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- November 27, 2026: Premium passes, one-time purchases that do not renew (section 7); the contact address is now support@alagos.gg.
 - November 9, 2026: free trials of Premium (section 7).
 - November 8, 2026: paid plans (section 7: billing, renewal, cancelling, refunds).
 - October 11, 2026: first published.
@@ -120,4 +122,4 @@ These terms are governed by the laws of the State of Indiana, United States, wit
 
 ## 14. Contact
 
-Jason Lagasse, Indiana, United States. alagos@nestaron.com
+Jason Lagasse, Indiana, United States. support@alagos.gg
