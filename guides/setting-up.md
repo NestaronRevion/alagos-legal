@@ -83,14 +83,12 @@ Roles with a moderation or admin permission, and roles you have given an Alagos 
 
 **The easy way: let Alagos make its channels.** Press **🪄 Make Alagos's channels** on the **Channels** tab (or on the wizard's channel step) and tick the channels you want. Alagos makes an **Alagos** category with them, sets the permissions so nothing can block it, and switches your server to them:
 
-| Channel | For | Who sees it |
-|---|---|---|
-| **#audit-log** | problems only an admin or the owner can fix: permissions, channels, roles, your plan | the roles with Alagos's **Admin** permission, and the server owner |
-| **#officer-log** | game and event problems an officer can fix, reports and alerts | **Officer** and **Admin** roles, and the owner |
-| **#events** | event posts and reminders | everyone; only Alagos posts, and members answer with the buttons |
-| **#announcements** | scheduled announcements | everyone; only Alagos posts |
-| **#claim-requests** | members' character claims | Officer and Admin roles, and the owner |
-| **#feedback** | anonymous feedback | Officer and Admin roles, and the owner |
+- **#audit-log**: problems only an admin or the owner can fix (permissions, channels, roles, your plan). Seen by the roles with Alagos's **Admin** permission, and the server owner.
+- **#officer-log**: game and event problems an officer can fix, reports and alerts. Seen by the **Officer** and **Admin** roles, and the owner.
+- **#events**: event posts and reminders. Everyone can read it; only Alagos posts, and members answer with the buttons.
+- **#announcements**: scheduled announcements. Everyone can read it; only Alagos posts.
+- **#claim-requests**: members' character claims. Seen by the Officer and Admin roles, and the owner.
+- **#feedback**: anonymous feedback. Seen by the Officer and Admin roles, and the owner.
 
 With **two or more games** on, each game can have its own events channel too (for example #wow-mop-events beside #dcdl-events), and each game's settings tab gets its own **Event Post** setting: a new event of that game starts there.
 

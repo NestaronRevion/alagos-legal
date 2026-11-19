@@ -52,6 +52,16 @@ Open **📊 Reports** on the officer panel → **⚡ AKR season** and pick the s
 
 If the result was entered wrongly, **Change result** fixes it, as long as the new result still covers the boxes already given.
 
+## A box given by mistake
+
+For **7 days** after a box is given, it can be taken back. Open the season's report (**📊 Reports** → **Gotham season** or **AKR season**) and press **↶ Remove an award**:
+
+1. Pick the award from the list (only awards from the last 7 days are shown).
+2. Type why it is being removed, for example "Given to the wrong player: it was meant for Raven". A reason is required.
+3. Press **Submit**. The box is removed, the player can be given one again this season, and the reason is kept in the record of changes.
+
+After 7 days an award is locked: it is the record of what people were actually given. Removing needs **Give Red Boxes**.
+
 ## Repairing seasons
 
 Normally nothing needs doing. If something looks wrong:
@@ -59,8 +69,8 @@ Normally nothing needs doing. If something looks wrong:
 - `/gotham-season list` shows each season's dates, events and boxes, and warns about a season with no opening event (its BfG boxes cannot be given until it has one).
 - `/gotham-season link` attaches a season's Battle for Gotham to it.
 - `/gotham-season create` adds a season by hand, from its opening event or a date.
-- `/gotham-season delete` removes a season, but only one with no boxes given: awards are a record of what people received.
-- `/akr-season list` shows the AKR seasons; `/akr-season set-start` sets when season 1 began if the automatic guess is wrong. It cannot be changed once boxes have been given.
+- `/gotham-season delete` removes a season, but only one with no boxes given: awards are a record of what people received. Boxes given in the last 7 days can be removed first (above).
+- `/akr-season list` shows the AKR seasons; `/akr-season set-start` sets when season 1 began if the automatic guess is wrong. It cannot be changed while boxes are recorded; boxes from the last 7 days can be removed first (above), older ones cannot.
 
 ## Red Box history
 
