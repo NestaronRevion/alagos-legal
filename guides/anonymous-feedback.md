@@ -32,7 +32,7 @@ You get a **reference code** such as `F-AB12CD`. **Write it down**: it is the on
 
 ## Who reads it
 
-Most choices go to **all officers**. If it is about an officer, choose one marked **Archon only**: it goes to the league leader's direct messages and nobody else.
+Most choices go to **all officers**. If it is about an officer, choose one marked **Leader only**: it goes to the direct messages of the one leader your server chose, and nobody else.
 
 Your message arrives a few minutes after you send it (up to 15 minutes, on purpose), so the time it arrives does not point to you.
 

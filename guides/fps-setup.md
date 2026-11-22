@@ -22,7 +22,7 @@ The Competitive/PvP (FPS & Esports) module is for shooter and esports clans: Cou
 
 ## 1. Switch it on
 
-Run `/guild-settings modules` and press **Switch on** beside **Competitive/PvP (FPS & Esports)**. Alagos calls your group a **Clan**; rename it with **✏️ What we're called** on the Overview tab (to Team or Org, say).
+Run `/guild-settings modules` and press **Switch on** beside **Competitive/PvP (FPS & Esports)**. Alagos calls your group a **Clan**; rename it with **✏️ What kind of group** on the Overview tab (to Team or Org, say).
 
 ## 2. Players and their games
 

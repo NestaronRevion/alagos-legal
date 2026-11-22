@@ -22,7 +22,7 @@ The Sim Racing module runs championships for any sim: a grid with reserves, resu
 
 ## 1. Switch it on
 
-Run `/guild-settings modules` and press **Switch on** beside **Sim Racing**. Alagos calls your group a **League**; rename it with **✏️ What we're called** on the Overview tab.
+Run `/guild-settings modules` and press **Switch on** beside **Sim Racing**. Alagos calls your group a **League**; rename it with **✏️ What kind of group** on the Overview tab.
 
 ## 2. Drivers
 

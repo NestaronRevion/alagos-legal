@@ -22,7 +22,7 @@ The Final Fantasy XIV module brings Savage, Ultimate and Alliance sign-ups by jo
 
 ## 1. Switch it on
 
-Run `/guild-settings modules` and press **Switch on** beside **Final Fantasy XIV**. Its tab appears in `/guild-settings show`. Alagos calls your group a **Free Company**; rename it with **✏️ What we're called** on the Overview tab (to Static, say).
+Run `/guild-settings modules` and press **Switch on** beside **Final Fantasy XIV**. Its tab appears in `/guild-settings show`. Alagos calls your group a **Free Company**; rename it with **✏️ What kind of group** on the Overview tab (to Static, say).
 
 ## 2. Characters and jobs
 

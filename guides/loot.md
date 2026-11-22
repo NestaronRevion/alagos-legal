@@ -24,16 +24,16 @@ Set pools up under **💰 Loot pools** on the **Features & limits** tab of `/gui
 
 ## Choosing a system
 
-**➕ New pool** asks for a name and a system:
+**➕ New pool** asks for a name and a system. The free ones come first:
 
-- **Traditional DKP**: points for attendance, spent on items.
-- **Zero-Sum DKP**: an item's price is shared out among the others, so the points in the pool never change in total.
-- **EPGP**: effort points (EP) for attendance, gear points (GP) for items; whoever has the highest EP ÷ GP has priority.
-- **Soft reserve**: before the raid, everyone reserves an item; when it drops, those who reserved it roll for it.
-- **Loot council**: members say they want an item and what for; the officers decide, and say why.
-- **Wishlist priority**: everyone keeps a ranked list of the items they want; whoever ranks an item highest gets it first.
+- **Wishlist priority** (free): everyone keeps a ranked list of the items they want; whoever ranks an item highest gets it first.
+- **Loot council** (free): members say they want an item and what for; the officers decide, and say why.
+- **Soft reserve** (free): before the raid, everyone reserves an item; when it drops, those who reserved it roll for it.
+- **Traditional DKP** (requires a Premium subscription): points for attendance, spent on items.
+- **Zero-Sum DKP** (requires a Premium subscription): an item's price is shared out among the others, so the points in the pool never change in total.
+- **EPGP** (requires a Premium subscription): effort points (EP) for attendance, gear points (GP) for items; whoever has the highest EP ÷ GP has priority.
 
-The points systems (the first three) are a paid feature: up to 3 per group on Premium. Soft reserve, loot council and wishlists are **free** and don't count. A group can have up to 10 active pools.
+The points systems are a paid feature: up to 3 per group on Premium. Soft reserve, loot council and wishlists are **free** and don't count. A group can have up to 10 active pools.
 
 ## Points for attendance
 

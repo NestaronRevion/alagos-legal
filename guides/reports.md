@@ -30,13 +30,13 @@ A reports panel posted with the old `/reports` command keeps working, but the co
 - **By event type**: how many events of each type were held, the average turnout, and the best and lowest.
 - **Week by week**: attendances each week as a bar, to see the trend.
 
-Pick the period (7, 30 or 90 days, or all history) and one event type, or every type. Only events whose attendance was saved count, so an event that never records attendance does not make everyone look absent. The free plan looks back 30 days; paid plans see all history and can **📄 Export CSV** of any of the three.
+Pick the period (7, 30 or 90 days, or all history) and one event type, or every type. Only events whose attendance was saved count, so an event that never records attendance does not make everyone look absent. The free plan looks back 30 days; Premium sees all history and can **📄 Export CSV** of any of the three. On Free, the longer periods and **📄 Export CSV (Premium)** are marked, so you can see what Premium adds.
 
 ## Past events
 
 **📜 Past events** lists the events that have ended, newest first, with how many signed up and how many attended. Pick the period and an event type, then **Open an event…** to see its sign-ups as they were (each answer, and on a role-slot event who was in a slot and who was on the bench) and who attended, with who recorded it and when.
 
-It reads Alagos's records, not the channel, so it still works after the event's messages are removed (see **After an event ends** in Running events). The free plan looks back 30 days; paid plans see all history and can **📄 Export CSV** of an event.
+It reads Alagos's records, not the channel, so it still works after the event's messages are removed (see **After an event ends** in Running events). The free plan looks back 30 days; Premium sees all history and can **📄 Export CSV** of an event.
 
 ## Everyday reports
 
