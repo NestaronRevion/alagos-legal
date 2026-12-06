@@ -3,7 +3,7 @@ title: Privacy Policy
 ---
 # Alagos Privacy Policy
 
-**Effective:** December 5, 2026
+**Effective:** December 6, 2026
 
 Alagos is a Discord bot that helps gaming leagues, guilds and alliances run their events, attendance, rosters and rotations. It is run by Jason Lagasse, Indiana, United States ("we", "us").
 
@@ -79,7 +79,7 @@ A **league's records** (its roster, characters, events, sign-ups, attendance, ro
 
 **Beta codes.** If your server joined the Alagos beta with a code, we keep which server used it, the Discord ID of the person who entered it, and when. Codes themselves are stored only as a one-way fingerprint.
 
-**Free trials.** If your server has a free trial of Premium, we keep the server's Discord ID, when the trial started and ends, and whether it came from a code. If it came from a code, we also keep the Discord ID of the person who entered it. Codes themselves are stored only as a one-way fingerprint. Each server can have one free trial, so the record that a server had one is kept even after the server's other data is deleted; it holds nothing about its members.
+**Free trials.** If your server has a free trial of Premium, we keep the server's Discord ID, when the trial started and ends, and how it was given: when Alagos first joined the server, from a code, or by us. If it came from a code, we also keep the Discord ID of the person who entered it. Codes themselves are stored only as a one-way fingerprint. Each server can have one free trial, so the record that a server had one is kept even after the server's other data is deleted; it holds nothing about its members.
 
 **If you email us**, we keep your email and what you write, to answer you.
 
@@ -188,6 +188,7 @@ Discord requires its users to be at least 13, or older in some countries. Alagos
 When this policy changes, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- December 6, 2026: a free trial when Alagos first joins a server (the same trial record as before).
 - December 5, 2026 (a second update that day): joining and leaving: when a member with a claimed character leaves, the date is recorded on their claim and the officers are told; greetings for people who join; suggesting which roster name is whose by comparing names.
 - December 5, 2026: the "Server Members" access (used to check who may set Alagos up from a DM, never stored); the View Audit Log permission (to find who added Alagos, so setup goes to them by DM); the private #alagos-setup channel.
 - November 27, 2026: Premium passes (what is kept about a one-time purchase, and for how long); the contact address is now privacy@alagos.gg; the Manage Channels permission, and the channels Alagos makes when asked.

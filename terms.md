@@ -3,7 +3,7 @@ title: Terms of Service
 ---
 # Alagos Terms of Service
 
-**Effective:** November 27, 2026
+**Effective:** December 6, 2026
 
 These terms are an agreement between you and Jason Lagasse, Indiana, United States ("we", "us"), who run Alagos. They apply to anyone who adds Alagos to a Discord server or uses it. By doing either, you accept them. If you do not, do not add or use Alagos.
 
@@ -83,7 +83,7 @@ Alagos has a free plan with limits, such as how many events may be scheduled at 
 - **Consumers in the EU and UK** have a right to cancel within 14 days under consumer law. Discord's checkout explains how it applies to your purchase.
 - **Price changes:** we announce a change on the Alagos support server at least 30 days before it applies to an existing subscription. A founder price does not change.
 - **Premium passes:** from time to time we sell Premium for a set time (for example 3, 6 or 12 months) as a **one-time purchase** through Discord. A pass **does not renew** and is not a subscription. It belongs to the person who buys it until they apply it to a Discord server where they may change Alagos's settings; once applied it stays with that server and cannot be moved or undone. A pass applied while another is running starts when that one ends. We remind the server a month before its pass ends and again 3 days before; when it ends, the server returns to its own plan and nothing is deleted. Refunds are handled by Discord under its refund policy; a refunded pass ends at once. A pass bought during a sale keeps its full length after the sale ends.
-- **Free trials:** a free trial of Premium ends by itself on the date shown in `/tier view`. No payment details are taken and nothing is charged. Each server can have one; when it ends, the server returns to its own plan, and nothing is deleted.
+- **Free trials:** a server Alagos joins for the first time gets a free trial of Premium (30 days unless the welcome message says otherwise). A free trial ends by itself on the date shown in `/tier view`. No payment details are taken and nothing is charged. Each server can have one; when it ends, the server returns to its own plan, and nothing is deleted.
 - **Paying another way:** if we agree to take payment another way (for example by Venmo), we confirm in writing which plan and which months it covers; refunds of such a payment are by agreement.
 
 ## 8. Availability and changes to Alagos
@@ -111,6 +111,7 @@ To the extent the law allows, we are not liable for indirect or consequential lo
 When these terms change, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. If you keep using Alagos after a change takes effect, you accept the new terms; if you do not accept them, remove Alagos. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- December 6, 2026: a free trial of Premium when Alagos first joins a server (section 7).
 - November 27, 2026: Premium passes, one-time purchases that do not renew (section 7); the contact address is now support@alagos.gg.
 - November 9, 2026: free trials of Premium (section 7).
 - November 8, 2026: paid plans (section 7: billing, renewal, cancelling, refunds).
