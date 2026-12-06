@@ -32,6 +32,7 @@ Alagos can send you a private message (a DM) about things that concern you. Ever
 - **Event moved or cancelled**: when an event you signed up for (Will Attend or Tentative) changes time or is cancelled.
 - **Off the bench**: when you move up from a role's bench into a slot.
 - **Claim decisions**: when an officer approves or denies your character claim.
+- **Problems fixed**: when something you did in Alagos failed and gave you a reference starting with E-, a message once it is fixed, so you know to try again.
 - In a server playing DC Dark Legion, **Train seat** and **Guardian post**: your seat or post, once the officers have marked it assigned in the game. These need a claimed character (they show 🔒 until then).
 
 Press **✏️ Choose notices** to tick the ones you want. A kind marked ⛔ has been switched off for the whole server by its officers.
