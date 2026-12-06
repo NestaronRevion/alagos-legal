@@ -27,7 +27,7 @@ Claiming links your Discord account to your character on the league's roster. An
 ## How to claim
 
 1. Run `/claim`. Only you can see the reply.
-2. Press **Search** and type part of your in-game name (or leave it blank to list everyone).
+2. If a character on the roster has your Discord name, Alagos asks **Is this you?**: pick it from that menu, then press **Request claim**. Otherwise press **Search** and type part of your in-game name (or leave it blank to list everyone).
 3. Pick yourself from the list, then press **Request claim**.
 
 That is it. An officer gets your request and approves or declines it. The bot sends you a direct message with the answer, so keep DMs from server members open if you can.

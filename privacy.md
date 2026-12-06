@@ -3,7 +3,7 @@ title: Privacy Policy
 ---
 # Alagos Privacy Policy
 
-**Effective:** November 27, 2026
+**Effective:** December 5, 2026
 
 Alagos is a Discord bot that helps gaming leagues, guilds and alliances run their events, attendance, rosters and rotations. It is run by Jason Lagasse, Indiana, United States ("we", "us").
 
@@ -36,13 +36,17 @@ A **league's records** (its roster, characters, events, sign-ups, attendance, ro
 
 ## 3. What Alagos keeps
 
-**From Discord.** Alagos uses only Discord's "Guilds" access. It is given the server, its channels and roles, and whatever is sent to it when someone uses one of its commands, buttons or forms. It cannot read messages in your server, and does not ask for access to them. It keeps:
+**From Discord.** Alagos uses Discord's "Guilds" and "Server Members" access. It is given the server, its channels and roles, the server's members (their names and roles), and whatever is sent to it when someone uses one of its commands, buttons or forms. It cannot read messages in your server, and does not ask for access to them. It uses the member list to check what someone may do when they set Alagos up from a DM, and to let them pick a member from a list there; to suggest which roster name is whose, by comparing names (an officer decides); and to notice when someone joins or leaves the server (below). It does not store the list. It keeps:
 
 - your Discord user ID, when you sign up for an event, claim a character, press one of its buttons, or take an action as an officer;
 - your server display name at the moment you sign up, if you have not linked an in-game character (so the sign-up list can show who you are);
 - the IDs and names of the server, and of the channels and roles its officers set up.
 
-**Channels Alagos makes.** Alagos asks for Discord's **Manage Channels** permission so that, when a server's officers ask it to, it can make its own channels (such as #audit-log and #events) with the right permissions. It only ever changes or removes channels it made itself, and keeps a record of which ones those are and who asked for them. It never touches a server's other channels.
+**Channels Alagos makes.** Alagos asks for Discord's **Manage Channels** permission so that, when a server's officers ask it to, it can make its own channels (such as #audit-log and #events) with the right permissions. It only ever changes or removes channels it made itself, and keeps a record of which ones those are and who asked for them. It never touches a server's other channels. One it may make by itself: if the person who added Alagos has their DMs closed, a private **#alagos-setup** channel that only they, the server owner and the server's admins can see, holding the welcome and the setup checklist.
+
+**Who added Alagos.** Alagos asks for Discord's **View Audit Log** permission. When it joins a server, it reads the one entry that records who added it, and sends that person the welcome and the setup checklist by DM instead of posting them where everyone can see. It reads nothing else from the audit log, and keeps nothing from it.
+
+**Joining and leaving.** Alagos is told when someone joins or leaves a server it is in. When a member who has **claimed a character** leaves, it records the date on their claim, so the roster can show it, and tells the server's officers (or, if the server chose it, marks the player inactive). The date is removed if they come back. When someone joins, Alagos may greet them, by DM or in a channel, if the server chose that. For anyone without a claim, nothing about their joining or leaving is kept.
 
 **Entered by your league's officers, or by you.**
 
@@ -184,6 +188,8 @@ Discord requires its users to be at least 13, or older in some countries. Alagos
 When this policy changes, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- December 5, 2026 (a second update that day): joining and leaving: when a member with a claimed character leaves, the date is recorded on their claim and the officers are told; greetings for people who join; suggesting which roster name is whose by comparing names.
+- December 5, 2026: the "Server Members" access (used to check who may set Alagos up from a DM, never stored); the View Audit Log permission (to find who added Alagos, so setup goes to them by DM); the private #alagos-setup channel.
 - November 27, 2026: Premium passes (what is kept about a one-time purchase, and for how long); the contact address is now privacy@alagos.gg; the Manage Channels permission, and the channels Alagos makes when asked.
 - November 12, 2026: in-house games (teams, captains, results) and match check-ins.
 - November 12, 2026: leagues of teams (match results, disputes), and competitive players' in-game IDs and their clan's scrim results.

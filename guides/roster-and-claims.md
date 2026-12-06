@@ -32,7 +32,7 @@ Press **Add** and type the in-game name exactly as the game shows it (and, with 
 
 ## The player editor
 
-**Core**: the name, whether they are active, on leave, their previous leagues and who referred them. In a server with DC Dark Legion it also has power and rank, plus the **Train seats** and **Events** tabs for train seats and the events they can make. With two or more games that have player details, a menu on the Core tab picks which game's details to show.
+**Core**: the name, whether they are active, on leave, their previous leagues and who referred them. In a server with DC Dark Legion it also has power and rank, plus the **Train seats** and **Events** tabs for train seats and the events they can make. Other games (World of Warcraft, SWTOR, Guild Wars 2, Final Fantasy XIV, Sim Racing, Competitive) have more details than fit beside the player's, so they are on a **Character** tab: class, spec, item level and the like for the player's main character. With two or more games that have player details, a menu on the Core tab picks which game's details to show.
 
 - **Active** and **On leave** save the moment you press them.
 - Everything else collects until you press **Review changes**, which shows before and after; **Confirm save** saves it.
@@ -42,6 +42,17 @@ Press **Add** and type the in-game name exactly as the game shows it (and, with 
 **Inactive** is for players who have left: they drop out of attendance lists, rotations and reports but keep their history. Prefer it to deleting.
 
 **On leave** is temporary: rotations and team lists leave the player out until it is cleared. Players can set it themselves in `/my-profile`.
+
+## When a member leaves the server
+
+When a member who has claimed a character leaves your Discord server, the roster shows **🚪 left the server** with the date beside their Discord name, and your **Officer Log** gets a notice with two buttons:
+
+- **Set inactive**: they drop out of attendance lists, rotations and reports, and keep their history.
+- **Keep**: nothing changes, for someone who will be back.
+
+If they rejoin, the date goes and the officers are told again, with **Set active again** if they were set inactive. Their automatic roles come back with them.
+
+On **Guild Settings → Features & limits → 👥 Members** you choose what happens: tell the officers (the default), **set them inactive automatically and tell the officers** (Premium), or do nothing (the roster still shows it). Members who never claimed a character are not on the roster by their Discord account, so nothing is posted about them. Alagos also checks once a day for anyone who left while it was offline; the first check only marks the roster.
 
 ## The Claim tab: who a player is on Discord
 
@@ -58,6 +69,8 @@ Members ask with `/claim`. Each request appears in your **Claim Requests** chann
 The member is told the outcome by direct message (if their DMs are closed, the bot tells you so you can let them know). Only one officer can decide a request; anyone pressing afterwards is told it was already decided. A character that already belongs to someone else cannot be approved for another member: move it from the Claim tab instead.
 
 `/claim-requests` lists the requests still waiting, if the notices have scrolled away -- claims and character requests both.
+
+**🔗 Match members** on the roster lists players nobody has claimed beside a member of your server with the same name, or one or two letters different. Check each pair, then press **Link**: the claim is approved as if they had claimed it and you approved it. When a member uses `/claim`, the player with their name is offered first ("Is this you?").
 
 ## Members' own characters
 

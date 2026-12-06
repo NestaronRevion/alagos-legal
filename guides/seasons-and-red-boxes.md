@@ -22,20 +22,21 @@ The game gives the league a number of Red Boxes to hand out after Gotham and Kry
 
 ## Gotham seasons
 
-A Gotham season is four weeks: a **Battle for Gotham** (BfG) opens it, then three **Ultimate** weeks follow. There are two rounds of boxes each season:
+A Gotham season is four weeks: a **Battle for Gotham** (BfG) opens it, then three **Ultimate** weeks follow. Alagos tracks one round of boxes each season:
 
 - **BfG**: 1 box, for someone who attended that season's Battle for Gotham.
-- **Ultimate**: by the league's placement: 1st place 2 boxes, 2nd place 1, 3rd and 4th none. For anyone who attended an Ultimate that season.
+
+The **Ultimate** now gives the league 10, 8, 6 or 5 Red Boxes by placement, which is not worth sharing out by hand, so Alagos no longer tracks them. The season report still shows who came to each Ultimate, and Ultimate boxes given before are still in the history.
 
 **Seasons open themselves**: confirming attendance on a Battle for Gotham opens a new season. So record the BfG's attendance before awarding its box.
 
 ## Awarding Gotham boxes
 
-Once a Gotham event has started, its post shows **🎁 Award BfG Box** or **🎁 Award UBfG Box**, and **📊 Season report**.
+Once a Battle for Gotham has started, its post shows **🎁 Award BfG Box** and **📊 Season report**. An Ultimate's post shows **📊 Season report** only.
 
-1. Press the award button. For the Ultimate round it first asks the league's **placement**, which sets how many boxes there are.
-2. Pick the player from the list of eligible players. It shows how many are left, for example "1 of 2 awarded · 1 left".
-3. Repeat until the round's boxes are given; the button then says so.
+1. Press **🎁 Award BfG Box**.
+2. Pick the player from the list of eligible players. It shows how many are left, for example "0 of 1 awarded · 1 left".
+3. Once the box is given, the button says so.
 
 A BfG box can only be given from the season's own Battle for Gotham post. **📊 Season report** shows who attended, who has been given a box, and who is still eligible.
 
@@ -74,7 +75,7 @@ Normally nothing needs doing. If something looks wrong:
 
 ## Red Box history
 
-**📊 Reports** → **🎁 Red Box history** shows everyone's boxes, most recent first, for example "S10 B · S9 U" (B for Battle for Gotham, U for Ultimate).
+**📊 Reports** → **🎁 Red Box history** shows everyone's boxes, most recent first, for example "S10 B · S9 U" (B for Battle for Gotham, U for an Ultimate box given before Alagos stopped tracking them).
 {% endraw %}
 
 </div>
