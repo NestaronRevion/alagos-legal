@@ -29,7 +29,7 @@ When Alagos joins your server it **posts nothing where everyone can see**. The p
 **🧙 Start setup** works right there in the DM, or run `/setup` in your server at any time. Either way it takes you through **three quick steps**, privately:
 
 1. **Your timezone**: press **✅ Keep** to keep the one shown, or pick yours.
-2. **Where events are posted**: pick a channel, or press **🪄 Make #events for me**. Members need to be able to see it: events go there with the buttons they press to sign up.
+2. **Where events are posted**: pick a channel, or press **🪄 Make #events for me**. This is your public events channel, where events post and members sign up, so members need to be able to see it. Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** there: right-click the channel, **Edit Channel** → **Permissions**, add the **Alagos Guild / League Management** role and allow those. Alagos can also post events to separate channels, such as a channel for each game you activate (**⚙️ More options**). You can also pick a different channel for any single event when you create or edit it.
 3. **Where Alagos reports problems** (the Audit Log): pick a channel, or press **🪄 Make #audit-log for me**. Alagos posts there only when it cannot do something, such as a missing permission, and says how to fix it. Keep it to admins.
 
 That is all a server needs to schedule events. **All set** then offers **➕ New event**. Each step saves as soon as you finish it, so you can close the wizard and come back with `/setup`: it opens at the first step still to do. The wizard is for **server admins**: a Discord administrator, a role holding Alagos's **Admin** bundle, or anyone with **Manage Server** (who can add bots, and so add Alagos).
@@ -93,7 +93,7 @@ With **two or more games** on, each game can have its own events channel too (fo
 
 Alagos needs Discord's **Manage Channels** permission for this. If it was added before that was part of its invite, the button shows a **Give Alagos the permission** link that opens Discord's own screen for your server; press **Authorize**, then the button again. Alagos only ever changes channels it made itself. If you change your Officer or Admin roles later, who can see the private channels follows. You can rename the channels or move the category; if one is deleted, Alagos tells you: pick another channel on the Channels tab, or have Alagos make it again from /setup.
 
-**If Alagos loses access to one of its channels**, it tells you. To fix it: right-click the channel → **Edit Channel** → **Permissions** → add **Alagos** → allow **View Channel** and **Send Messages** → **Save Changes**.
+**If Alagos loses access to one of its channels**, it tells you. To fix it: right-click the channel → **Edit Channel** → **Permissions** → add the **Alagos Guild / League Management** role → allow **View Channel** and **Send Messages** → **Save Changes**.
 
 **Or pick your own channels.** On the **Channels** tab, the two buttons open forms with a channel picker for each kind of channel. The ones that matter most:
 
