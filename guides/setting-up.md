@@ -24,7 +24,7 @@ Setup is done entirely from Discord. You need to be a server administrator, or h
 
 ## The quick way: three steps
 
-When Alagos joins your server it **posts nothing where everyone can see**. The person who added it gets one message by **DM**: a welcome with the **📋 Setup checklist** under it, which keeps itself up to date as you set things, and **🧙 Start setup**. If Alagos cannot tell who added it, it goes to the server owner. If that person's DMs are closed, Alagos makes a private **#alagos-setup** channel that only they, the owner and your admins can see, and puts it there; delete it once setup is done.
+When Alagos joins your server it **posts nothing where everyone can see**. The person who added it gets one **DM**: a welcome and the **📋 Setup checklist**, which updates as you go, with a **🧙 Start setup** button. If Alagos cannot tell who added it, it goes to the server owner. If that person's DMs are closed, Alagos makes a private **#alagos-setup** channel that only they, the owner and your admins can see, and puts it there; delete it once setup is done.
 
 **🧙 Start setup** works right there in the DM, or run `/setup` in your server at any time. Either way it takes you through **three quick steps**, privately:
 
@@ -38,7 +38,7 @@ That is all a server needs to schedule events. **All set** then offers **➕ New
 
 ## For guilds, squads and teams (optional)
 
-On **All set**, **🛡️ Set up for a guild or team** opens an optional guided part, one screen a step: **your game** (for example DC Dark Legion or World of Warcraft) and its own settings, your **officer roles**, **more channels** (the Officer Log, reminders, claims and feedback), the member and officer **panels**, **what your group is called** and who gets private feedback, and **features and limits**. Skip anything: none of it is needed to schedule events, and the checklist never counts it as unfinished. Until you set an Officer role, server admins run Alagos.
+On **All set**, **⚙️ More options** opens an optional guided part, one screen a step: **your game** (for example DC Dark Legion or World of Warcraft) and its own settings, your **officer roles**, **more channels** (the Officer Log, reminders, claims and feedback), the member and officer **panels**, **what your group is called** and who gets private feedback, and **features and limits**. Skip anything: none of it is needed to schedule events, and the checklist never counts it as unfinished. Until you set an Officer role, server admins run Alagos.
 
 The rest of this guide covers each setting in more detail, tab by tab.
 
