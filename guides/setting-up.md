@@ -24,7 +24,7 @@ Setup is done entirely from Discord. You need to be a server administrator, or h
 
 ## The quick way: three steps
 
-When Alagos joins your server it **posts nothing where everyone can see**. The person who added it gets two messages by **DM**: a welcome with **🧙 Start setup**, and a **📋 Setup checklist** that keeps itself up to date as you set things. If Alagos cannot tell who added it, they go to the server owner. If that person's DMs are closed, Alagos makes a private **#alagos-setup** channel that only they, the owner and your admins can see, and puts them there; delete it once setup is done.
+When Alagos joins your server it **posts nothing where everyone can see**. The person who added it gets one message by **DM**: a welcome with the **📋 Setup checklist** under it, which keeps itself up to date as you set things, and **🧙 Start setup**. If Alagos cannot tell who added it, it goes to the server owner. If that person's DMs are closed, Alagos makes a private **#alagos-setup** channel that only they, the owner and your admins can see, and puts it there; delete it once setup is done.
 
 **🧙 Start setup** works right there in the DM, or run `/setup` in your server at any time. Either way it takes you through **three quick steps**, privately:
 
