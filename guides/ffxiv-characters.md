@@ -18,30 +18,31 @@ description: "Adding your character with its World and jobs, and signing up for 
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 Add your character once. Alagos then signs you up with the right job for the role you press.
 
-## Add your character
+## How it works
+
+- When you press a role, Alagos signs you up as: your main job, if it plays that role; else your second job; else another job you play.
+- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
+
+## How to sign up
 
 1. Open `/my-profile`, then the Final Fantasy XIV tab.
 2. Press **👤 My characters**, then **➕ Add my character**.
 3. Give its **name** and **World**. Item level and an FF Logs link are optional.
 4. Open the character and pick your **main job** and **second job**.
 5. Under **🎭 Jobs I play**, tick **every job you play**.
+6. On a party's post, press the role you'll play: **Tank**, **Pure healer**, **Barrier healer**, **Melee**, **Ranged** or **Caster**.
 
-## Sign up for a party
+## What you'll see and where to get help
 
-Press the role you'll play: **Tank**, **Pure healer**, **Barrier healer**, **Melee**, **Ranged** or **Caster**. Alagos signs you up as:
-
-1. your main job, if it plays that role;
-2. else your second job;
-3. else another job you play.
-
-The post shows your job, like **Wol · Scholar**.
-
-Good to know:
-
+- The post shows your job, like **Wol · Scholar**.
 - In the reply only you see, you can switch job or character.
-- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
+- See [**Signing up for events**](/guides/signing-up/).
+
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

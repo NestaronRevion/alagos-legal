@@ -18,43 +18,30 @@ description: "Switching on Guild Wars 2, squad roles and builds, raid and Fracta
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 Raid and Fractals sign-ups by squad role and build, characters with their profession, World vs World and meta nights, and loot. Finish [**Setting up Alagos**](/guides/setting-up/) first.
 
-## 1. Switch it on
+## How it works
 
-Run `/guild-settings modules` and press **Switch on** beside **Guild Wars 2**. Its tab appears in `/guild-settings show`.
+- Members add their own characters, with: the name and **profession**; the **build** they play: the core profession or an elite specialization (the menu shows only that profession's); a second build; their **account name** (Name.1234); a logs link (dps.report or Wingman). Officers can add or fix anyone's.
+- A squad signs up by what each player brings: **Tank**, **Healer**, **Support** (boons such as Quickness and Alacrity) or **DPS**.
+- In Guild Wars 2 any build can fill these, depending on its gear. So a member presses the role they're playing tonight and keeps their build. A Herald can be Support one night and Healer the next.
+- Templates: **Raid night (10)** and **Guardian's Glade (10)**: 1 tank, 2 healers, 2 support, 5 DPS. **Start from** also offers a squad with no tank. **Fractals (5)**: 1 healer, 1 support, 3 DPS. **World vs World night**, **Meta train** and **Guild missions**: no fixed slots. **Start from** also offers a World vs World squad of 50.
+- You can change the slots on any event to fit your squad's plan.
 
-## 2. Characters
+## How to set it up
 
-Members add their own characters, with:
+1. Run `/guild-settings modules` and press **Switch on** beside **Guild Wars 2**. Its tab appears in `/guild-settings show`.
+2. Press **New event** and pick a template by name.
+3. Coming from Raid-Helper? **📥 Import from Raid-Helper** on the **Features & limits** tab brings in Raid-Helper's Guild Wars 2 events.
 
-- the name and **profession**;
-- the **build** they play: the core profession or an elite specialization (the menu shows only that profession's);
-- a second build;
-- their **account name** (Name.1234);
-- a logs link (dps.report or Wingman).
+## What you'll see and where to get help
 
-Officers can add or fix anyone's.
+- Imported sign-ups come in with the role pressed and the build.
+- See [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/role-slots/) and [**Loot systems and points**](/guides/loot/). Members read [**Your Guild Wars 2 characters and squad sign-ups**](/guides/gw2-characters/).
 
-## 3. Squad roles
-
-A squad signs up by what each player brings: **Tank**, **Healer**, **Support** (boons such as Quickness and Alacrity) or **DPS**.
-
-In Guild Wars 2 any build can fill these, depending on its gear. So a member presses the role they're playing tonight and keeps their build. A Herald can be Support one night and Healer the next.
-
-## 4. Templates
-
-Press **New event** and pick one by name:
-
-- **Raid night (10)** and **Guardian's Glade (10)**: 1 tank, 2 healers, 2 support, 5 DPS. **Start from** also offers a squad with no tank.
-- **Fractals (5)**: 1 healer, 1 support, 3 DPS.
-- **World vs World night**, **Meta train** and **Guild missions**: no fixed slots. **Start from** also offers a World vs World squad of 50.
-
-You can change the slots on any event to fit your squad's plan.
-
-## 5. Coming from Raid-Helper
-
-**📥 Import from Raid-Helper** on the **Features & limits** tab brings in Raid-Helper's Guild Wars 2 events. Each sign-up comes in with the role pressed and the build.
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

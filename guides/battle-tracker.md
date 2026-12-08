@@ -18,75 +18,47 @@ description: "Track City Hall in a Gotham match, correct the times and read the 
 <div class="wrap" markdown="1">
 
 {% raw %}
-The battle tracker counts how long each side has held City Hall in an Ultimate or Battle for Gotham match, so you can see if you're ahead and by how much.
+## What it does
 
-- It's part of **Premium**.
+The battle tracker counts how long each side has held City Hall in an Ultimate or Battle for Gotham match, so you can see if you're ahead and by how much. It's part of **Premium**.
+
+## How it works
+
 - Pressing its buttons needs **Operate the battle tracker** (officers by default).
+- Only one match runs at a time. Press **⏹ MATCH END** when you're done, or the next match's panel won't post.
+- Only the side that doesn't hold City Hall is lit. Two presses of the same button within a few seconds count once.
+- **The 40:00 finish:** the side that holds City Hall for 40:00 in total wins. The tracker stops the clock at that moment and shows the result.
+- **🔮 The forecast:** once either side has 20:00 of hold time, the panel plays the rest of the match forward from this match's holds. **At this pace**: each side's average hold. **Cautiously**: their longest hold every time, against our shortest. If even our best against their worst would lose, the panel says so. Nothing is posted.
+- **🏁 They can't win:** when our lead is bigger than the time left in the match, even holding City Hall to the end, they can't catch us. In a Battle for Gotham, "time left" means what their clock can still gain at its Nexus speed.
+- **The Nexus (Battle for Gotham):** each league has a Nexus, which opens 20 minutes into the match. As it's damaged, that league's City Hall time builds more slowly: **75%** below 12,000 HP, **50%** below 6,000, **stopped** once destroyed, until it's healed back to 10,000 (then 75% again). The game shows the speed when you hold City Hall or click the Nexus. Ultimate matches have no Nexus.
+- Each side's City Hall time counts at its own Nexus speed from the moment it was pressed. The totals, the cycles, the 40:00 finish (a slowed clock gets there later), the forecast and **They can't win** all use it.
 
-## Getting a panel
+## How to use it
+
+### Getting a panel
 
 - **Automatically**: set **Battle Tracker** (and **Battle Call-outs** for capture lines) in `/guild-settings show` → **DC Dark Legion** → **✏️ Edit channels**. The panel posts when a Gotham event starts. The clock starts itself when staging ends, 10 minutes later.
 - **By hand**: run `/battle-tracker panel` with the event type, and the opponent and your server if you like. Mark it **test** for a practice run.
 
-Only one match runs at a time. Press **⏹ MATCH END** when you're done, or the next match's panel won't post. `/battle-tracker opponent` sets the opponent's name during a match.
+`/battle-tracker opponent` sets the opponent's name during a match.
 
-## During the match
+### During the match
 
 - **🟢 WE TOOK CH**: your league took City Hall.
 - **🔴 THEY TOOK CH**: the enemy took it.
 - **⏱ MISSED**: a hold you didn't see clearly. It's left out of the averages.
 - **↶ UNDO**: takes back the last press, whoever made it.
 - **▶ MATCH START**: starts the clock, if it didn't start itself.
+- **⏹ MATCH END**: closes the match.
 
-Only the side that doesn't hold City Hall is lit. Two presses of the same button within a few seconds count once.
-
-The panel shows who holds City Hall and for how long, both totals, how far ahead or behind you are, and what each side still needs. It redraws every minute while the match runs.
-
-**Call-outs**: each capture is posted as one short line for relaying into in-game chat, in the call-outs channel (or the tracker channel).
-
-### 🔮 The forecast
-
-Once either side has 20:00 of hold time, the panel plays the rest of the match forward from this match's holds:
-
-- **At this pace**: each side's average hold.
-- **Cautiously**: their longest hold every time, against our shortest.
-
-When even the cautious forecast has us reaching 40:00 first, or ahead when the clock runs out, the tracker posts **ON FORM, THEY WON'T CATCH US** in the call-out channel. If that changes, it posts **NO LONGER SAFE ON FORM**.
-
-If even our best against their worst would lose, the panel says so. Nothing is posted.
-
-📊 SUMMARY records from when, in match time, each forecast had us winning.
-
-### 🏁 They can't win
-
-When our lead is bigger than the time left in the match, the tracker posts it in the same channel, once. Even holding City Hall to the end, they can't catch us. In a Battle for Gotham, "time left" means what their clock can still gain at its Nexus speed.
-
-If an UNDO or a correction makes it untrue, it's posted again once it's true again.
-
-## The Nexus (Battle for Gotham)
-
-Each league has a Nexus, which opens 20 minutes into the match. As it's damaged, that league's City Hall time builds more slowly:
-
-- **75%** below 12,000 HP
-- **50%** below 6,000
-- **stopped** once destroyed, until it's healed back to 10,000 (then 75% again)
-
-The game shows the speed when you hold City Hall or click the Nexus. Ultimate matches have no Nexus.
+### Nexus speed
 
 From 20:00 the panel has two rows under **🏰 Nexus speed**: **🟢** for your Nexus and **🔴** for the rival league's (the one with a real chance of winning). Each has **100% / 75% / 50% / 0%**.
 
-- Press the speed the game shows whenever it changes, healing included. The tracker can't see healing.
-- The speed already recorded is greyed out. **↶ UNDO** takes a press back.
+1. Press the speed the game shows whenever it changes, healing included. The tracker can't see healing.
+2. The speed already recorded is greyed out. **↶ UNDO** takes a press back.
 
-Each side's City Hall time then counts at its own speed from the moment it was pressed. The totals, the cycles, the 40:00 finish (a slowed clock gets there later), the forecast and **They can't win** all use it.
-
-The panel shows each side's speed and the cycle detail lists every change. **THEIR NEXUS IS DOWN** / **OUR NEXUS IS DOWN** (and when one comes back) is posted in the call-outs channel.
-
-## The 40:00 finish
-
-The side that holds City Hall for 40:00 in total wins. The tracker stops the clock at that moment and shows the result. Press **⏹ MATCH END** to close the match.
-
-## Correcting the times
+### Correcting the times
 
 Knocked out of the game and missed captures?
 
@@ -96,17 +68,19 @@ Knocked out of the game and missed captures?
 
 **↶ UNDO** takes a correction back too. A correction counts in the cycle it was entered in, marked ✏️ in the cycle detail, so the cycles add up to the corrected total.
 
-## The summary
+## What you'll see and where to get help
 
-**📊 SUMMARY** shows, only to you:
+- The panel shows who holds City Hall and for how long, both totals, how far ahead or behind you are, and what each side still needs. It redraws every minute while the match runs. It also shows each side's Nexus speed.
+- **Call-outs**: each capture is posted as one short line for relaying into in-game chat, in the call-outs channel (or the tracker channel).
+- When even the cautious forecast has us reaching 40:00 first, or ahead when the clock runs out, the tracker posts **ON FORM, THEY WON'T CATCH US** in the call-out channel. If that changes, it posts **NO LONGER SAFE ON FORM**.
+- **They can't win** is posted in the same channel, once. If an UNDO or a correction makes it untrue, it's posted again once it's true again.
+- **THEIR NEXUS IS DOWN** / **OUR NEXUS IS DOWN** (and when one comes back) is posted in the call-outs channel.
+- **📊 SUMMARY** shows, only to you: both totals; the number of complete cycles (one capture each way; when the match ends, the last cycle counts even if one side held City Hall to the end); the average gain per cycle; each side's average hold; the best and worst cycle; and from when, in match time, each forecast had us winning.
+- **📋 CYCLE DETAIL** lists every cycle: each side's time in it and its net. Then the running totals after it (**US TOT**, **THEM TOT**) and the **GAP** between them, so you see how the match stood after every cycle. It lists every Nexus speed change. When the match ends, the cycle detail is posted in the call-outs channel.
 
-- both totals
-- the number of complete cycles (one capture each way; when the match ends, the last cycle counts even if one side held City Hall to the end)
-- the average gain per cycle
-- each side's average hold
-- the best and worst cycle
+See [**DC Dark Legion setup**](/guides/dcdl-setup/) for the channels.
 
-**📋 CYCLE DETAIL** lists every cycle: each side's time in it and its net. Then the running totals after it (**US TOT**, **THEM TOT**) and the **GAP** between them, so you see how the match stood after every cycle. When the match ends, the cycle detail is posted in the call-outs channel.
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

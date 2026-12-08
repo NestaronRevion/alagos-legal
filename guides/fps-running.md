@@ -18,74 +18,77 @@ description: "Fixtures, entering or correcting a result, settling disputes, and 
 <div class="wrap" markdown="1">
 
 {% raw %}
-Running a league of teams week to week, once an admin has set it up (see [**Competitive/PvP setup**](/guides/fps-setup/)).
+## What it does
 
-## Fixtures
+Running a league of teams week to week, once an admin has set it up (see [**Competitive/PvP setup**](/guides/fps-setup/)): fixtures, results, disputes, playoffs, battle royale, in-house games and scrims.
+
+## How it works
+
+- Captains report their own results, and the other team confirms. You don't need to do anything. An officer's result counts at once.
+- A disputed result goes to your stewards' channel as a card with its own thread. It doesn't count until it's settled.
+- **Playoffs:** top seeds get a bye when the number of teams isn't 4, 8, 16 or 32. Each next match is made as soon as both teams are known. Captains report bracket results the same way. Playoff matches never change the league table.
+- **Check-in:** from 30 minutes before, each team presses **🟢 Check in**. The match line shows who has.
+- A championship with **Rounds** of three, four or six games is a battle royale series.
+- In-house **Balanced by rank** and **📈 Ladder** are Premium.
+
+## How to run it
+
+### Fixtures
 
 In the championship, **🗓️ Fixtures** shows one week at a time. Pick a match to open it.
 
 - **Make the fixture list** pairs every team with every other, once or home and away, a week apart from the date you give.
 - **Add a match** adds one by hand (a replay, a playoff).
 
-## Results
-
-Captains report their own results, and the other team confirms. You don't need to do anything.
-
-To enter or fix one yourself:
+### Entering or fixing a result
 
 1. Open the match.
 2. Press **✏️ Enter the result** (or **Correct the result**).
 3. Type the maps with the home team's score first, or the series score, or pick which team forfeited.
 
-An officer's result counts at once.
+### Settling a dispute
 
-## Disputes
-
-A disputed result goes to your stewards' channel as a card with its own thread. It doesn't count until it's settled. On the card:
+On the card:
 
 - **✏️ Set the result**: type the right result. It counts, and both teams are told.
 - **✅ Keep the reported result**: the result stands.
 - **⚖️ Give a penalty**: a points deduction or a warning, with a reason.
 
-## Playoffs and cups
+### Playoffs and cups
 
 **🏆 Playoffs** in the championship makes a single-elimination bracket.
 
 1. Seed it: **Seed from the table** takes the top teams in order. **Seed by hand** lists teams in seed order, for a cup with no league.
 2. Choose each round's length, the final's, and whether there's a match for third place.
 
-Good to know:
-
-- Top seeds get a bye when the number of teams isn't 4, 8, 16 or 32.
-- Each next match is made as soon as both teams are known.
-- Captains report bracket results the same way.
-- Playoff matches never change the league table.
-
-## Match times and check-in
+### Match times
 
 - A captain sets the agreed time with **🕒 Set match time** on the standings post. The other team is told. You can also set it from a match's screen.
-- From 30 minutes before, each team presses **🟢 Check in**. The match line shows who has.
 - A team didn't show? Enter the result as a forfeit.
 
-## Battle royale
-
-A championship with **Rounds** of three, four or six games is a battle royale series.
+### Battle royale
 
 1. Choose the **Battle royale** points: 12, 9, 7 … for placing, and a point a kill.
 2. Type each game's placings with each team's kills: "Alpha 7k".
 
-## In-house games
+### In-house games
 
 1. On an in-house's post, press **🎲 Make teams**. It splits the players in the slots into two teams:
    - **Captains pick**: two captains pick in turn on a message in the channel (A, B, B, A …).
    - **Balanced by rank**: uses each player's rank for the game you choose (Premium).
 2. After the game, **🏁 Result** records who won.
 
-**📈 Ladder** shows everyone's wins and losses (Premium).
+### Scrims
 
-## Scrims
+After a scrim or match against another clan, **🏁 Result** on its post records the opponent and the maps, your score first.
 
-After a scrim or match against another clan, **🏁 Result** on its post records the opponent and the maps, your score first. **📊 Our record** shows how the clan is doing.
+## What you'll see and where to get help
+
+- **📊 Our record** shows how the clan is doing.
+- **📈 Ladder** shows everyone's in-house wins and losses (Premium).
+- See [**Playing in a league**](/guides/fps-league/) for what players see.
+
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

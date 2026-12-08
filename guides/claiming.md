@@ -18,11 +18,19 @@ description: "Link your Discord account to your name on the league roster."
 <div class="wrap" markdown="1">
 
 {% raw %}
-Claiming links your Discord account to your character on the league's roster. An officer approves it once. After that:
+## What it does
 
-- sign-up lists show your in-game name, not your Discord name;
-- when you sign up, you're already ticked when officers record attendance;
-- you can use `/my-profile` to set your preferences and go on leave.
+Claiming links your Discord account to your character on the league's roster. An officer approves it once. After that sign-up lists show your in-game name, and you can use `/my-profile`.
+
+## How it works
+
+- Once claimed, sign-up lists show your in-game name, not your Discord name.
+- When you sign up, you're already ticked when officers record attendance.
+- You can use `/my-profile` to set your preferences and go on leave.
+- You can only claim a name that's already on the roster.
+- A character can be linked to one Discord account.
+- You can have up to 3 requests waiting at once. You can't ask twice for the same character.
+- If you sign up for an event before claiming, Alagos may remind you to claim. At most once a week, and your officers can turn it off.
 
 ## How to claim
 
@@ -31,21 +39,18 @@ Claiming links your Discord account to your character on the league's roster. An
 3. Otherwise, press **Search** and type part of your in-game name. Leave it blank to list everyone.
 4. Pick yourself from the list, then press **Request claim**.
 
+Play more than one character on the roster? Claim each one. `/my-profile` then asks which one to show.
+
+## What you'll see and where to get help
+
 An officer approves or declines it. Alagos DMs you the answer, so keep DMs from server members open if you can.
 
-## If you're not in the list
+- **Not in the list?** If your name is missing or spelled differently, ask an officer to add or fix it. Then search again.
+- **Someone else has claimed it?** If yours is linked to someone else by mistake, ask an officer. They can move the link from the roster.
 
-You can only claim a name that's already on the roster. If yours is missing or spelled differently, ask an officer to add or fix it. Then search again.
+Next: [**Signing up for events**](/guides/signing-up/) and [**Your profile and notifications**](/guides/my-profile/).
 
-## If someone else has claimed it
-
-A character can be linked to one Discord account. If yours is linked to someone else by mistake, ask an officer. They can move the link from the roster.
-
-## Good to know
-
-- You can have up to 3 requests waiting at once. You can't ask twice for the same character.
-- If you sign up for an event before claiming, Alagos may remind you to claim. At most once a week, and your officers can turn it off.
-- Play more than one character on the roster? Claim each one. `/my-profile` then asks which one to show.
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

@@ -18,33 +18,31 @@ description: "Adding your characters with their server and Discipline, and signi
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 Add your characters once. Alagos then signs you up with the right one.
 
-## Add your character
+## How it works
+
+- Your first character is your **main**. Add alts the same way.
+- When you press a role, Alagos picks your Discipline for it: your main Discipline; else your off-Discipline; else your style's other one. It checks your main character first, then your alts.
+- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
+
+## How to sign up
 
 1. Open `/my-profile`, then the SWTOR tab.
 2. Press **👤 My characters**, then **➕ Add my character**.
 3. Give its **name**, **server** and **Combat Style** (Sentinel, Marauder, Sorcerer…). Item rating and a logs link are optional.
-4. Open the character and pick your **Discipline**, and an **off-Discipline** if you play one. The menus show only your style's three.
+4. Open the character and pick your **Discipline**, and an **off-Discipline** if you play one. The menus show only your style's three. **✏️ Edit** holds a build link or a note for your officers.
+5. On an Operation's post, press the role you want, such as **Healer**.
 
-Your first character is your **main**. Add alts the same way.
+## What you'll see and where to get help
 
-**✏️ Edit** holds a build link or a note for your officers.
-
-## Sign up for an Operation
-
-Press the role you want, such as **Healer**. Alagos picks your Discipline for it:
-
-1. your main Discipline;
-2. else your off-Discipline;
-3. else your style's other one.
-
-It checks your main character first, then your alts. The post shows it, like **Kallig · Corruption Sorcerer**.
-
-Good to know:
-
+- The post shows your Discipline, like **Kallig · Corruption Sorcerer**.
 - In the reply only you see, you can switch Discipline or character.
-- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
+- See [**Signing up for events**](/guides/signing-up/).
+
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

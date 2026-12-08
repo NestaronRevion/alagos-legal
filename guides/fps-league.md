@@ -18,40 +18,42 @@ description: "Your team, reporting and confirming results, disputes, and the tab
 <div class="wrap" markdown="1">
 
 {% raw %}
-How results work in a league run with Alagos.
+## What it does
 
-## Your team
+How results work in a league run with Alagos: your team, reporting and confirming results, disputes, and the table.
 
-Officers add teams. Or, when entries are open:
+## How it works
+
+- Officers add teams, or you enter one when entries are open.
+- The **captain** reports a result; the other team's captain gets a direct message asking them to confirm.
+- No confirmation and no dispute? The result counts by itself after 24 hours, unless your league changed it.
+- A disputed result never counts until the stewards decide.
+
+## How to play
+
+### Entering a team
 
 1. Press **📝 Enter a team** on the standings post.
 2. Name your team and your teammates. You're the captain.
 3. An officer approves it.
 
-## Reporting a result
-
-After a match, the **captain** presses **📋 Report a result** on the standings post. Type the maps with your score first ("Haven 13-9"), or just the series score ("2-1"). If the other team didn't show, choose that instead.
-
-The other team's captain gets a direct message asking them to confirm.
-
-## Match time and check-in
+### Match time and check-in
 
 - Your captain agrees a time with the other team and presses **🕒 Set match time** on the standings post.
 - From 30 minutes before, any player on your team presses **🟢 Check in**.
 
-## Confirming or disputing
+### Reporting a result
+
+After a match, the **captain** presses **📋 Report a result** on the standings post. Type the maps with your score first ("Haven 13-9"), or just the series score ("2-1"). If the other team didn't show, choose that instead.
+
+### Confirming or disputing
 
 Any player on the other team presses **✅ Confirm a result** on the standings post, then:
 
 - **Confirm**: it counts in the table.
 - **Dispute**: if it's wrong. Say what's wrong and add a link to a screenshot or clip. The stewards decide, and both teams get the decision by direct message.
 
-Good to know:
-
-- No confirmation and no dispute? The result counts by itself after 24 hours, unless your league changed it.
-- A disputed result never counts until the stewards decide.
-
-## The table
+## What you'll see and where to get help
 
 The standings post shows each team's points, wins, draws and losses, maps and recent form. It also shows the week's matches:
 
@@ -60,6 +62,8 @@ The standings post shows each team's points, wins, draws and losses, maps and re
 - ⚠️ disputed
 
 **🗓️ Fixtures** shows every week.
+
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

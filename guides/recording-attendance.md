@@ -18,21 +18,29 @@ description: "Ticking who came, finding names fast, and saving."
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 Signing up isn't attending. A player only gets credit once an officer confirms they were there. Every report, rotation and Red Box uses that confirmed list.
 
-You need the **Record attendance** permission. Officers have it by default.
+## How it works
 
-## Opening the panel
+- You need the **Record attendance** permission. Officers have it by default.
+- The panel is private to you. At the top it shows who you've ticked, and who **signed up but isn't ticked yet**. Players who signed up as Will Attend and have claimed their character start out ticked.
+- Nothing is saved until you press **✅ Finish & Save**. The saved list is exactly what's ticked. Anyone unticked loses credit for that event.
+- Pressing Finish & Save twice, or on an old panel, is safe. The second press changes nothing.
+- Officers can change attendance for 7 days after an event, by default. To change that, set **Attendance Edit Window** on the **Features & limits** tab of `/guild-settings show`. 0 means no limit.
+- A panel left open and never saved is cleared after a week. Nothing in it was saved.
 
-Any of these opens it:
+## How to record attendance
 
-- Press **📋 Attendance** on the "has started" message Alagos posts when an event starts.
-- Press **📋 Attendance** under the event's post.
-- Run `/attendance-start` and pick the event.
+1. Open the panel. Any of these opens it:
+   - Press **📋 Attendance** on the "has started" message Alagos posts when an event starts.
+   - Press **📋 Attendance** under the event's post.
+   - Run `/attendance-start` and pick the event.
+2. Tick who came (below).
+3. Press **✅ Finish & Save**. **Cancel** closes the panel and saves nothing.
 
-The panel is private to you. At the top it shows who you've ticked, and who **signed up but isn't ticked yet**. Players who signed up as Will Attend and have claimed their character start out ticked.
-
-## Ticking names
+### Ticking names
 
 **Name ranges.** Buttons like `A–Ch · 12/41` each open checkboxes for part of the alphabet. Tick everyone who came and submit. What's checked when you submit becomes that range's ticks, so you can untick people there too.
 
@@ -48,26 +56,20 @@ The panel is private to you. At the top it shows who you've ticked, and who **si
 - **Untick all**: start again. It asks first.
 - **📄 Import CSV** (premium plans): upload a file with a `name` column, or one name per line. Exact matches are ticked; near ones are listed for Find by name.
 
-## Saving
-
-Nothing is saved until you press **✅ Finish & Save**.
-
-- The saved list is exactly what's ticked. Anyone unticked loses credit for that event.
-- **Cancel** closes the panel and saves nothing.
-- Pressing Finish & Save twice, or on an old panel, is safe. The second press changes nothing.
-
-## Fixing it later
+### Fixing it later
 
 Open the panel again from the event, correct it and save.
 
-Officers can change attendance for 7 days after an event, by default. To change that, set **Attendance Edit Window** on the **Features & limits** tab of `/guild-settings show`. 0 means no limit.
+## What you'll see and where to get help
 
-A panel left open and never saved is cleared after a week. Nothing in it was saved.
+The saved list is the event's attendance. It shows in [**Reports**](/guides/reports/), and counts towards rotations and Red Boxes.
+
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/running-events/"><span>◀ Before</span>Running events</a><a class="next" href="/guides/roster-and-claims/"><span>Next ▶</span>The roster and claims</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/event-banners/"><span>◀ Before</span>Event banners</a><a class="next" href="/guides/roster-and-claims/"><span>Next ▶</span>The roster and player editor</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

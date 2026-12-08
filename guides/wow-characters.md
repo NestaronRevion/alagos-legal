@@ -18,39 +18,35 @@ description: "Adding your main and alts with realm, class and specs, and signing
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 Add your characters once. Alagos then signs you up with the right one.
 
-## Add your character
+## How it works
+
+- Your first character is your **main**. Add alts the same way, up to 10.
+- The spec menus only show your class's specs. If you change class, a spec that no longer fits is cleared.
+- When you press a role, Alagos picks your spec for it: your main spec, if it plays that role; else your off-spec; else another spec of your class. It checks your main character first, then your alts.
+- Your off-spec's role is your **second choice**. It's used if your role is full and that one has room.
+- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
+
+## How to sign up
 
 1. Open `/my-profile`, then the WoW tab.
 2. Press **👤 My characters**, then **➕ Add my character**.
-3. Give its **name** and **realm** (as in the game) and its **class**.
-4. If you like, add its **item level** and a **logs link** (Warcraft Logs).
+3. Give its **name** and **realm** (as in the game) and its **class**. If you like, add its **item level** and a **logs link** (Warcraft Logs).
+4. Open the character in **👤 My characters**. Pick your **main spec**, and your **off-spec** if you play one.
+5. Want officers to see your build? Press **✏️ Edit** and paste your talent string or a build link (Wowhead, Raidbots).
+6. On a raid's post, press the role you want, such as **Healer**.
 
-Your first character is your **main**. Add alts the same way, up to 10.
+## What you'll see and where to get help
 
-## Choose your specs
-
-Open the character in **👤 My characters**. Pick your **main spec**, and your **off-spec** if you play one. The menus only show your class's specs. If you change class, a spec that no longer fits is cleared.
-
-Want officers to see your build? Press **✏️ Edit** and paste your talent string or a build link (Wowhead, Raidbots).
-
-## Sign up for a raid
-
-Press the role you want, such as **Healer**. Alagos picks your spec for it:
-
-1. your main spec, if it plays that role;
-2. else your off-spec;
-3. else another spec of your class.
-
-It checks your main character first, then your alts. The post shows your spec, like **Nestaron · Holy Paladin**.
-
-Good to know:
-
+- The post shows your spec, like **Nestaron · Holy Paladin**.
 - In the reply only you see, you can **switch spec** or **character**.
-- Your off-spec's role is your **second choice**. It's used if your role is full and that one has room.
-- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
 - If none of your characters can play the role, Alagos says so. Press another role, or add a character that can.
+- See [**Signing up for events**](/guides/signing-up/).
+
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

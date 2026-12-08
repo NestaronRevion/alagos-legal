@@ -18,32 +18,44 @@ description: "A form people fill in to join, a card and thread for each applicat
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 People who want to join apply through Alagos. Each application is posted for your officers with its own thread. Approving gives them their roles and puts them on the roster.
 
-## 1. Set up a form
+## How it works
+
+- Pressing **🧾 Apply** opens Discord's own forms: the character first, specs from a menu, then the questions, five at a time. Nothing is sent until the last page.
+- Each person can have one application waiting at a time.
+- Your game adds its own questions first. In World of Warcraft: the character's name, realm, class, specs, item level, logs link and talent build, then raid experience and when they can raid.
+- Roles with moderation or admin permissions, or an Alagos permission, are refused as approval roles.
+- Only one officer decides. A second press is told it was already decided.
+- Deciding needs **Review applications**, which is in the Officer bundle. You can give it to a recruitment role in `/guild-settings permissions`.
+- Premium adds:
+  - Up to 15 of your own questions (3 on Free), several forms (Raider and Social, say), and your own line on the Apply post.
+  - **Voting**: officers vote for, against or abstain on the card, and the tally shows. Votes never decide by themselves.
+  - **🔍 Recruiting for…**: when you need a tank, see the tanks you benched, newest first. **Reopen** one for a new decision.
+  - **📤 Export** your applications as a spreadsheet file.
+- Applications are deleted 180 days after they're decided. Benched ones after 365.
+
+## How to set it up
+
+### Making a form
 
 1. Open `/guild-settings show` and go to the **Panels** tab.
 2. Press **📝 Applications**, then **➕ New form**.
 3. Fill in the form's parts:
+   - **✏️ Settings**: its name, the channel applications go to (an officer channel), and whether you're taking applications. Also how many days someone waits to apply again after a Deny (7 by default, 0 for no wait), and whether a Deny shows them your reason.
+   - **❓ Questions**: your own questions, one a line. End a line with **(optional)** if it can be left blank.
+   - **The roles an approval gives**: pick them in the menu.
 
-- **✏️ Settings**: its name, the channel applications go to (an officer channel), and whether you're taking applications. Also how many days someone waits to apply again after a Deny (7 by default, 0 for no wait), and whether a Deny shows them your reason.
-- **❓ Questions**: your own questions, one a line. End a line with **(optional)** if it can be left blank. Your game adds its own questions first. In World of Warcraft: the character's name, realm, class, specs, item level, logs link and talent build, then raid experience and when they can raid.
-- **The roles an approval gives**: pick them in the menu. Roles with moderation or admin permissions, or an Alagos permission, are refused.
-
-## 2. Put the Apply button out
+### Putting the Apply button out
 
 Either:
 
 - Press **📌 Post the Apply button** to post it in a channel people can see.
 - Or add **📝 Apply to join** as a step of your **👋 Welcome flow**, so newcomers can apply as they arrive.
 
-## 3. Applying
-
-Pressing **🧾 Apply** opens Discord's own forms: the character first, specs from a menu, then the questions, five at a time.
-
-Nothing is sent until the last page. Each person can have one application waiting at a time.
-
-## 4. Deciding
+### Deciding
 
 Each application is posted in your channel as a card, with a thread under it for officers. On the card:
 
@@ -52,25 +64,18 @@ Each application is posted in your channel as a card, with a thread under it for
 - **🪑 Bench**: a good player you have no spot for now. Pick the role they'd fill. They're told you may reach out.
 - **❌ Deny**: with a reason if you like. The applicant sees it only if your form says so.
 
-Good to know:
+## What you'll see and where to get help
 
-- Only one officer decides. A second press is told it was already decided.
-- The card then shows who decided and when, and its thread is locked.
-- Deciding needs **Review applications**, which is in the Officer bundle. You can give it to a recruitment role in `/guild-settings permissions`.
+Once decided, the card shows who decided and when, and its thread is locked. The applicant is told by DM.
 
-## 5. Premium
+See [**The welcome flow**](/guides/welcome-flow/) for adding the Apply step, and [**Who can do what**](/guides/who-can-do-what/) for giving out **Review applications**.
 
-- Up to 15 of your own questions (3 on Free), several forms (Raider and Social, say), and your own line on the Apply post.
-- **Voting**: officers vote for, against or abstain on the card, and the tally shows. Votes never decide by themselves.
-- **🔍 Recruiting for…**: when you need a tank, see the tanks you benched, newest first. **Reopen** one for a new decision.
-- **📤 Export** your applications as a spreadsheet file.
-
-Applications are deleted 180 days after they're decided. Benched ones after 365.
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/reports/"><span>◀ Before</span>Reports</a><a class="next" href="/guides/loot/"><span>Next ▶</span>Loot pools and points</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/points-board/"><span>◀ Before</span>The points board and importing</a><a class="next" href="/guides/announcements/"><span>Next ▶</span>Scheduled announcements</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

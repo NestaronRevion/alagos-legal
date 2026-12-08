@@ -18,37 +18,15 @@ description: "Results after each round, penalties and incident reports, and the 
 <div class="wrap" markdown="1">
 
 {% raw %}
-Running a championship week to week, once an admin has set it up (see [**Sim Racing setup**](/guides/simracing-setup/)).
+## What it does
 
-## Results after a round
+Running a championship week to week, once an admin has set it up (see [**Sim Racing setup**](/guides/simracing-setup/)): results after each round, incident reports, penalties and the standings.
 
-1. On the round's post, press **🏁 Results**, then the session (Qualifying, Race…).
-2. Type the finishing order, one car a line: a car number ("#12" or "12") or the driver's name. Add a time after it if you have one ("12 1:02:33.4").
-3. Below that, list retirements (DNF), and anyone disqualified or who didn't start ("#7 dsq").
-4. Check the preview, which shows each car's points.
-5. Press **Save results**.
+## How it works
 
-Saving marks everyone who raced as attending and updates the standings. Saving the same session again replaces it.
-
-## Points this round
-
-On the round's screen, **Points this round** makes a round count double (a finale), half, or nothing.
-
-## Incident reports
-
-Drivers press **🚩 Report an incident** on the round's post, from the start of the round until the reporting window closes. Each report goes to the stewards' channel, with its own thread for discussion.
-
-On a report's card, a steward:
-
-1. presses **⚖️ Give a penalty** or **✅ No further action**;
-2. writes the reason. Drivers read it.
-
-The drivers involved and the reporter get the decision by direct message. It's also posted in the decisions channel, if you have one.
-
-To add a second penalty to a decided report (both drivers at fault, say), press **➕ Another penalty**.
-
-## Penalties
-
+- Saving results marks everyone who raced as attending and updates the standings. Saving the same session again replaces it.
+- Drivers press **🚩 Report an incident** on the round's post, from the start of the round until the reporting window closes. Each report goes to the stewards' channel, with its own thread for discussion.
+- Penalties sit on top of the results. Remove one in **Penalties** and the result goes back to how it was.
 - **Time penalty**: seconds added to a driver's race time. It only changes the order if times were typed in. Without times, use a position penalty.
 - **Position penalty**: moved down that many places among the finishers.
 - **Points deduction**: taken off their championship total. It's never dropped.
@@ -57,16 +35,36 @@ To add a second penalty to a decided report (both drivers at fault, say), press 
 - **Warning**.
 - **Penalty points** on a driver's licence (Premium). A race ban is flagged when they reach your threshold.
 
-You can also press **⚖️ Give a penalty** on a round's screen, without a report.
+## How to run it
 
-Penalties sit on top of the results. Remove one in **Penalties** and the result goes back to how it was.
+### Results after a round
 
-## The standings
+1. On the round's post, press **🏁 Results**, then the session (Qualifying, Race…).
+2. Type the finishing order, one car a line: a car number ("#12" or "12") or the driver's name. Add a time after it if you have one ("12 1:02:33.4").
+3. Below that, list retirements (DNF), and anyone disqualified or who didn't start ("#7 dsq").
+4. Check the preview, which shows each car's points.
+5. Press **Save results**.
 
+On the round's screen, **Points this round** makes a round count double (a finale), half, or nothing.
+
+### Deciding a report
+
+On a report's card, a steward:
+
+1. presses **⚖️ Give a penalty** or **✅ No further action**;
+2. writes the reason. Drivers read it.
+
+To add a second penalty to a decided report (both drivers at fault, say), press **➕ Another penalty**. You can also press **⚖️ Give a penalty** on a round's screen, without a report.
+
+## What you'll see and where to get help
+
+- The drivers involved and the reporter get the decision by direct message. It's also posted in the decisions channel, if you have one.
 - **📊 Standings** shows them to you privately.
 - The standings post shows drivers (per class, if you have classes) and teams.
-- **📊 My results** shows a driver their own rounds.
-- **🗓️ Results by round** shows any round's classification.
+- **📊 My results** shows a driver their own rounds. **🗓️ Results by round** shows any round's classification.
+- See [**Racing in a championship**](/guides/simracing-drivers/) for what drivers see.
+
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

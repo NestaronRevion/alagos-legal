@@ -18,25 +18,29 @@ description: "Adding your characters with their profession and build, and signin
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 Add your characters once, then sign up by the role you're playing.
 
-## Add your character
+## How it works
+
+- Alagos signs you up with your build in the role you press. It checks your main character first, then your alts.
+- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
+
+## How to sign up
 
 1. Open `/my-profile`, then the Guild Wars 2 tab.
 2. Press **👤 My characters**, then **➕ Add my character**.
 3. Give its **name** and **profession**. Your **account name** (Name.1234) and a logs link are optional.
-4. Open the character and pick the **build** you play (the core profession or an elite specialization), and a second build if you have one.
+4. Open the character and pick the **build** you play (the core profession or an elite specialization), and a second build if you have one. **✏️ Edit** holds a build link or a note.
+5. On a squad's post, press the role you're playing tonight: **Tank**, **Healer**, **Support** (boons) or **DPS**.
 
-**✏️ Edit** holds a build link or a note.
-
-## Sign up for a squad
-
-Press the role you're playing tonight: **Tank**, **Healer**, **Support** (boons) or **DPS**. Alagos signs you up with your build in that role. It checks your main character first, then your alts.
-
-Good to know:
+## What you'll see and where to get help
 
 - In the reply only you see, you can switch build or character. Your role stays the same.
-- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
+- See [**Signing up for events**](/guides/signing-up/).
+
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

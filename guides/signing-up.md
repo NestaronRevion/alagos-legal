@@ -18,70 +18,44 @@ description: "The buttons on an event post, changing your answer, and what happe
 <div class="wrap" markdown="1">
 
 {% raw %}
-Officers post events in the league's channels. Each post shows the time in your own timezone, the details, and who has signed up.
+## What it does
 
-## Answering
+Officers post events in the league's channels. Each post shows the time in your own timezone, the details, and who has signed up. You answer with its buttons.
 
-Press one of the buttons under the event. Usually they are:
+## How it works
 
-- ✅ **Will Attend**
-- 🔶 **Tentative**
-- ⛔ **Won't Attend**
+- Alagos confirms your answer privately, straight away. Your name shows on the post within a few seconds. When lots of people answer at once, the post is updated once for all of them.
+- **Some events take more than one answer.** The post says "Multiple responses allowed". Each button turns that answer on or off for you. Turning them all off takes you off the event.
+- **Events with roles** (such as Tank, Healer or DPS): you're either in, or on that role's **bench**. You move up by yourself when someone drops out, and Alagos DMs you when you do. Pressing **Tentative** or **Won't Attend** gives up your role.
+- If you can't sign up, Alagos tells you why, privately: the event is **full** (the post shows the limit, for example "3/20"); sign-ups have **closed** (the post says when they close); the event is **restricted** to a role you don't have; or it's been **cancelled** or has **already started**.
+- **✏️ Edit Event**, **📝 Edit Template** and **📋 Attendance** are for officers. They do nothing for anyone else.
+- **Repeating events**: each week is a new post with an empty list, usually posted an hour or so before it starts. Sign up again each time.
 
-Your officers may have renamed them.
+## How to sign up
 
-Alagos confirms your answer privately, straight away. Your name shows on the post within a few seconds. When lots of people answer at once, the post is updated once for all of them.
+1. Press one of the buttons under the event. Usually they are ✅ **Will Attend**, 🔶 **Tentative** and ⛔ **Won't Attend**. Your officers may have renamed them.
+2. **Changed your mind?** Press a different button and your answer moves. Pressing the one you already chose just tells you you're signed up.
+3. After **Will Attend** or **Tentative**, the confirmation has a **🔔 Notices** button. When it's on, you get a reminder before the event and a message if it moves or is cancelled. Press it to turn them off for this event only. To change them for every event, use `/my-profile` (see [**Your profile and notifications**](/guides/my-profile/)).
 
-After **Will Attend** or **Tentative**, the confirmation has a **🔔 Notices** button. When it's on, you get a reminder before the event and a message if it moves or is cancelled. Press it to turn them off for this event only. To change them for every event, use `/my-profile` (see [**Your profile**](/guides/my-profile/)).
+### Events with roles
 
-**Changed your mind?** Press a different button and your answer moves. Pressing the one you already chose just tells you you're signed up.
+1. Press your role's button, or press **Sign up** and pick it. Only you see the answer: whether you're in, or on the bench and how far down.
+2. From that answer you can pick a **second choice** (used if your role is full and the other has room), choose **which character** is coming if you have more than one, turn this event's **🔔 Notices** on or off, or **Withdraw**.
 
-**Some events take more than one answer.** The post says "Multiple responses allowed". Each button turns that answer on or off for you. Turning them all off takes you off the event.
+## What you'll see and where to get help
 
-## Events with roles
-
-Some events ask for a role, such as Tank, Healer or DPS. Press your role's button, or press **Sign up** and pick it.
-
-Only you see the answer. It says whether you're in, or on that role's **bench** and how far down. You move up by yourself when someone drops out, and Alagos DMs you when you do.
-
-From that answer you can:
-
-- pick a **second choice**, used if your role is full and the other has room;
-- choose **which character** is coming, if you have more than one;
-- turn this event's **🔔 Notices** on or off;
-- **Withdraw**.
-
-Pressing **Tentative** or **Won't Attend** gives up your role.
-
-## When you can't sign up
-
-Alagos tells you why, privately:
-
-- the event is **full** (the post shows the limit, for example "3/20");
-- sign-ups have **closed** (the post says when they close);
-- the event is **restricted** to a role you don't have;
-- it's been **cancelled** or has **already started**.
-
-## The other buttons
-
-**✏️ Edit Event**, **📝 Edit Template** and **📋 Attendance** are for officers. They do nothing for anyone else.
-
-## Before and after
-
+- **Your name in the lists**: if you've claimed your character, lists show your in-game name. Otherwise they show your server nickname. See [**Claiming your character**](/guides/claiming/).
 - **Reminders**: officers may post a reminder shortly before the start. If you said you'll attend, you also get it by DM, unless you've turned that off.
 - **Discussion**: an event may have its own thread under the post for questions.
 - **When it starts**: sign-ups lock and officers record who actually came. Only the people an officer confirms get credit. Signing up isn't the same as attending.
-- **Repeating events**: each week is a new post with an empty list, usually posted an hour or so before it starts. Sign up again each time.
 - **A role for the event**: some events give everyone signed up a role until it's over (the post says so), for a voice channel or a ping just for that night. It goes when you withdraw, and comes off by itself afterwards.
 
-## Your name in the lists
-
-If you've claimed your character, lists show your in-game name. Otherwise they show your server nickname. See [**Claiming your character**](/guides/claiming/).
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/claiming/"><span>◀ Before</span>Claiming your character</a><a class="next" href="/guides/my-profile/"><span>Next ▶</span>Your profile</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/claiming/"><span>◀ Before</span>Claiming your character</a><a class="next" href="/guides/my-profile/"><span>Next ▶</span>Your profile and notifications</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

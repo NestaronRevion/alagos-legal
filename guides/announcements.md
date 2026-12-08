@@ -18,9 +18,20 @@ description: "Messages Alagos posts by itself, once or on a repeat: daily resets
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 Alagos can post a message for you, once or on a repeat. Use it for a game's daily reset, a weekly reminder, or anything you'd post by hand. You need **Manage events** (officers have it by default).
 
-## Making one
+## How it works
+
+- **Repeat**: once, every day, weekly on the days you tick, every 2 or 3 days, every 2 or 4 weeks, or monthly on the same day. A monthly one on the 31st posts on the last day of shorter months.
+- **Server time or UTC**: server time follows your timezone and moves with daylight saving. Choose **UTC** for a game's daily reset, which doesn't move.
+- Until you set when, it's saved but doesn't post.
+- If Alagos was offline or being updated when one was due, it posts when it's back, up to 6 hours late. Any later and it's skipped, so nobody gets yesterday's reminder.
+- Only the role you chose is ever pinged. `@everyone` or a name typed in the text does nothing.
+- **Free**: **5** announcements at once. A paid plan: **50**. A one-off that has posted no longer counts. Need more? Ask in the support server.
+
+## How to create one
 
 1. Open **📢 Announcements** from `/guild-settings show` → **Features & limits**, or from the officer panel if your admins added the button.
 2. Press **➕ New announcement** and fill in **the message**:
@@ -32,16 +43,7 @@ Alagos can post a message for you, once or on a repeat. Use it for a game's dail
    - **open a thread under each post** for members to talk. Alagos needs **Create Public Threads** in the channel.
 3. Press **🕒 Set when** and pick the first day, the time, and how it repeats.
 
-Until you set when, it's saved but doesn't post.
-
-## When it posts
-
-- **Repeat**: once, every day, weekly on the days you tick, every 2 or 3 days, every 2 or 4 weeks, or monthly on the same day. A monthly one on the 31st posts on the last day of shorter months.
-- **Server time or UTC**: server time follows your timezone and moves with daylight saving. Choose **UTC** for a game's daily reset, which doesn't move.
-
-If Alagos was offline or being updated when one was due, it posts when it's back, up to 6 hours late. Any later and it's skipped, so nobody gets yesterday's reminder.
-
-## Looking after them
+### Looking after them
 
 The list shows each announcement, where it posts and when it posts next. Open one to:
 
@@ -51,22 +53,16 @@ The list shows each announcement, where it posts and when it posts next. Open on
 - **📤 Send now**: post it at once. The schedule doesn't change.
 - **🗑️ Delete**: it stops posting. Messages already posted stay.
 
-Good to know:
+## What you'll see and where to get help
 
-- Only the role you chose is ever pinged. `@everyone` or a name typed in the text does nothing.
-- If a post fails because the channel is gone or Alagos lacks a permission there (View Channel, Send Messages), your officers are told. The announcement shows **⚠️ last post failed** until the next one works.
+If a post fails because the channel is gone or Alagos lacks a permission there (View Channel, Send Messages), your officers are told. The announcement shows **⚠️ last post failed** until the next one works. See [**When Alagos can't post**](/guides/channel-problems/).
 
-## How many
-
-- **Free**: **5** announcements at once.
-- A paid plan: **50**.
-
-A one-off that has posted no longer counts. Need more? Ask in the support server.
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/loot/"><span>◀ Before</span>Loot pools and points</a><span></span></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/applications/"><span>◀ Before</span>Applications to join</a><span></span></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

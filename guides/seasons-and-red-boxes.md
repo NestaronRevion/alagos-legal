@@ -18,25 +18,23 @@ description: "How Gotham and Krypton Rush seasons work, and how to hand out Red 
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 After Gotham and Krypton Rush rounds, the game gives your league Red Boxes to hand out. Alagos tracks the seasons, works out who's eligible from **confirmed attendance**, and makes sure nobody gets more than one box per round.
 
-- Awarding needs **Give Red Boxes**.
-- Repairing seasons needs **Manage seasons**.
-- Officers have both by default.
+## How it works
 
-## Gotham seasons
+- Awarding needs **Give Red Boxes**. Repairing seasons needs **Manage seasons**. Officers have both by default.
+- A Gotham season is four weeks: a **Battle for Gotham** (BfG) opens it, then three **Ultimate** weeks.
+- Alagos tracks one round of boxes each season: **BfG**, 1 box, for someone who attended that season's Battle for Gotham. A BfG box can only be given from that season's own Battle for Gotham post.
+- The **Ultimate** now gives the league 10, 8, 6 or 5 boxes by placement. That's not worth sharing out by hand, so Alagos doesn't track them. The season report still shows who came to each Ultimate, and Ultimate boxes given before are still in the history.
+- **Seasons open themselves**: confirming attendance on a Battle for Gotham opens a new season. So record the BfG's attendance before awarding its box.
+- AKR seasons are fixed four-week blocks. Anyone who attended a Krypton Rush event in the season is eligible for one box. How many boxes you get depends on the league's **tier** and **placement**: from 5 for a 1st-place Legend league down to none for lower placements.
+- You can take a box back for **7 days** after it's given. After 7 days an award is locked: it's the record of what people were actually given.
 
-A Gotham season is four weeks: a **Battle for Gotham** (BfG) opens it, then three **Ultimate** weeks.
+## How to award boxes
 
-Alagos tracks one round of boxes each season:
-
-- **BfG**: 1 box, for someone who attended that season's Battle for Gotham.
-
-The **Ultimate** now gives the league 10, 8, 6 or 5 boxes by placement. That's not worth sharing out by hand, so Alagos doesn't track them. The season report still shows who came to each Ultimate, and Ultimate boxes given before are still in the history.
-
-**Seasons open themselves**: confirming attendance on a Battle for Gotham opens a new season. So record the BfG's attendance before awarding its box.
-
-## Awarding Gotham boxes
+### Gotham
 
 Once a Battle for Gotham has started, its post shows **🎁 Award BfG Box** and **📊 Season report**. An Ultimate's post shows **📊 Season report** only.
 
@@ -44,17 +42,7 @@ Once a Battle for Gotham has started, its post shows **🎁 Award BfG Box** and 
 2. Pick the player from the eligible list. It shows how many are left, for example "0 of 1 awarded · 1 left".
 3. Once the box is given, the button says so.
 
-A BfG box can only be given from that season's own Battle for Gotham post.
-
-**📊 Season report** shows who attended, who's been given a box, and who's still eligible.
-
-## Krypton Rush (AKR) seasons
-
-AKR seasons are fixed four-week blocks. Anyone who attended a Krypton Rush event in the season is eligible for one box.
-
-How many boxes you get depends on the league's **tier** and **placement**: from 5 for a 1st-place Legend league down to none for lower placements.
-
-## Awarding AKR boxes
+### Krypton Rush (AKR)
 
 Open **📊 Reports** on the officer panel → **⚡ AKR season**, and pick the season. Then:
 
@@ -63,9 +51,9 @@ Open **📊 Reports** on the officer panel → **⚡ AKR season**, and pick the 
 
 Entered the wrong result? **Change result** fixes it, as long as the new result still covers the boxes already given.
 
-## A box given by mistake
+### A box given by mistake
 
-You can take a box back for **7 days** after it's given. You need **Give Red Boxes**.
+You need **Give Red Boxes**.
 
 1. Open the season's report (**📊 Reports** → **Gotham season** or **AKR season**).
 2. Press **↶ Remove an award**.
@@ -75,30 +63,29 @@ You can take a box back for **7 days** after it's given. You need **Give Red Box
 
 The box is removed and the player can be given one again this season. The reason is kept in the record of changes.
 
-After 7 days an award is locked: it's the record of what people were actually given.
-
-## Repairing seasons
+### Repairing seasons
 
 Usually nothing needs doing. If something looks wrong:
 
 - `/gotham-season list`: each season's dates, events and boxes. It warns about a season with no opening event (its BfG box can't be given until it has one).
 - `/gotham-season link`: attaches a season's Battle for Gotham to it.
 - `/gotham-season create`: adds a season by hand, from its opening event or a date.
-- `/gotham-season delete`: removes a season, but only one with no boxes given. Remove boxes from the last 7 days first (above).
+- `/gotham-season delete`: removes a season, but only one with no boxes given. Remove boxes from the last 7 days first.
 - `/akr-season list`: the AKR seasons.
-- `/akr-season set-start`: sets when season 1 began, if the automatic guess is wrong. It can't be changed while boxes are recorded. Boxes from the last 7 days can be removed first (above); older ones can't.
+- `/akr-season set-start`: sets when season 1 began, if the automatic guess is wrong. It can't be changed while boxes are recorded. Boxes from the last 7 days can be removed first; older ones can't.
 
-## Red Box history
+## What you'll see and where to get help
 
-**📊 Reports** → **🎁 Red Box history** shows everyone's boxes, most recent first, for example "S10 B · S9 U".
+- **📊 Season report** shows who attended, who's been given a box, and who's still eligible.
+- **📊 Reports** → **🎁 Red Box history** shows everyone's boxes, most recent first, for example "S10 B · S9 U". **B**: Battle for Gotham. **U**: an Ultimate box, given before Alagos stopped tracking them.
+- See [**DC Dark Legion reports**](/guides/dcdl-reports/) and [**Recording attendance**](/guides/recording-attendance/).
 
-- **B**: Battle for Gotham.
-- **U**: an Ultimate box, given before Alagos stopped tracking them.
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/teams/"><span>◀ Before</span>Team assignments</a><a class="next" href="/guides/dcdl-reports/"><span>Next ▶</span>DC Dark Legion reports</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/teams-drift-and-ert/"><span>◀ Before</span>Drift and the ERT</a><a class="next" href="/guides/dcdl-reports/"><span>Next ▶</span>DC Dark Legion reports</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

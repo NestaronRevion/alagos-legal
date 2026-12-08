@@ -18,67 +18,45 @@ description: "Switching on a WoW version, who adds characters, raid templates an
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 Raid sign-ups by class and spec, characters with their realm, the current raids as templates, and loot. Finish [**Setting up Alagos**](/guides/setting-up/) first.
 
-## 1. Switch it on
+## How it works
 
-Run `/guild-settings modules` and press **Switch on** beside your version:
-
-- **WoW: Mists of Pandaria Classic**: the current Classic progression.
-- **WoW: Midnight (retail)**: the current expansion.
-- **WoW: Forever**: original Azeroth reimagined.
-
-Its tab then appears in `/guild-settings show`.
-
-Good to know:
-
+- Three versions: **WoW: Mists of Pandaria Classic** (the current Classic progression), **WoW: Midnight (retail)** (the current expansion) and **WoW: Forever** (original Azeroth reimagined).
 - Play more than one? Switch each on. A character in one version is separate from one in another.
-- Switching off hides the game and keeps everything. Switch it back on and it all returns.
-- After switching off, you can switch back on after 7 days, or within 10 minutes if it was a misclick.
+- Switching off hides the game and keeps everything. Switch it back on and it all returns. After switching off, you can switch back on after 7 days, or within 10 minutes if it was a misclick.
+- Members add their own characters, main and alts, with realm, class and specs. Officers can still add or fix anyone's from the roster.
+- **Sign-ups:** the event post has a button for each role. When a member presses one, Alagos picks their spec for that role: their main spec; else their off-spec; else another spec of their class. It checks their main character first, then their alts. The post shows the spec, like **Nestaron · Holy Paladin**. A member with no character is asked to add one first. Officers can still move people between roles and the bench with **👥 Roles**.
+- **Templates:** Mists of Pandaria Classic has each raid at 25 (2 tanks, 6 healers, 17 damage) and 10 (2, 3, 5), such as **Siege of Orgrimmar (25)**. Midnight has each raid as **Normal / Heroic** and **Mythic**, such as **The Venomous Abyss (Mythic)**, plus a Mythic+ night. Normal / Heroic takes any number from 10 to 30 and starts at 25 (2 tanks, 5 healers, 18 damage). Mythic is 20 (2, 4, 14). Forever has each raid as **flexible**, such as **Onyxia's Lair (flexible)**. It starts at 25 (2 tanks, 6 healers, 17 damage), since guilds bring different numbers. **Start from** also offers 20 and 40.
+- Classes, specs, raids and (in Classic) tier tokens are in **📚 Game lists** on the game's tab.
+- Loot: Free has soft reserve, loot council or wishlists. Premium has DKP, Zero-Sum DKP or EPGP.
 
-## 2. Who adds characters
+## How to set it up
 
-Members add their own characters, main and alts, with realm, class and specs. Officers can still add or fix anyone's from the roster.
+### Switch it on
 
-To change this, open the game's tab in `/guild-settings show` and press **👤 Who adds characters**:
+1. Run `/guild-settings modules` and press **Switch on** beside your version.
+2. Its tab then appears in `/guild-settings show`.
+
+### Who adds characters
+
+Open the game's tab in `/guild-settings show` and press **👤 Who adds characters**:
 
 - **Members add their own** (the default).
 - **Members ask, an officer approves**: new characters wait in the claim requests.
 - **Officers only**.
 
-## 3. Raids from templates
+### Raids from templates
 
 1. Press **New event** (on the officer panel, or `/event-create`).
 2. Pick a template by name. It fills in the type, length and role slots.
 3. Give the date and time.
 
-The templates:
+Templates are a starting point. To bring 17 or 22, change the slots in the event's editor (**Signups** → [**Role slots**](/guides/role-slots/)). **Start from** there also offers Tank / Healer / Melee / Ranged. Make your own templates in **📋 Event templates** on the **Features & limits** tab. With Premium you can hide templates you don't use there, and hide raids in **📚 Game lists**. If something new appears in the game before Alagos has it, add it in **📚 Game lists** for your server.
 
-- **Mists of Pandaria Classic:** each raid at 25 (2 tanks, 6 healers, 17 damage) and 10 (2, 3, 5), such as **Siege of Orgrimmar (25)**.
-- **Midnight:** each raid as **Normal / Heroic** and **Mythic**, such as **The Venomous Abyss (Mythic)**, plus a Mythic+ night. Normal / Heroic takes any number from 10 to 30 and starts at 25 (2 tanks, 5 healers, 18 damage). Mythic is 20 (2, 4, 14).
-- **Forever:** each raid as **flexible**, such as **Onyxia's Lair (flexible)**. It starts at 25 (2 tanks, 6 healers, 17 damage), since guilds bring different numbers. **Start from** also offers 20 and 40.
-
-Templates are a starting point. To bring 17 or 22, change the slots in the event's editor (**Signups** → **Role slots**). **Start from** there also offers Tank / Healer / Melee / Ranged.
-
-Make your own templates in **📋 Event templates** on the **Features & limits** tab. With Premium you can hide templates you don't use there, and hide raids in **📚 Game lists**.
-
-## 4. How sign-ups work
-
-The event post has a button for each role. When a member presses one, Alagos picks their spec for that role:
-
-1. their main spec;
-2. else their off-spec;
-3. else another spec of their class.
-
-It checks their main character first, then their alts. The post shows the spec, like **Nestaron · Holy Paladin**. A member with no character is asked to add one first.
-
-Officers can still move people between roles and the bench with **👥 Roles**.
-
-## 5. The game's lists
-
-Classes, specs, raids and (in Classic) tier tokens are in **📚 Game lists** on the game's tab. If something new appears in the game before Alagos has it, add it there for your server.
-
-## 6. Coming from Raid-Helper
+### Coming from Raid-Helper
 
 Bring your past raids with you. It's free on every plan.
 
@@ -86,26 +64,19 @@ Bring your past raids with you. It's free on every plan.
 2. Upload Raid-Helper's event export (the CSV), or an event's JSON from its web view.
 3. Check the preview, then import.
 
-The preview shows:
+Raid-Helper's CSV has no time zone, so times are read in your server's. If your Raid-Helper uses another, press **🕒 Change time zone**. Importing the same file twice adds nothing twice. DKP balances: put them in a file with **Name** and **Points** columns and import it in your loot pool (see [**The points board and importing**](/guides/points-board/)).
 
-- each past event, with how many signed up, were late, benched, tentative or absent;
-- members matched to their claimed characters, with class and spec;
-- what's left out and why: upcoming events (make those in Alagos), events from another Discord server, and events already imported.
+### Loot
 
-Good to know:
+Make a pool in **💰 Loot pools** on the **Features & limits** tab and pick your guild's system.
 
-- Raid-Helper's CSV has no time zone, so times are read in your server's. If your Raid-Helper uses another, press **🕒 Change time zone**.
-- Importing the same file twice adds nothing twice.
-- DKP balances: put them in a file with **Name** and **Points** columns and import it in your loot pool (see the **Loot** guide).
+## What you'll see and where to get help
 
-## 7. Loot
+- The game's tab in `/guild-settings show`, and its templates when you press **New event**.
+- The Raid-Helper preview shows each past event, with how many signed up, were late, benched, tentative or absent; members matched to their claimed characters, with class and spec; and what's left out and why: upcoming events (make those in Alagos), events from another Discord server, and events already imported.
+- See [**Loot systems and points**](/guides/loot/), [**Event templates**](/guides/event-templates/) and [**Role slots**](/guides/role-slots/). Members read [**Your WoW characters and raid sign-ups**](/guides/wow-characters/).
 
-Make a pool in **💰 Loot pools** on the **Features & limits** tab and pick your guild's system:
-
-- Free: soft reserve, loot council or wishlists.
-- Premium: DKP, Zero-Sum DKP or EPGP.
-
-See the **Loot** guide.
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

@@ -18,64 +18,51 @@ description: "Switching it on, players and their games, scrims and your record, 
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 For shooter and esports clans: Counter-Strike 2, Valorant, Overwatch 2, Marvel Rivals, Rainbow Six Siege, Call of Duty, Battlefield and battle royale. Finish [**Setting up Alagos**](/guides/setting-up/) first.
 
-## 1. Switch it on
+## How it works
 
-Run `/guild-settings modules` and press **Switch on** beside **Competitive/PvP (FPS & Esports)**.
+- Alagos calls your group a **Clan**.
+- Members add a character for each game they play from **My profile**, with: their in-game name and the game; a main and second role (only that game's roles are offered); their rank; their in-game ID (Riot ID, Steam, Battle.net and so on). Officers can add or fix anyone's.
+- Templates: a scrim for each game (one slot per role, plus substitutes), an official match, a battle royale session or an in-house.
+- Members sign up by role. When a role is full, they wait as a substitute and move up by themselves.
+- The free plan runs one championship at a time.
+- Points are 3 for a win, 1 for a draw, 0 for a loss. Your own points and tie-breaks are Premium.
+- Counter-Strike 2 and Valorant come with their current map pools.
 
-Alagos calls your group a **Clan**. To rename it (to Team or Org, say), press **✏️ What kind of group** on the Overview tab.
+## How to set it up
 
-## 2. Players and their games
+### Switch it on
 
-Members add a character for each game they play from **My profile**, with:
+1. Run `/guild-settings modules` and press **Switch on** beside **Competitive/PvP (FPS & Esports)**.
+2. To rename your group (to Team or Org, say), press **✏️ What kind of group** on the Overview tab.
+3. Add other games' maps, or a new season's, in **📚 Game lists** on the game's settings tab.
 
-- their in-game name and the game;
-- a main and second role (only that game's roles are offered);
-- their rank;
-- their in-game ID (Riot ID, Steam, Battle.net and so on).
+### Scrims and matches
 
-Officers can add or fix anyone's.
+1. Press **New event** and pick a template.
+2. After a scrim or match, **🏁 Result** on its post records the opponent and the maps ("Mirage 13-9", your score first).
 
-## 3. Scrims and matches
-
-Press **New event** and pick a template: a scrim for each game (one slot per role, plus substitutes), an official match, a battle royale session or an in-house.
-
-Members sign up by role. When a role is full, they wait as a substitute and move up by themselves.
-
-After a scrim or match:
-
-- **🏁 Result** on its post records the opponent and the maps ("Mirage 13-9", your score first).
-- **📊 Our record** shows your wins and losses overall, by game, by map and by opponent. It's also on the game's settings tab.
-
-## 4. Running a league or cup
+### A league or cup
 
 1. On the **Features & limits** tab, press **🏆 Championships**, then **➕ New championship**.
 2. Give a name, the game, and **Matches** (teams play each other).
-3. Set it up with these buttons:
+3. **✏️ Settings**: best of 1, 3 or 5, and how long before a reported result counts by itself (24 hours by default).
+4. **👥 Teams**: each team's name, tag and players, captain first.
+5. **🗓️ Fixtures**: make the fixture list (every team plays every other, once or home and away), or add matches yourself.
+6. **⚖️ Disputes**: the channel where disputed results go to your stewards.
+7. **📌 Post the standings**: the table, the week's matches and the captains' buttons.
 
-- **✏️ Settings**: best of 1, 3 or 5, and how long before a reported result counts by itself (24 hours by default).
-- **👥 Teams**: each team's name, tag and players, captain first.
-- **🗓️ Fixtures**: make the fixture list (every team plays every other, once or home and away), or add matches yourself.
-- **⚖️ Disputes**: the channel where disputed results go to your stewards.
-- **📌 Post the standings**: the table, the week's matches and the captains' buttons.
+Other formats: **🏆 Playoffs** adds a knockout bracket after the league, or makes a cup on its own. A **Rounds** championship with three, four or six games a round is a battle royale series. In-house games are made from the in-house template's post.
 
-Other formats:
+## What you'll see and where to get help
 
-- **🏆 Playoffs** adds a knockout bracket after the league, or makes a cup on its own.
-- A **Rounds** championship with three, four or six games a round is a battle royale series.
-- In-house games are made from the in-house template's post.
+- **📊 Our record** shows your wins and losses overall, by game, by map and by opponent. It's also on the game's settings tab.
+- See [**Running a league of teams**](/guides/fps-running/). Members read [**Playing in a league**](/guides/fps-league/).
 
-See [**Running a league of teams**](/guides/fps-running/).
-
-Plans:
-
-- The free plan runs one championship at a time.
-- Points are 3 for a win, 1 for a draw, 0 for a loss. Your own points and tie-breaks are Premium.
-
-## 5. Maps
-
-Counter-Strike 2 and Valorant come with their current map pools. Add other games' maps, or a new season's, in **📚 Game lists** on the game's settings tab.
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

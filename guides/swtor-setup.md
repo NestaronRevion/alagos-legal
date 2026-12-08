@@ -18,56 +18,33 @@ description: "Switching on SWTOR, characters by Discipline, Operation templates,
 <div class="wrap" markdown="1">
 
 {% raw %}
+## What it does
+
 Operation sign-ups by Combat Style and Discipline, characters with their server, Operation templates, Conquest nights and loot. Finish [**Setting up Alagos**](/guides/setting-up/) first.
 
-## 1. Switch it on
+## How it works
 
-Run `/guild-settings modules` and press **Switch on** beside **Star Wars: The Old Republic**. Its tab appears in `/guild-settings show`.
+- Members add their own characters, main and alts, with: the name; the **server** (Star Forge, Satele Shan, Darth Malgus, Tulak Hord, Leviathan); the **Combat Style** (Sentinel, Marauder, Sorcerer and so on, with each faction's own names); the **Discipline** and an off-Discipline. The menu shows only that style's three.
+- Officers can still add or fix anyone's.
+- Operation templates: **8 players:** 2 tanks, 2 healers, 4 damage. **16 players:** 2 tanks, 4 healers, 10 damage. Flashpoint nights and Conquest pushes have templates too. You can change the slots on any event. Every Operation is in the game's list.
+- **Sign-ups:** members press the role they want. Alagos picks their Discipline for it: their main Discipline; else their off-Discipline; else the style's other one. It checks their main character first, then their alts.
+- **Raid-Helper** records a Combat Style and a role, not a Discipline. If only one of the style's Disciplines plays that role, Alagos fills it in (a healing Sorcerer is Corruption). Damage sign-ups come in with the style and role only.
+- **Game Update 8.0:** Alagos is ready for **Masters of the Force**. The Disciplines are the pre-8.0 ones. If 8.0 renames one or changes its role, it's fixed in the game's list. Nothing you've set up changes.
 
-## 2. Characters
+## How to set it up
 
-Members add their own characters, main and alts, with:
+1. Run `/guild-settings modules` and press **Switch on** beside **Star Wars: The Old Republic**. Its tab appears in `/guild-settings show`.
+2. To change who adds characters, press **👤 Who adds characters** on the game's tab.
+3. For an Operation, press **New event** and pick a template by name, such as **Children of Nul (8)** or **R-4 Anomaly (16)**.
+4. No template for your Operation? Make one in **📋 Event templates**.
+5. Coming from Raid-Helper? **📥 Import from Raid-Helper** on the **Features & limits** tab brings in Raid-Helper's SWTOR events.
 
-- the name;
-- the **server** (Star Forge, Satele Shan, Darth Malgus, Tulak Hord, Leviathan);
-- the **Combat Style** (Sentinel, Marauder, Sorcerer and so on, with each faction's own names);
-- the **Discipline** and an off-Discipline. The menu shows only that style's three.
+## What you'll see and where to get help
 
-Officers can still add or fix anyone's. To change who adds characters, press **👤 Who adds characters** on the game's tab.
+- The post shows each sign-up's Discipline, like **Kallig · Corruption Sorcerer**.
+- See [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/role-slots/) and [**Loot systems and points**](/guides/loot/). Members read [**Your SWTOR characters and Operation sign-ups**](/guides/swtor-characters/).
 
-## 3. Operations
-
-Press **New event** and pick a template by name, such as **Children of Nul (8)** or **R-4 Anomaly (16)**:
-
-- **8 players:** 2 tanks, 2 healers, 4 damage.
-- **16 players:** 2 tanks, 4 healers, 10 damage.
-
-Flashpoint nights and Conquest pushes have templates too. You can change the slots on any event.
-
-No template for your Operation? Make one in **📋 Event templates**. Every Operation is in the game's list.
-
-## 4. Sign-ups
-
-Members press the role they want. Alagos picks their Discipline for it:
-
-1. their main Discipline;
-2. else their off-Discipline;
-3. else the style's other one.
-
-It checks their main character first, then their alts. The post shows it, like **Kallig · Corruption Sorcerer**.
-
-## 5. Coming from Raid-Helper
-
-**📥 Import from Raid-Helper** on the **Features & limits** tab brings in Raid-Helper's SWTOR events.
-
-Raid-Helper records a Combat Style and a role, not a Discipline. So:
-
-- If only one of the style's Disciplines plays that role, Alagos fills it in (a healing Sorcerer is Corruption).
-- Damage sign-ups come in with the style and role only.
-
-## 6. Game Update 8.0
-
-Alagos is ready for **Masters of the Force**. The Disciplines are the pre-8.0 ones. If 8.0 renames one or changes its role, it's fixed in the game's list. Nothing you've set up changes.
+Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>
