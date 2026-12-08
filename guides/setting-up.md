@@ -18,29 +18,46 @@ description: "Three quick steps to your first event, then extras for guilds and 
 <div class="wrap" markdown="1">
 
 {% raw %}
-Setup is done entirely from Discord. You need to be a server administrator, or hold the Officer role once it is set (the setup wizard below is for server admins). Everything below replies privately, so nobody else sees your settings screens.
+Setup takes three quick steps, all in Discord. Only you see the setup screens.
 
-**Adding Alagos** to a server needs **Manage Server** there; the link is **alagos.gg/invite**. It asks for what it uses: View Channels, Send Messages, Embed Links, Attach Files (event banners), Read Message History (so it can update its own posts), Create Public Threads, Send Messages in Threads and Manage Threads (a thread on each event), Manage Roles (role panels and roles for an event's sign-ups; Alagos's role must sit above the roles it gives), Manage Channels (its own channels, when you ask), Manage Messages (clearing event posts after events, when you ask), Mention Everyone (so an event can ping any role), Use External Emoji (your server's own emoji) and View Audit Log (to see who added it, so setup goes to them privately). A server that added Alagos before some of these sees a **🔑 Give Alagos its permissions** button on the setup checklist. If a channel denies one of those -- officer-only channels often do -- give the Alagos role them in that channel, or the posts there fail. Alagos tells you which permission is missing when it can.
+## Add Alagos
 
-## The quick way: three steps
+Open **alagos.gg/invite** and pick your server. You need **Manage Server** there.
 
-When Alagos joins your server it **posts nothing where everyone can see**. The person who added it gets one **DM**: a welcome and the **📋 Setup checklist**, which updates as you go, with a **🧙 Start setup** button. If Alagos cannot tell who added it, it goes to the server owner. If that person's DMs are closed, Alagos makes a private **#alagos-setup** channel that only they, the owner and your admins can see, and puts it there; delete it once setup is done.
+Alagos then sends **you** a DM with a **🧙 Start setup** button. It posts nothing in your server.
 
-**🧙 Start setup** works right there in the DM, or run `/setup` in your server at any time. Either way it takes you through **three quick steps**, privately:
+## The three steps
 
-1. **Your timezone**: press **✅ Keep** to keep the one shown, or pick yours.
-2. **Where events are posted**: pick a channel, or press **🪄 Make a channel for me** and type its name. This is your public events channel, where events post and members sign up, so members need to be able to see it. Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** there: right-click the channel, **Edit Channel** → **Permissions**, add the **Alagos Guild / League Management** role and allow those. Alagos can also post events to separate channels, such as a channel for each game you activate (**⚙️ More options**). You can also pick a different channel for any single event when you create or edit it.
-3. **Where Alagos reports problems** (the Audit Log): pick a channel, or press **🪄 Make a channel for me** and type its name. Alagos posts there only when it cannot do something, such as a missing permission, and says how to fix it. Keep it to admins.
+Press **🧙 Start setup** in the DM, or run `/setup` in your server.
 
-That is all a server needs to schedule events. **All set** then offers **➕ New event**, which makes your first event right there (in the DM too), and **📖 Help** for the guides. Each step saves as soon as you finish it, so you can close the wizard and come back with `/setup`: it opens at the first step still to do. The wizard is for **server admins**: a Discord administrator, a role holding Alagos's **Admin** bundle, or anyone with **Manage Server** (who can add bots, and so add Alagos).
+1. **Timezone**: press **✅ Keep**, or pick yours.
+2. **Events channel**: pick the channel where events are posted and members sign up, or press **🪄 Make a channel for me**. Members must be able to see it.
+3. **Problems channel** (the Audit Log): pick a channel, or press **🪄 Make a channel for me**. Alagos posts here only when something needs fixing. Keep it to admins.
 
-**In a DM**, setup works the same, and Alagos checks your role in the server on every press. Discord's own channel and role menus cannot list a server's channels in a DM, so there you pick from Alagos's own list: 25 a page, with **🔍 Search**. The event editor works there too, with the same lists and **🔍 Find one by name**. A game's own screens (for example DC Dark Legion's Guardian cities) open in the server, from `/guild-settings show`. The setup checklist stays in the DM.
+That's it: you can schedule events. The last screen has **➕ New event** to make your first one, and **📖 Help**.
+
+Good to know:
+
+- Each step saves at once. Close setup any time and run `/setup` to carry on.
+- Setup is for server admins: a Discord administrator, anyone with **Manage Server**, or a role with Alagos's **Admin** permission.
+- No DM? If Alagos can't tell who added it, the DM goes to the server owner. If their DMs are closed, Alagos makes a private **#alagos-setup** channel instead. Delete it when you're done.
+- In the DM, channel and role lists are Alagos's own, with **🔍 Search**: Discord's menus can't list a server's channels there.
+- Want events in more than one channel, such as one per game? Use **⚙️ More options**. You can also pick a channel for any single event in the event editor.
 
 ## For guilds, squads and teams (optional)
 
-On **All set**, **⚙️ More options** opens an optional guided part, one screen a step: **your game** (for example DC Dark Legion or World of Warcraft) and its own settings, your **officer roles**, **more channels** (the Officer Log, reminders, claims and feedback), the member and officer **panels**, **what your group is called** and who gets private feedback, and **features and limits**. Skip anything: none of it is needed to schedule events, and the checklist never counts it as unfinished. Until you set an Officer role, server admins run Alagos.
+On **All set**, **⚙️ More options** walks you through the rest, one screen at a time:
 
-The rest of this guide covers each setting in more detail, tab by tab.
+- **your game** (for example DC Dark Legion or World of Warcraft) and its settings
+- your **officer roles**
+- **more channels**: the Officer Log, reminders, claims and feedback
+- the member and officer **panels**
+- **what your group is called**, and who gets private feedback
+- **features and limits**
+
+Skip anything you like. None of it is needed to schedule events, and the checklist never counts it as unfinished. Until you set an Officer role, server admins run Alagos.
+
+The rest of this guide covers each setting, tab by tab.
 
 ## 1. See what is missing
 
@@ -50,67 +67,129 @@ Run `/guild-settings show`. The **Overview** tab is a checklist of the three thi
 - an **Event Post** channel
 - an **Audit Log** channel (where Alagos reports problems)
 
-It also shows which game modules are on. It says **Setup complete** once those three are done. A change takes effect at once.
+It also shows which game modules are on, and says **Setup complete** once all three are done.
 
-Every setting is changed on the panel itself: each tab has buttons that open a short form, already filled in with what is set now.
+You change every setting on the panel itself. Each tab has buttons that open a short form, filled in with what's set now. Changes take effect at once.
 
 ## 2. Set your timezone
 
-Every time you type into the bot or read from it uses your server's timezone, and **a new server starts on New York's**. On the **Overview** tab press **🕒 Timezone**, pick your region, then your timezone. Each one shows how far it is from UTC today and a place you know, for example **UTC−05:00 · New York (Eastern)**. Picking the one already chosen confirms it. Not listed? Press **Other…** and type its name, for example `America/Chicago` or `Europe/London`. If the name is not quite right, Alagos stays on the timezone screen and shows the ones you probably meant as buttons: press one to use it.
+Everything you type or read in Alagos uses your server's timezone. **A new server starts on New York's.**
 
-Recurring events repeat on a fixed 24-hour clock, so after a daylight-saving change an event set for 18:00 may show an hour earlier or later. Edit its time if that matters to you.
+1. On the **Overview** tab, press **🕒 Timezone**.
+2. Pick your region, then your timezone. Each shows its offset from UTC today and a place you know, for example **UTC−05:00 · New York (Eastern)**. Picking the current one confirms it.
+3. Not listed? Press **Other…** and type its name, for example `America/Chicago` or `Europe/London`. If the name isn't quite right, Alagos shows the ones you probably meant as buttons. Press one to use it.
+
+Repeating events run on a fixed 24-hour clock. After a daylight-saving change, an event set for 18:00 may show an hour earlier or later. Edit its time if that matters.
 
 ## 3. Choose your officer role
 
-Optional. On the **Roles** tab press **🛡️ Open permissions**, then pick the Discord role your officers have under **Officer**. You can pick more than one role. Until an Officer role is set, only server administrators can manage the bot, which suits a server that only schedules events. Server administrators can always do everything.
+Optional.
 
-There is also a **Senior** tier for trusted members who are not officers. It is optional; officers automatically have everything a senior can do.
+1. On the **Roles** tab, press **🛡️ Open permissions**.
+2. Under **Officer**, pick the Discord role your officers have. You can pick more than one.
 
-**🤖 Automatic roles**, also on the **Roles** tab, are roles Alagos gives and takes by itself from what it knows about each member, so the right channels open without anyone pressing anything:
+Until an Officer role is set, only server administrators can manage Alagos. That suits a server that only schedules events. Server administrators can always do everything.
+
+There's also an optional **Senior** tier for trusted members who aren't officers. Officers can do everything a senior can.
+
+### 🤖 Automatic roles
+
+Also on the **Roles** tab. Alagos gives and takes these roles by itself, so the right channels open without anyone pressing anything:
 
 - **On the roster**: a member whose character claim is approved. A good way to open your members' channels.
 - **Plays a game**: a member with a character in that game.
-- **On leave** (Premium): while they are marked on leave. They keep the roster role.
+- **On leave** (Premium): while they're marked on leave. They keep the roster role.
 - **A game detail** (Premium): for example a role for each DC Dark Legion rank. One rule is one value, so add a rule per rank.
 
-Press **➕ Add a rule**, choose who gets it and which role. Alagos tells you how many people it will go to before you confirm, then gives it to everyone it fits and keeps it up to date as claims, characters, leave and ranks change. Only members linked to their character get automatic roles. A player marked inactive loses them all. Removing a rule takes its role off again. A role a member already had before Alagos is never taken away, and a role two rules give stays while either still applies.
+To add one:
 
-Roles with a moderation or admin permission, and roles you have given an Alagos permission (such as your Officer role), are refused, so editing someone's rank can never promote them. Alagos needs **Manage Roles**, with its own role above these. If someone takes an automatic role off by hand in Discord, Alagos does not notice and leaves it off; give it back by hand.
+1. Press **➕ Add a rule**, then choose who gets it and which role.
+2. Alagos tells you how many people it will go to. Confirm.
+
+Alagos then gives it to everyone it fits and keeps it up to date as claims, characters, leave and ranks change.
+
+How it behaves:
+
+- Only members linked to their character get automatic roles.
+- A player marked inactive loses them all.
+- Removing a rule takes its role off again.
+- A role a member had before Alagos gave it is never taken away.
+- A role two rules give stays while either still applies.
+- If someone removes an automatic role by hand in Discord, Alagos doesn't notice and leaves it off. Give it back by hand.
+
+Some roles are refused: roles with a moderation or admin permission, and roles you've given an Alagos permission (such as your Officer role). So editing someone's rank can never promote them. Alagos needs **Manage Roles**, with its own role above the roles it gives.
 
 ## 4. Pick your channels
 
-**During setup, Alagos can make its channels for you.** In /setup, press **🪄 Make a channel for me** on the events and Audit Log steps (you choose its name), or **🪄 Make Alagos's channels** on the channels step, and tick the channels you want. It offers only channels you have not set yet. Alagos makes an **Alagos** category with them, sets their permissions so Alagos can post and the right people can see each one, and switches your server to them:
+You can let Alagos make its channels, or pick your own.
 
-- **#audit-log**: problems only an admin or the owner can fix (permissions, channels, roles, your plan). Seen by the roles with Alagos's **Admin** permission, and the server owner.
+### Let Alagos make them
+
+In /setup, press **🪄 Make a channel for me** on the events and Audit Log steps (you choose the name). For the rest, open **⚙️ More options** → the channels step, press **🪄 Make Alagos's channels** and tick the ones you want. It only offers channels you haven't set yet.
+
+Alagos makes an **Alagos** category, sets each channel's permissions and switches your server to them:
+
+- **#audit-log**: problems only an admin or the owner can fix (permissions, channels, roles, your plan). Seen by roles with Alagos's **Admin** permission, and the server owner.
 - **#officer-log**: game and event problems an officer can fix, reports and alerts. Seen by the **Officer** and **Admin** roles, and the owner.
-- **#events**: event posts and reminders. Everyone can read it; only Alagos posts, and members answer with the buttons.
+- **#events**: event posts and reminders. Everyone can read it. Only Alagos posts; members answer with the buttons.
 - **#announcements**: scheduled announcements. Everyone can read it; only Alagos posts.
 - **#claim-requests**: members' character claims. Seen by the Officer and Admin roles, and the owner.
 - **#feedback**: anonymous feedback. Seen by the Officer and Admin roles, and the owner.
 - **#feedback-answers**: officers' public replies to anonymous feedback. Everyone can read it; only Alagos posts.
 
-With **two or more games** on, each game can have its own events channel too (for example #wow-mop-events beside #dcdl-events), and each game's settings tab gets its own **Event Post** setting: a new event of that game starts there.
+With **two or more games** on, each game can have its own events channel too (for example #wow-mop-events beside #dcdl-events). Each game's settings tab gets its own **Event Post** setting, and a new event of that game starts there.
 
-Alagos needs Discord's **Manage Channels** permission for this. If it was added before that was part of its invite, the button shows a **Give Alagos the permission** link that opens Discord's own screen for your server; press **Authorize**, then the button again. Alagos only ever changes channels it made itself. If you change your Officer or Admin roles later, who can see the private channels follows. You can rename the channels or move the category; if one is deleted, Alagos tells you: pick another channel on the Channels tab, or have Alagos make it again from /setup.
+Good to know:
 
-**If Alagos loses access to one of its channels**, it tells you. To fix it: right-click the channel → **Edit Channel** → **Permissions** → add the **Alagos Guild / League Management** role → allow **View Channel** and **Send Messages** → **Save Changes**.
+- Alagos needs Discord's **Manage Channels** permission for this. If it was added before it asked for that, the button shows a **Give Alagos the permission** link. Press **Authorize** on Discord's screen, then press the button again.
+- Alagos only ever changes channels it made itself.
+- If you change your Officer or Admin roles later, who can see the private channels follows.
+- You can rename the channels or move the category. If one is deleted, Alagos tells you: pick another channel on the Channels tab.
 
-**Or pick your own channels.** On the **Channels** tab, the two buttons open forms with a channel picker for each kind of channel. The ones that matter most:
+**If Alagos loses access to one of its channels**, it tells you. To fix it:
+
+1. Right-click the channel → **Edit Channel** → **Permissions**.
+2. Add the **Alagos Guild / League Management** role.
+3. Allow **View Channel** and **Send Messages**, then **Save Changes**.
+
+### Pick your own
+
+On the **Channels** tab, the two buttons open forms with a channel picker for each kind. The ones that matter most:
 
 - **Officer Log**: game and event problems an officer can fix, and reports. Set this first.
-- **Audit Log**: problems only an admin or the owner can fix (permissions, channels, roles, your plan). Keep it to admins. Each log is the other's fallback.
+- **Audit Log**: problems only an admin or the owner can fix (permissions, channels, roles, your plan). Keep it to admins.
 - **Event Post**: where new events are posted.
 - **Event Reminder**: where reminders go. Without it, reminders go to the event's own channel.
 - **Announcements**: where a new scheduled announcement starts.
-- **Claim Requests**: where members' character claims wait for an officer. Without it, they go to the Officer Log.
-- **Anonymous Feedback**: where members' anonymous feedback arrives. Without it, it goes to the Officer Log.
-- **Feedback Answers**: where public replies to feedback are posted. Pick a channel your members can read; this one has no fallback.
+- **Claim Requests**: where character claims wait for an officer. Without it, they go to the Officer Log.
+- **Anonymous Feedback**: where anonymous feedback arrives. Without it, it goes to the Officer Log.
+- **Feedback Answers**: where public replies to feedback are posted. Pick a channel your members can read. This one has no fallback.
 
-In each channel you pick, Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** (the applications channel also needs **Create Public Threads** and **Send Messages in Threads**). Every channel picker says so, and if Alagos cannot post there, the panel tells you as soon as you save. Leaving a picker empty clears that channel.
+Leaving a picker empty clears that channel. If Alagos can't post in a channel you pick, the panel tells you as soon as you save.
 
-**If Alagos cannot post somewhere.** Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** in every channel it posts in. A private channel, or a channel in a private category, keeps Alagos out until you add it: right-click the channel → **Edit Channel** → **Permissions** → add the **Alagos** role → allow those five → **Save Changes**. If a post is blocked, Alagos tries it **3 times, 5 minutes apart**, then stops trying that post and tells you once, in your log channel: which channel, what for, what is missing, and how to send the post once it is fixed (at most one message a day per channel). **🔍 Check channels** on the Channels tab checks every channel Alagos uses, including your events' own channels, and shows what to fix. Once a channel works again, the warning stops by itself. The event editor also warns as soon as it opens when Alagos can't post in that event's channel. If Alagos can't post in either log channel, the server owner gets a DM with the steps instead, at most once a day. That DM can't be switched off: it is the last way Alagos can tell you something is wrong.
+### If Alagos can't post somewhere
 
-If Alagos cannot post in your **Audit Log** channel, its notices go to your **Officer Log** instead, with a line saying so. If it cannot post in either, it cannot tell your officers anything, so it **sends the server owner a direct message** with the steps, once for each blocked log channel. This message cannot be switched off: it is the last way Alagos can tell you something is wrong.
+Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** in every channel it posts in. The applications channel also needs **Create Public Threads** and **Send Messages in Threads**. Every channel picker says so.
+
+A private channel, or one in a private category, keeps Alagos out until you add it:
+
+1. Right-click the channel → **Edit Channel** → **Permissions**.
+2. Add the **Alagos Guild / League Management** role.
+3. Allow those five permissions, then **Save Changes**.
+
+What Alagos does when a post is blocked:
+
+- It tries **3 times, 5 minutes apart**, then stops trying that post.
+- It tells you once, in your log channel: which channel, what for, what's missing, and how to send the post once it's fixed. At most one message a day per channel.
+- Once the channel works again, the warning stops by itself.
+- The event editor warns you as soon as it opens if Alagos can't post in that event's channel.
+
+**🔍 Check channels** on the Channels tab checks every channel Alagos uses, including your events' own channels, and shows what to fix.
+
+Where problems are reported:
+
+- The **Audit Log** and **Officer Log** back each other up. If Alagos can't post in your Audit Log, its notices go to your Officer Log, with a line saying so.
+- If it can't post in either, it DMs the server owner the steps, once for each blocked log channel and at most once a day. That DM can't be switched off: it's the last way Alagos can tell you something is wrong.
 
 ## 5. Decide who can do what (optional)
 
@@ -122,51 +201,105 @@ Run `/guild-settings permissions`. Each **bundle** has a role picker under it: p
 
 Server administrators always have everything. Picking `@everyone`, or a role another bot manages, is refused.
 
-**Rename titles** lets you call the bundles what your community calls them, for example "R4" for Officer. The new names show in the panel and when someone is told they do not have permission.
+**Rename titles** lets you use your community's own names, for example "R4" for Officer. The new names show in the panel and when someone is told they don't have permission.
 
-**Advanced: single actions** gives one job to another role as well, for example letting a Recruiter role **Manage the roster**. This is part of a premium plan; removing a role you added is always possible. Your Officer roles keep every job whatever you pick.
+**Advanced: single actions** gives one job to another role too, for example letting a Recruiter role **Manage the roster**. This is part of a premium plan. You can always remove a role you added. Your Officer roles keep every job whatever you pick.
 
-**More than one game or group?** Once your server has two, **By game or group** appears. There you can make someone **Game Manager** for one game, or **Group Leader** for one group, and give Officer or Senior for just that game or group (the Community plan). A Game Manager or Group Leader can open `/guild-settings permissions` themselves: they see only their own game or group, and can give the places below theirs there. A Game Manager can also change their game's settings: `/guild-settings show` opens on their game's tab.
+### More than one game or group
+
+Once your server has two, **By game or group** appears. On the Community plan you can:
+
+- make someone **Game Manager** for one game, or **Group Leader** for one group
+- give Officer or Senior for just that game or group
+
+A Game Manager or Group Leader can open `/guild-settings permissions` themselves. They see only their own game or group, and can give the places below theirs there. A Game Manager can also change their game's settings: `/guild-settings show` opens on their game's tab.
 
 ## 6. Put up the panels
 
-On the **Panels** tab, set up two panels, each a message with buttons the bot keeps up to date:
+On the **Panels** tab, set up two panels. Each is a message with buttons that Alagos keeps up to date:
 
 - **Member panel**, in a channel your members can see: **My profile**, **Claim my character**, **Send feedback** and **Help**.
-- **Officer panel**, in a channel only officers can see: **New event**, **Events**, **Record attendance**, **Roster**, **Claim requests**, **Feedback**, [**Reports**](/guides/reports/) and **Settings**, plus a game's own buttons (DC Dark Legion adds **Run train**, **Run Guardian** and **Teams**). It also shows how many claim requests and feedback items are waiting.
+- **Officer panel**, in a channel only officers can see: **New event**, **Events**, **Record attendance**, **Roster**, **Claim requests**, **Feedback**, [**Reports**](/guides/reports/) and **Settings**, plus your game's own buttons (DC Dark Legion adds **Run train**, **Run Guardian** and **Teams**). It also shows how many claim requests and feedback items are waiting.
 
-Pick the channel and tick the buttons you want. Each button opens privately, for the person who pressed it, and checks their permission as the matching command does. If a panel is deleted, the bot posts it again.
+Pick the channel and tick the buttons you want. Each button opens privately for whoever pressed it, and checks their permission like the matching command. If a panel is deleted, Alagos posts it again.
 
-**🎭 Role panels**, on the same tab, are panels of buttons members press to take a role, for example the game they play or the region they are in:
+### 🎭 Role panels
+
+Buttons members press to take a role, for example their game or region.
 
 1. **➕ New panel**: a title, a line under it, the channel, and whether members may take **any number** of its roles or **only one** (taking one drops the others).
-2. **➕ Add a role**: pick it, and give it a button label and an emoji if you like. Up to 20 roles a panel.
+2. **➕ Add a role**: pick it, and add a button label and emoji if you like. Up to 20 roles a panel.
 3. **📤 Post it.** Later changes redraw the posted panel by themselves.
 
-**A panel for the welcome flow only** needs no channel: leave **Post in** empty, and it is never posted -- its buttons appear only as a step of the 👋 welcome flow below. Give it a channel later under **Edit** to post it as well; empty the channel again and its post comes down.
+Pressing a button gives the role; pressing it again takes it away.
 
-Pressing a button gives the role; pressing it again takes it away. Roles that carry a moderation or admin permission (kick, ban, manage roles, mention everyone and so on) are never offered, so a button can never hand out power. Alagos needs **Manage Roles**, and its own role must sit above the roles it gives: in Server Settings → Roles, drag the Alagos role up. The **Free** plan allows 3 role panels, a paid plan 25.
+Good to know:
 
-**🧩 Custom panels**, on the same tab, are your own button panels, for a raid team, recruitment or your stewards:
+- **For the welcome flow only?** Leave **Post in** empty. The panel is never posted; its buttons only appear as a step of the 👋 welcome flow. Give it a channel later under **Edit** to post it too. Empty the channel again and the post comes down.
+- Roles with a moderation or admin permission (kick, ban, manage roles, mention everyone and so on) are never offered, so a button can't hand out power.
+- Alagos needs **Manage Roles**, and its role must sit above the roles it gives. In Server Settings → Roles, drag the Alagos role up.
+- The **Free** plan allows 3 role panels, a paid plan 25.
+
+### 🧩 Custom panels
+
+Your own button panels, for a raid team, recruitment or your stewards.
 
 1. **➕ New panel**: a name (only officers see it), the title on the panel and a short text.
-2. **➕ Add buttons**: any button from the member and officer panels, and **shortcuts** to things you have made: a championship's standings (and, for a league of teams, Report a result, Confirm a result and Check in), an application form's Apply, an event template's New event, or a role panel's roles. **🔗 Add a link** for your website or rules. Up to 20 buttons, 5 of them links.
+2. **➕ Add buttons**: any button from the member and officer panels, or a **shortcut** to something you've made:
+   - a championship's standings (and, for a league of teams, Report a result, Confirm a result and Check in)
+   - an application form's Apply
+   - an event template's New event
+   - a role panel's roles
+   - **🔗 Add a link** for your website or rules
+
+   Up to 20 buttons, 5 of them links.
 3. Pick a button to move it up or down, rename it, or remove it.
 4. **🔒 Who may press it**: everyone, or only the roles you choose. Discord shows a panel to everyone who can see its channel, so for a few people, also put it in a channel only they can see. Each button's own permission still applies.
 5. **📌 Post it.** Changes redraw it by themselves, and it comes back if deleted.
 
 The **Free** plan allows 2 custom panels, Premium 15.
 
-**👋 Welcome flow**, on the same tab, is one **🧙 Start here** message that walks newcomers through your server privately, step by step, with Alagos as a (light-hearted) wizard -- or plainly, for Sim Racing, Competitive and SWTOR servers:
+### 👋 Welcome flow
 
-1. **The rules**: your rules and **✅ I agree**, which gives an "agreed" role. In Discord, open your channels to that role and keep the Start here channel open to everyone: people agree before they see the rest.
-2. **Pick your roles**: one of your role panels as a step, for the games they play, their region or platform.
+One **🧙 Start here** message that walks newcomers through your server privately, step by step. Alagos speaks as a light-hearted wizard, or plainly for Sim Racing, Competitive and SWTOR servers.
+
+The steps:
+
+1. **The rules**: your rules and **✅ I agree**, which gives an "agreed" role. In Discord, open your channels to that role and keep the Start here channel open to everyone, so people agree before they see the rest.
+2. **Pick your roles**: one of your role panels, for the games they play, their region or platform.
 3. **Your character** (when a game is on): **Claim my character**, or **Add my character** if your game lets members add their own. A good moment to get everyone on the roster.
 4. **The finish**: they're all set.
 
-Press **Channel and intro** to choose the channel, add the steps from the **➕ Add a step** menu, then **📤 Post it**. Pressing **Start here** again lets people change their roles or claim later. That is the free setup. A paid plan adds **questions** whose answers give a role, show a message or open a form (a question must be answered before going on); up to five role-pick steps; your own wording on every step, the intro and the finish (and whether Alagos speaks as a wizard or plainly, whatever your game); and links on the finish.
+To set it up:
 
-A question is answered in one of three ways: **pick one of the answers**; **pick an answer, or type one under ✏️ Other…**; or **type an answer** (up to 500 characters), for things like "Which leagues have you been in?". Don't ask for anything personal, such as an email address or a real name. Each member's latest answer is kept: **📋 Answers**, on the welcome flow and on each question, shows how many picked each answer and who answered what, newest first, one answer at a time if you like, with **📄 Export CSV**. Answering again replaces a member's answer, and someone coming back does not have to answer again. Removing a question deletes its answers (Alagos says how many first). Whoever can set up the welcome flow can read the answers.
+1. Press **Channel and intro** to choose the channel.
+2. Add steps from the **➕ Add a step** menu.
+3. **📤 Post it.**
+
+Pressing **Start here** again lets people change their roles or claim later.
+
+That's the free setup. A paid plan adds:
+
+- **questions** whose answers give a role, show a message or open a form (a question must be answered before going on)
+- up to five role-pick steps
+- your own wording on every step, the intro and the finish, and whether Alagos speaks as a wizard or plainly, whatever your game
+- links on the finish
+
+#### Questions and answers
+
+A question can be answered in one of three ways:
+
+- **pick one of the answers**
+- **pick an answer, or type one under ✏️ Other…**
+- **type an answer** (up to 500 characters), for things like "Which leagues have you been in?"
+
+Don't ask for anything personal, such as an email address or a real name.
+
+**📋 Answers**, on the welcome flow and on each question, shows how many picked each answer and who answered what, newest first, one answer at a time if you like, with **📄 Export CSV**. Whoever can set up the welcome flow can read them.
+
+- Each member's latest answer is kept. Answering again replaces it.
+- Someone coming back doesn't have to answer again.
+- Removing a question deletes its answers. Alagos says how many first.
 
 ## 7. Make your first event
 
@@ -175,36 +308,95 @@ Run `/event-create` with a title, a date (`YYYY-MM-DD`) and a time (`HH:MM`, 24-
 - **Core Info**: title, description, event type, banner.
 - **Schedule**: channel, time, duration, and whether it repeats (weekly, every two weeks, every other day).
 - **Signups**: whether members can sign up, the answer buttons and their labels, a limit on numbers, when signups close, and whether attendance is recorded.
-- **Notifications**: a reminder before it starts, a role to ping, and how early each week's event is posted. Alagos can ping any role, as it has **Mention Everyone**. A server that added Alagos before it asked for that: the role must allow **@mention by anyone** (Server Settings → Roles → the role), and the editor warns you when it does not.
+- **Notifications**: a reminder before it starts, a role to ping, and how early each week's event is posted.
 
-**💾 Save** keeps your changes; **📢 Post to channel** puts the event up for members. `/event-list` reopens the editor later. The Officers guides cover events in detail.
+**💾 Save** keeps your changes. **📢 Post to channel** puts the event up for members. `/event-list` reopens the editor later. The Officers guides cover events in detail.
+
+Alagos can ping any role, as it has **Mention Everyone**. If your server added Alagos before it asked for that, the role must allow **@mention by anyone** (Server Settings → Roles → the role). The editor warns you when it doesn't.
 
 ## 8. Playing DC Dark Legion?
 
-Run `/guild-settings modules` and press **Switch on** beside DC Dark Legion. Its commands appear within a few seconds. The [**DC Dark Legion setup**](/guides/dcdl-setup/) guide covers its extra channels, Guardian cities and schedules. Switching a module off hides it and keeps all its data.
+Run `/guild-settings modules` and press **Switch on** beside DC Dark Legion. Its commands appear within a few seconds. The [**DC Dark Legion setup**](/guides/dcdl-setup/) guide covers its extra channels, Guardian cities and schedules.
+
+Switching a module off hides it and keeps all its data.
 
 ## 9. Your plan and the support server
 
-New servers start on the **Free** plan: up to 5 upcoming one-off events and 3 repeating events at a time. Weekly occurrences of a repeating event do not count. `/tier view` shows your plan and what you are using.
+New servers start on the **Free** plan: up to 5 upcoming one-off events and 3 repeating events at a time. Weekly occurrences of a repeating event don't count. `/tier view` shows your plan and what you're using.
 
-Anything that needs a paid plan says so before you press it, on a server that does not have that plan: a button reads, for example, **📄 CSV (Premium)**, and a choice in a form or menu reads **· requires a Premium subscription**. A few things need **Community** and say so. On a plan that includes them, the marks are not shown.
+Anything that needs a paid plan is marked, on a server without that plan:
 
-**A free trial of Premium.** When Alagos joins your server for the first time, your server gets Premium free for 30 days: the welcome message says until when, and so does `/tier view`. If the Alagos team gave you a code instead, press **🎟️ Redeem a code** on `/tier view` (on the Free plan, for whoever manages settings). Premium is on until the date shown there, and your officers' log channel is told three days before it ends. When it ends, the server goes back to Free and nothing is deleted. Each server can have one free trial.
+- a button reads, for example, **📄 CSV (Premium)**
+- a choice in a form or menu reads **· requires a Premium subscription**
+- a few things need **Community** and say so
 
-**A Premium pass.** Sometimes, for example on Black Friday, Premium is sold for 3, 6 or 12 months as a one-time purchase that does not renew. Whoever buys it presses **🎟️ Apply my Premium pass** on `/tier view` in the server it is for (they need to be able to change its settings). Once applied it stays with that server. A second pass starts when the first ends. Your officers' log channel is told a month before it ends and again 3 days before; when it ends, the server goes back to Free and nothing is deleted.
+On a plan that includes them, the marks aren't shown.
 
-`/tier view` also has **🎫 Get support server token**. Join the Alagos support server, press **Verify your server** on its pinned message and paste the token: you get the role for your plan, and can report bugs, request features and ask for help there. A token works once and lasts 24 hours.
+### A free trial of Premium
+
+When Alagos joins your server for the first time, you get Premium free for 30 days. The welcome message and `/tier view` say until when.
+
+- Got a code from the Alagos team instead? Press **🎟️ Redeem a code** on `/tier view` (on the Free plan, for whoever manages settings). Premium is on until the date shown there.
+- Your officers' log channel is told three days before it ends.
+- When it ends, the server goes back to Free. Nothing is deleted.
+- Each server can have one free trial.
+
+### A Premium pass
+
+Sometimes, for example on Black Friday, Premium is sold for 3, 6 or 12 months as a one-time purchase that doesn't renew.
+
+- Whoever buys it presses **🎟️ Apply my Premium pass** on `/tier view` in the server it's for. They need to be able to change its settings.
+- Once applied, it stays with that server. A second pass starts when the first ends.
+- Your officers' log channel is told a month before it ends, and again 3 days before.
+- When it ends, the server goes back to Free. Nothing is deleted.
+
+### The support server
+
+1. On `/tier view`, press **🎫 Get support server token**. A token works once and lasts 24 hours.
+2. Join the Alagos support server and press **Verify your server** on its pinned message.
+3. Paste the token.
+
+You get the role for your plan, and can report bugs, request features and ask for help there.
 
 ## Extras
 
-- **✏️ What kind of group** on the **Overview** tab renames what Alagos calls your group ("League" for DC Dark Legion, "Guild" with no game) -- for example **Alliance** / **Alliances**. Leave it blank to go back to the default.
-- **🏷️ Event types** on the **Features & limits** tab adds your own event types beside the built-in ones (5 on the Free plan, 25 on paid plans). A type an event has used can be retired but not deleted.
-- **✏️ Edit features & limits** on the **Features & limits** tab turns automatic discussion threads on event posts on or off (on by default), and holds the smaller settings: how long attendance can be edited, how often unclaimed players are reminded, how long handled feedback is kept, and which day the weekly feedback summary is sent. Leave a number blank to go back to its default.
-- **📚 Game lists** on a game's tab (for games that have lists, such as classes or raids) shows the choices Alagos offers for that game. If something is missing, such as a class added in a new patch, press **➕ Add**: it is for your server only, at once. Up to 10 additions per game on the Free plan. Renaming or hiding a built-in entry needs a paid plan. An entry a character already has is retired rather than deleted.
-- **🔔 Notifications** on the **Features & limits** tab chooses which personal messages Alagos may send members of this server (event reminders, event changes, off the bench, claim decisions, and your game's own). All are on by default; members also choose their own in `/my-profile`. Unticking one stops it for everyone.
-- **📬 Weekly summary** on the **Features & limits** tab posts last week's attendance for officers on the day you choose, at 18:00 your time: events held, attendances against the week before, by type, the most active members, and how many have gone quiet. It goes to the channel you pick, or the Officer Log. It needs a Community subscription.
-- **👥 Members** on the **Features & limits** tab chooses what happens when people join and leave. **When a member with a claimed character leaves**: tell the officers (the default), set them inactive and tell the officers (Premium), or do nothing. **When someone joins**: no greeting (the default), a greeting by DM (with a link to your 🧙 Start here message, if you have one), or a greeting posted in a channel you pick. The greeting fits your game: a welcome to the guild hall for the MMORPGs, the paddock for Sim Racing, a team welcome for Competitive, and Alagos's wizard for DC Dark Legion. On Premium you can write your own: `{member}` becomes the newcomer and `{server}` your server's name.
-- **🔒 Private feedback** on the **Overview** tab chooses the one leader who receives anonymous feedback marked **Leader only**. Their DMs must be open to server members.
+On the **Overview** tab:
+
+- **✏️ What kind of group** renames what Alagos calls your group ("League" for DC Dark Legion, "Guild" with no game), for example **Alliance** / **Alliances**. Leave it blank to go back to the default.
+- **🔒 Private feedback** chooses the one leader who receives anonymous feedback marked **Leader only**. Their DMs must be open to server members.
+
+On the **Features & limits** tab:
+
+- **🏷️ Event types** adds your own event types beside the built-in ones (5 on the Free plan, 25 on paid plans). A type an event has used can be retired but not deleted.
+- **✏️ Edit features & limits** turns automatic discussion threads on event posts on or off (on by default). It also holds smaller settings: how long attendance can be edited, how often unclaimed players are reminded, how long handled feedback is kept, and which day the weekly feedback summary is sent. Leave a number blank to go back to its default.
+- **🔔 Notifications** chooses which personal messages Alagos may send members of this server: event reminders, event changes, off the bench, claim decisions, and your game's own. All are on by default. Members also choose their own in `/my-profile`. Unticking one stops it for everyone.
+- **📬 Weekly summary** posts last week's attendance for officers on the day you choose, at 18:00 your time: events held, attendances against the week before, by type, the most active members, and how many have gone quiet. It goes to the channel you pick, or the Officer Log. It needs a Community subscription.
+- **👥 Members** chooses what happens when people join and leave:
+  - **When a member with a claimed character leaves**: tell the officers (the default), set them inactive and tell the officers (Premium), or do nothing.
+  - **When someone joins**: no greeting (the default), a greeting by DM (with a link to your 🧙 Start here message, if you have one), or a greeting posted in a channel you pick.
+  - The greeting fits your game: a welcome to the guild hall for the MMORPGs, the paddock for Sim Racing, a team welcome for Competitive, and Alagos's wizard for DC Dark Legion. On Premium you can write your own: `{member}` becomes the newcomer and `{server}` your server's name.
+
+On a game's tab:
+
+- **📚 Game lists** (for games with lists, such as classes or raids) shows the choices Alagos offers for that game. Something missing, such as a class from a new patch? Press **➕ Add**. It's for your server only, at once. Up to 10 additions per game on the Free plan. Renaming or hiding a built-in entry needs a paid plan. An entry a character already has is retired rather than deleted.
+
+## What Alagos's permissions are for
+
+The invite asks for these. Alagos is never an administrator.
+
+- **View Channels, Send Messages, Embed Links, Read Message History**: posting and updating its own posts.
+- **Attach Files**: event banners.
+- **Create Public Threads, Send Messages in Threads, Manage Threads**: a thread on each event.
+- **Manage Roles**: role panels and event roles. Alagos's role must sit above the roles it gives.
+- **Manage Channels**: making its own channels, only when you ask.
+- **Manage Messages**: clearing old event posts, only when you ask.
+- **Mention Everyone**: so an event can ping any role.
+- **Use External Emoji**: your server's own emoji.
+- **View Audit Log**: to see who added Alagos, so setup goes to them.
+
+Added Alagos before some of these were asked for? Press **🔑 Give Alagos its permissions** on the setup checklist.
+
+A channel can still block Alagos, as officer-only channels often do. Alagos tells you which permission is missing; see **If Alagos can't post somewhere** above.
 {% endraw %}
 
 </div>

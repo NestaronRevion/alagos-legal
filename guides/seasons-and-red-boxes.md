@@ -18,15 +18,21 @@ description: "How Gotham and Krypton Rush seasons work, and how to hand out Red 
 <div class="wrap" markdown="1">
 
 {% raw %}
-The game gives the league a number of Red Boxes to hand out after Gotham and Krypton Rush rounds. Alagos tracks the seasons, works out who is eligible from **confirmed attendance**, and makes sure nobody gets more than one box per round. Awarding needs **Give Red Boxes**; repairing seasons needs **Manage seasons** (officers have both by default).
+After Gotham and Krypton Rush rounds, the game gives your league Red Boxes to hand out. Alagos tracks the seasons, works out who's eligible from **confirmed attendance**, and makes sure nobody gets more than one box per round.
+
+- Awarding needs **Give Red Boxes**.
+- Repairing seasons needs **Manage seasons**.
+- Officers have both by default.
 
 ## Gotham seasons
 
-A Gotham season is four weeks: a **Battle for Gotham** (BfG) opens it, then three **Ultimate** weeks follow. Alagos tracks one round of boxes each season:
+A Gotham season is four weeks: a **Battle for Gotham** (BfG) opens it, then three **Ultimate** weeks.
+
+Alagos tracks one round of boxes each season:
 
 - **BfG**: 1 box, for someone who attended that season's Battle for Gotham.
 
-The **Ultimate** now gives the league 10, 8, 6 or 5 Red Boxes by placement, which is not worth sharing out by hand, so Alagos no longer tracks them. The season report still shows who came to each Ultimate, and Ultimate boxes given before are still in the history.
+The **Ultimate** now gives the league 10, 8, 6 or 5 boxes by placement. That's not worth sharing out by hand, so Alagos doesn't track them. The season report still shows who came to each Ultimate, and Ultimate boxes given before are still in the history.
 
 **Seasons open themselves**: confirming attendance on a Battle for Gotham opens a new season. So record the BfG's attendance before awarding its box.
 
@@ -35,47 +41,59 @@ The **Ultimate** now gives the league 10, 8, 6 or 5 Red Boxes by placement, whic
 Once a Battle for Gotham has started, its post shows **🎁 Award BfG Box** and **📊 Season report**. An Ultimate's post shows **📊 Season report** only.
 
 1. Press **🎁 Award BfG Box**.
-2. Pick the player from the list of eligible players. It shows how many are left, for example "0 of 1 awarded · 1 left".
+2. Pick the player from the eligible list. It shows how many are left, for example "0 of 1 awarded · 1 left".
 3. Once the box is given, the button says so.
 
-A BfG box can only be given from the season's own Battle for Gotham post. **📊 Season report** shows who attended, who has been given a box, and who is still eligible.
+A BfG box can only be given from that season's own Battle for Gotham post.
+
+**📊 Season report** shows who attended, who's been given a box, and who's still eligible.
 
 ## Krypton Rush (AKR) seasons
 
-AKR seasons are fixed four-week blocks. Anyone who attended a Krypton Rush event in the season is eligible for one box. The number of boxes depends on the league's **tier** and **placement**: from 5 for a 1st-place Legend league down to none for lower placements.
+AKR seasons are fixed four-week blocks. Anyone who attended a Krypton Rush event in the season is eligible for one box.
+
+How many boxes you get depends on the league's **tier** and **placement**: from 5 for a 1st-place Legend league down to none for lower placements.
 
 ## Awarding AKR boxes
 
-Open **📊 Reports** on the officer panel → **⚡ AKR season** and pick the season:
+Open **📊 Reports** on the officer panel → **⚡ AKR season**, and pick the season. Then:
 
-1. **🎁 Record AKR result, then award**: choose the league's tier and placement.
-2. **🎁 Award Red Boxes (N left)**: tick up to that many players at once.
+1. Press **🎁 Record AKR result, then award** and choose the league's tier and placement.
+2. Press **🎁 Award Red Boxes (N left)** and tick up to that many players.
 
-If the result was entered wrongly, **Change result** fixes it, as long as the new result still covers the boxes already given.
+Entered the wrong result? **Change result** fixes it, as long as the new result still covers the boxes already given.
 
 ## A box given by mistake
 
-For **7 days** after a box is given, it can be taken back. Open the season's report (**📊 Reports** → **Gotham season** or **AKR season**) and press **↶ Remove an award**:
+You can take a box back for **7 days** after it's given. You need **Give Red Boxes**.
 
-1. Pick the award from the list (only awards from the last 7 days are shown).
-2. Type why it is being removed, for example "Given to the wrong player: it was meant for Raven". A reason is required.
-3. Press **Submit**. The box is removed, the player can be given one again this season, and the reason is kept in the record of changes.
+1. Open the season's report (**📊 Reports** → **Gotham season** or **AKR season**).
+2. Press **↶ Remove an award**.
+3. Pick the award. Only awards from the last 7 days are listed.
+4. Type why, for example "Given to the wrong player: it was meant for Raven". A reason is required.
+5. Press **Submit**.
 
-After 7 days an award is locked: it is the record of what people were actually given. Removing needs **Give Red Boxes**.
+The box is removed and the player can be given one again this season. The reason is kept in the record of changes.
+
+After 7 days an award is locked: it's the record of what people were actually given.
 
 ## Repairing seasons
 
-Normally nothing needs doing. If something looks wrong:
+Usually nothing needs doing. If something looks wrong:
 
-- `/gotham-season list` shows each season's dates, events and boxes, and warns about a season with no opening event (its BfG boxes cannot be given until it has one).
-- `/gotham-season link` attaches a season's Battle for Gotham to it.
-- `/gotham-season create` adds a season by hand, from its opening event or a date.
-- `/gotham-season delete` removes a season, but only one with no boxes given: awards are a record of what people received. Boxes given in the last 7 days can be removed first (above).
-- `/akr-season list` shows the AKR seasons; `/akr-season set-start` sets when season 1 began if the automatic guess is wrong. It cannot be changed while boxes are recorded; boxes from the last 7 days can be removed first (above), older ones cannot.
+- `/gotham-season list`: each season's dates, events and boxes. It warns about a season with no opening event (its BfG box can't be given until it has one).
+- `/gotham-season link`: attaches a season's Battle for Gotham to it.
+- `/gotham-season create`: adds a season by hand, from its opening event or a date.
+- `/gotham-season delete`: removes a season, but only one with no boxes given. Remove boxes from the last 7 days first (above).
+- `/akr-season list`: the AKR seasons.
+- `/akr-season set-start`: sets when season 1 began, if the automatic guess is wrong. It can't be changed while boxes are recorded. Boxes from the last 7 days can be removed first (above); older ones can't.
 
 ## Red Box history
 
-**📊 Reports** → **🎁 Red Box history** shows everyone's boxes, most recent first, for example "S10 B · S9 U" (B for Battle for Gotham, U for an Ultimate box given before Alagos stopped tracking them).
+**📊 Reports** → **🎁 Red Box history** shows everyone's boxes, most recent first, for example "S10 B · S9 U".
+
+- **B**: Battle for Gotham.
+- **U**: an Ultimate box, given before Alagos stopped tracking them.
 {% endraw %}
 
 </div>

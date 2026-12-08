@@ -18,35 +18,48 @@ description: "The reports: attendance, who has gone quiet and what is scheduled.
 <div class="wrap" markdown="1">
 
 {% raw %}
-Press **📊 Reports** on the officer panel (set it up on the **Panels** tab of `/guild-settings show`). It needs **Open the reports**, which officers have. The reports open **only for the person who pressed**, so several officers can read different ones at once.
+Press **📊 Reports** on the officer panel. Set the panel up on the **Panels** tab of `/guild-settings show`.
 
-A reports panel posted with the old `/reports` command keeps working, but the command is gone: the officer panel replaces it.
+- It needs **Open the reports**, which officers have.
+- Reports open **only for the person who pressed**, so several officers can read different ones at once.
+- A panel posted with the old `/reports` command still works, but the command is gone. Use the officer panel.
 
 ## Attendance
 
-**📊 Attendance** shows who has been turning up, three ways:
+**📊 Attendance** shows who's been turning up, three ways:
 
-- **By member**: each player's attendances and their share of the events held, with their most-attended event types. **Fewest first** turns the list round.
+- **By member**: each player's attendances, their share of the events held, and their most-attended event types. **Fewest first** reverses the list.
 - **By event type**: how many events of each type were held, the average turnout, and the best and lowest.
-- **Week by week**: attendances each week as a bar, to see the trend.
+- **Week by week**: attendances each week as a bar, to show the trend.
 
-Pick the period (7, 30 or 90 days, or all history) and one event type, or every type. Only events whose attendance was saved count, so an event that never records attendance does not make everyone look absent. The free plan looks back 30 days; Premium sees all history and can **📄 Export CSV** of any of the three. On Free, the longer periods and **📄 Export CSV (Premium)** are marked, so you can see what Premium adds.
+Pick a period (7, 30 or 90 days, or all history) and one event type or all of them.
+
+Only events whose attendance was saved count. So an event that never records attendance doesn't make everyone look absent.
+
+- **Free** looks back 30 days. The longer periods and **📄 Export CSV (Premium)** are marked, so you can see what Premium adds.
+- **Premium** sees all history and can **📄 Export CSV** of any of the three.
 
 ## Past events
 
-**📜 Past events** lists the events that have ended, newest first, with how many signed up and how many attended. Pick the period and an event type, then **Open an event…** to see its sign-ups as they were (each answer, and on a role-slot event who was in a slot and who was on the bench) and who attended, with who recorded it and when.
+**📜 Past events** lists ended events, newest first, with how many signed up and how many attended.
 
-It reads Alagos's records, not the channel, so it still works after the event's messages are removed (see **After an event ends** in Running events). The free plan looks back 30 days; Premium sees all history and can **📄 Export CSV** of an event.
+1. Pick a period and an event type.
+2. Press **Open an event…**.
+3. See its sign-ups as they were (each answer, and on a role-slot event who was in a slot or on the bench), who attended, and who recorded it and when.
+
+It reads Alagos's records, not the channel, so it works after the event's messages are removed (see **After an event ends** in Running events).
+
+Free looks back 30 days. Premium sees all history and can **📄 Export CSV** of an event.
 
 ## Everyday reports
 
-- **💤 Who's gone quiet**: active players (not on leave) grouped by how long since their last confirmed attendance: never, 60+ days, 30–59 days and 14–29 days, with the date and the days since. Players seen in the last 14 days are just counted.
+- **💤 Who's gone quiet**: active players (not on leave), grouped by time since their last confirmed attendance: never, 60+ days, 30–59 days and 14–29 days. Each shows the date and days since. Players seen in the last 14 days are just counted.
 
 ## For officers
 
-- **📅 What's scheduled**: the next 7 days of events and the health of each repeating event. It flags anything that did not post or is missing its reminders, and **🔧 Re-arm** fixes those. Needs **Manage events**.
+- **📅 What's scheduled**: the next 7 days of events, and the health of each repeating event. It flags anything that didn't post or is missing its reminders. **🔧 Re-arm** fixes those. Needs **Manage events**.
 
-In a server playing DC Dark Legion, the panel also has its Gotham, Krypton Rush, train and Guardian reports: see [**DC Dark Legion reports**](/guides/dcdl-reports/).
+In a server playing DC Dark Legion, the panel also has Gotham, Krypton Rush, train and Guardian reports. See [**DC Dark Legion reports**](/guides/dcdl-reports/).
 
 Every report has **◀ Back** to the panel.
 {% endraw %}

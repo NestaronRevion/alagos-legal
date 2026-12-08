@@ -18,17 +18,25 @@ description: "Adding your characters with their profession and build, and signin
 <div class="wrap" markdown="1">
 
 {% raw %}
-In a Guild Wars 2 guild you add your own characters, and sign up by the role you are playing.
+Add your characters once, then sign up by the role you're playing.
 
 ## Add your character
 
-Open `/my-profile`, then the Guild Wars 2 tab, then **👤 My characters** and **➕ Add my character**. Give its **name**, its **profession**, and, if you like, your **account name** (Name.1234) and a logs link. Then open it and pick the **build** you play (the core profession or an elite specialization) and a second build if you have one. **✏️ Edit** holds a build link or a note.
+1. Open `/my-profile`, then the Guild Wars 2 tab.
+2. Press **👤 My characters**, then **➕ Add my character**.
+3. Give its **name** and **profession**. Your **account name** (Name.1234) and a logs link are optional.
+4. Open the character and pick the **build** you play (the core profession or an elite specialization), and a second build if you have one.
+
+**✏️ Edit** holds a build link or a note.
 
 ## Sign up for a squad
 
-Press the role you are playing tonight: **Tank**, **Healer**, **Support** (boons) or **DPS**. Alagos signs you up with your build in that role, on your main character first, then your alts. In the answer only you see, you can switch build or character; your role stays.
+Press the role you're playing tonight: **Tank**, **Healer**, **Support** (boons) or **DPS**. Alagos signs you up with your build in that role. It checks your main character first, then your alts.
 
-If your role is full you go on its **bench** and move up by yourself; Alagos tells you in a DM.
+Good to know:
+
+- In the reply only you see, you can switch build or character. Your role stays the same.
+- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
 {% endraw %}
 
 </div>

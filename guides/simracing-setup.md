@@ -18,37 +18,60 @@ description: "Switching on Sim Racing, your first championship, the grid and res
 <div class="wrap" markdown="1">
 
 {% raw %}
-The Sim Racing module runs championships for any sim: a grid with reserves, results, standings that keep themselves up to date, and stewards for incidents. Finish [**Setting up Alagos**](/guides/setting-up/) first.
+Championships for any sim: a grid with reserves, results, standings that update themselves, and stewards for incidents. Finish [**Setting up Alagos**](/guides/setting-up/) first.
 
 ## 1. Switch it on
 
-Run `/guild-settings modules` and press **Switch on** beside **Sim Racing**. Alagos calls your group a **League**; rename it with **✏️ What kind of group** on the Overview tab.
+Run `/guild-settings modules` and press **Switch on** beside **Sim Racing**.
+
+Alagos calls your group a **League**. To rename it, press **✏️ What kind of group** on the Overview tab.
 
 ## 2. Drivers
 
-Your members add their own driver from **My profile**: their name, nationality, preferred car number, and the ids results are matched by (Steam id for ACC and Le Mans Ultimate, iRacing customer id, or their EA, PSN or Xbox name). Officers can add or fix anyone's.
+Members add their own driver from **My profile**, with:
+
+- their name, nationality and preferred car number;
+- the id their results are matched by: Steam id (ACC and Le Mans Ultimate), iRacing customer id, or their EA, PSN or Xbox name.
+
+Officers can add or fix anyone's.
 
 ## 3. Your first championship
 
-On the **Features & limits** tab press **🏆 Championships**, then **➕ New championship**: a name, the sim, and what each round has (race only, qualifying and a race, a sprint and a feature, or two races). Then, in the championship:
+1. On the **Features & limits** tab, press **🏆 Championships**, then **➕ New championship**.
+2. Give a name, the sim, and what each round has: race only, qualifying and a race, a sprint and a feature, or two races.
+3. Set up the championship with these buttons:
 
-- **🏎️ Classes & teams**: classes such as "GT3: 20" (the cars each has on the grid), or none for one grid; your teams.
-- **🧮 Points**: F1, IndyCar-style, MotoGP-style or one point per car beaten. Your own table, bonus points for pole and fastest lap, and dropped rounds are Premium.
-- **👥 Entries**: each driver with a car number, a team, a class, and full-time, reserve or guest (a guest races and scores nothing). Two to four drivers can share a car for endurance races.
+- **🏎️ Classes & teams**: classes such as "GT3: 20" (cars per class on the grid), or none for one grid. Add your teams.
+- **🧮 Points**: F1, IndyCar-style, MotoGP-style, or one point per car beaten. Premium adds your own table, bonus points for pole and fastest lap, and dropped rounds.
+- **👥 Entries**: each driver's car number, team and class, and whether they're full-time, reserve or guest. A guest races but scores nothing. Two to four drivers can share a car for endurance races.
 - **🗓️ Rounds**: make your events first (the Sim Racing templates are ready), then add them as rounds. A repeating event keeps making rounds.
-- **✏️ Settings**: set it **Running** when the season starts. The free plan runs one championship at a time.
+- **✏️ Settings**: set it to **Running** when the season starts.
+
+The free plan runs one championship at a time.
 
 ## 4. The grid and reserves
 
-A round's post signs drivers up to the grid, one button per class. Full-time drivers get their seat before reserves, whenever they sign up; a reserve fills a seat a full-timer gives up, and moves up by themselves with a direct message. Officers can still move anyone with 👥 Roles.
+Each round's post has a sign-up button per class.
+
+- Full-time drivers get their seat before reserves, whenever they sign up.
+- A reserve fills a seat a full-timer gives up. They move up by themselves and get a direct message.
+- Officers can still move anyone with 👥 Roles.
 
 ## 5. Stewards
 
-In **⚖️ Stewarding** choose the stewards' channel (reports go there, each with a thread), an optional decisions channel, and how long after a round drivers can report (48 hours by default). Give your stewards the **Steward championships** permission in the permissions panel, alone or with the Officer bundle. Penalty points and race bans are Premium.
+In **⚖️ Stewarding**, choose:
+
+- the stewards' channel (each report goes there, with its own thread);
+- a decisions channel (optional);
+- how long after a round drivers can report (48 hours by default).
+
+Then give your stewards the **Steward championships** permission in the permissions panel, on its own or with the Officer bundle.
+
+Penalty points and race bans are Premium.
 
 ## 6. The standings post
 
-**📌 Post the standings** puts them in a channel your drivers can see. It updates itself a few seconds after every result or penalty, and is posted again if someone deletes it.
+**📌 Post the standings** puts them in a channel your drivers can see. It updates a few seconds after every result or penalty. If someone deletes it, it's posted again.
 {% endraw %}
 
 </div>

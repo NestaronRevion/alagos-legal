@@ -18,22 +18,22 @@ description: "Gotham and Krypton Rush seasons, Red Box history, and the train an
 <div class="wrap" markdown="1">
 
 {% raw %}
-These are on the same **📊 Reports** panel as the core reports (see [**Reports**](/guides/reports/)), in a server with DC Dark Legion switched on.
+These are on the **📊 Reports** panel with the core reports (see [**Reports**](/guides/reports/)), once DC Dark Legion is switched on. Every report has **◀ Back** to the panel.
 
-Open to everyone:
+## Open to everyone
 
-- **🏙️ Gotham season**: who attended the season's Battle for Gotham and its Ultimates, and who holds a box.
-- **⚡ AKR season**: the season's Krypton Rush events and who attended how many. Officers also award AKR boxes here (see [**Seasons and Red Boxes**](/guides/seasons-and-red-boxes/)).
+- **🏙️ Gotham season**: who came to the season's Battle for Gotham and its Ultimates, and who holds a box.
+- **⚡ AKR season**: the season's Krypton Rush events and how often each player came. Officers award AKR boxes here too (see [**Seasons and Red Boxes**](/guides/seasons-and-red-boxes/)).
 - **🎁 Red Box history**: every player's boxes, most recent first.
 
-Rotation reports (need **See rotation reports**, seniors and officers by default):
+## Rotation reports
 
-- **🚂 Train pool by seat**: who is eligible this week, the Conductor group, who is kept off carriages, and each carriage's seat preferences.
-- **🎟️ Not on the train yet**: who is still waiting for a turn this cycle.
+These need **See rotation reports** (seniors and officers by default).
+
+- **🚂 Train pool by seat**: who's eligible this week, the Conductor group, who's kept off carriages, and each carriage's seat preferences.
+- **🎟️ Not on the train yet**: who's still waiting for a turn this cycle.
 - **🕐 Last train ride**: when each player last rode, oldest first.
 - **🛡️ Guardian pool**, **🏙️ No Guardian post yet** and **🕐 Last Guardian post**: the same for Guardian.
-
-Every report has **◀ Back** to the panel.
 {% endraw %}
 
 </div>

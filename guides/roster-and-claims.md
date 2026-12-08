@@ -18,84 +18,125 @@ description: "Adding and editing players, bulk updates, CSV files, and approving
 <div class="wrap" markdown="1">
 
 {% raw %}
-The roster is the league's list of players. Attendance, reports, claims and every rotation work from it, so a name must be on the roster before anyone can be confirmed for an event or claim it. Managing it needs the **Manage the roster** permission; approving claims needs **Review claims** (officers have both by default).
+The roster is your list of players. Attendance, reports, claims and rotations all use it. A name must be on the roster before anyone can be confirmed for an event or claim it.
+
+- Managing the roster needs **Manage the roster**.
+- Approving claims needs **Review claims**.
+
+Officers have both by default.
 
 ## The roster manager
 
-Run `/roster` in an officers' channel. It posts a roster panel that stays there for officers to use, 15 players a page, with **⏮ First**, **◀ Prev**, **Next ▶** and **Last ⏭**. **Inactive** and **On leave** show or hide those players.
+Run `/roster` in an officers' channel. It posts a roster panel that stays there for officers, 15 players a page.
 
-Pick a player from the menu to open the **player editor**, privately: only you see it, and the shared panel stays as it is for everyone else.
+- Page with **⏮ First**, **◀ Prev**, **Next ▶** and **Last ⏭**.
+- **Inactive** and **On leave** show or hide those players.
+- Pick a player from the menu to open the **player editor**. Only you see it; the shared panel doesn't change.
 
 ## Adding a player
 
-Press **Add** and type the in-game name exactly as the game shows it (and, with DC Dark Legion, their power if you know it). A name already on the roster is refused, whatever its capitals.
+Press **Add** and type the in-game name exactly as the game shows it. With DC Dark Legion, add their power if you know it. A name already on the roster is refused, whatever its capitals.
 
 ## The player editor
 
-**Core**: the name, whether they are active, on leave, their previous leagues and who referred them. In a server with DC Dark Legion it also has power and rank, plus the **Train seats** and **Events** tabs for train seats and the events they can make. Other games (World of Warcraft, SWTOR, Guild Wars 2, Final Fantasy XIV, Sim Racing, Competitive) have more details than fit beside the player's, so they are on a **Character** tab: class, spec, item level and the like for the player's main character. With two or more games that have player details, a menu on the Core tab picks which game's details to show.
+The **Core** tab has the name, active, on leave, previous leagues and who referred them.
+
+- **DC Dark Legion** adds power and rank, plus **Train seats** and **Events** tabs.
+- **Other games** (World of Warcraft, SWTOR, Guild Wars 2, Final Fantasy XIV, Sim Racing, Competitive) put the main character's details on a **Character** tab: class, spec, item level and the like.
+- With two or more games that have player details, a menu on the Core tab picks which game to show.
+
+Saving:
 
 - **Active** and **On leave** save the moment you press them.
-- Everything else collects until you press **Review changes**, which shows before and after; **Confirm save** saves it.
+- Everything else waits until you press **Review changes**, which shows before and after. Press **Confirm save** to save.
 
-**Renaming** a player carries their whole history with them: past attendance and awards follow the new name.
+What the settings mean:
 
-**Inactive** is for players who have left: they drop out of attendance lists, rotations and reports but keep their history. Prefer it to deleting.
-
-**On leave** is temporary: rotations and team lists leave the player out until it is cleared. Players can set it themselves in `/my-profile`.
+- **Renaming** keeps the player's whole history: past attendance and awards follow the new name.
+- **Inactive** is for players who've left. They drop out of attendance lists, rotations and reports, but keep their history. Use it instead of deleting.
+- **On leave** is temporary. Rotations and team lists leave the player out until it's cleared. Players can set it themselves in `/my-profile`.
 
 ## When a member leaves the server
 
-When a member who has claimed a character leaves your Discord server, the roster shows **🚪 left the server** with the date beside their Discord name, and your **Officer Log** gets a notice with two buttons:
+When a member who claimed a character leaves your Discord server:
 
-- **Set inactive**: they drop out of attendance lists, rotations and reports, and keep their history.
-- **Keep**: nothing changes, for someone who will be back.
+- The roster shows **🚪 left the server** with the date beside their Discord name.
+- Your **Officer Log** gets a notice with **Set inactive** (they drop out of lists, rotations and reports, and keep their history) or **Keep** (nothing changes, for someone who'll be back).
 
-If they rejoin, the date goes and the officers are told again, with **Set active again** if they were set inactive. Their automatic roles come back with them.
+If they rejoin, the date goes and officers are told again, with **Set active again** if they were set inactive. Their automatic roles come back too.
 
-On **Guild Settings → Features & limits → 👥 Members** you choose what happens: tell the officers (the default), **set them inactive automatically and tell the officers** (Premium), or do nothing (the roster still shows it). Members who never claimed a character are not on the roster by their Discord account, so nothing is posted about them. Alagos also checks once a day for anyone who left while it was offline; the first check only marks the roster.
+To choose what happens, open **Guild Settings → Features & limits → 👥 Members**:
+
+- Tell the officers (the default).
+- **Set them inactive automatically and tell the officers** (Premium).
+- Do nothing. The roster still shows it.
+
+Members who never claimed a character aren't on the roster by their Discord account, so nothing is posted about them. Alagos also checks once a day for anyone who left while it was offline. The first check only marks the roster.
 
 ## The Claim tab: who a player is on Discord
 
-A claim links a player to a Discord account. The Claim tab shows the link and lets you **Set link** or **Clear link** directly; these happen at once. Use it to move a character from one account to another, or to link someone who cannot use `/claim`.
+A claim links a player to a Discord account. The Claim tab shows the link. **Set link** and **Clear link** work at once.
+
+Use it to move a character to another account, or to link someone who can't use `/claim`.
 
 ## Approving claims
 
-Members ask with `/claim`. Each request appears in your **Claim Requests** channel (or the Officer Log if that is not set) with three buttons:
+Members ask with `/claim`. Each request appears in your **Claim Requests** channel (or the Officer Log if that isn't set) with three buttons:
 
 - **✅ Approve**
 - **✖️ Deny**
-- **📝 Deny with reason**: the member sees your reason in a direct message.
+- **📝 Deny with reason**: the member sees your reason by DM.
 
-The member is told the outcome by direct message (if their DMs are closed, the bot tells you so you can let them know). Only one officer can decide a request; anyone pressing afterwards is told it was already decided. A character that already belongs to someone else cannot be approved for another member: move it from the Claim tab instead.
+Good to know:
 
-`/claim-requests` lists the requests still waiting, if the notices have scrolled away -- claims and character requests both.
+- The member is told the outcome by DM. If their DMs are closed, Alagos tells you, so you can let them know.
+- Only one officer can decide a request. Anyone pressing after is told it was already decided.
+- A character that belongs to someone else can't be approved for another member. Move it from the Claim tab instead.
+- `/claim-requests` lists the requests still waiting, claims and character requests both, if the notices have scrolled away.
+- When a member uses `/claim`, the player with their name is offered first ("Is this you?").
 
-**🔗 Match members** on the roster lists players nobody has claimed beside a member of your server with the same name, or one or two letters different. Check each pair, then press **Link**: the claim is approved as if they had claimed it and you approved it. When a member uses `/claim`, the player with their name is offered first ("Is this you?").
+### Match members
+
+**🔗 Match members** on the roster lists unclaimed players beside a server member with the same name, or one or two letters off. Check each pair, then press **Link**. The claim is approved as if they'd claimed it and you'd approved it.
 
 ## Members' own characters
 
 Each game's settings tab in `/guild-settings show` has **👤 Who adds characters**:
 
-- **Members add their own**: members add their main and alts themselves (the usual way in games like World of Warcraft). A member not on the roster yet is added when they add their first character.
-- **Members ask, an officer approves**: each new character waits. Its notice appears with the claim requests, with **Approve** and **Deny**; the member is told what you decided.
-- **Officers only**: as before. DC Dark Legion starts here.
+- **Members add their own**: members add their main and alts themselves, as is usual in games like World of Warcraft. A member not on the roster yet is added with their first character.
+- **Members ask, an officer approves**: each new character waits, with the claim requests, under **Approve** and **Deny**. The member is told what you decided.
+- **Officers only**: DC Dark Legion starts here.
 
-Whichever you choose, officers can always add, change or remove anyone's characters: open the player in `/roster`, go to the **Claim** tab and press **👤 Characters**. A player can have up to 10 characters in a game, and a character name is unique in a game on your server.
+Officers can always add, change or remove anyone's characters: open the player in `/roster`, go to the **Claim** tab and press **👤 Characters**.
+
+A player can have up to 10 characters in a game. A character name is unique in a game on your server.
 
 ## Updating many players at once
 
-**Bulk power** (DC Dark Legion) walks through the roster strongest first, a batch at a time: **Edit batch** opens a form with each player's current power filled in; change what has changed and leave the rest. **Finish** when done.
+### Bulk power (DC Dark Legion)
 
-**📄 CSV** (premium plans) exports and imports the roster as a spreadsheet file:
+It walks through the roster strongest first, a batch at a time.
 
-- **📤 Export roster** gives you the current roster as a file. It is also the template for an import.
-- **📥 Import a file** reads one back and shows a **preview** before anything changes: what will be updated, names it does not know (you choose which to add), and rows it could not read, with the reason.
+1. Press **Edit batch**. Each player's current power is filled in.
+2. Change what's changed and leave the rest.
+3. Press **Finish** when done.
 
-Only the columns in your file change, and an empty cell changes nothing, so a file with just `name` and `power` updates power and nothing else. Players missing from the file are left alone. If someone edits the roster between your preview and your confirm, the import is refused rather than overwrite their change.
+### CSV files (premium plans)
+
+**📄 CSV** exports and imports the roster as a spreadsheet file.
+
+- **📤 Export roster** gives you the current roster. It's also the template for an import.
+- **📥 Import a file** shows a **preview** before anything changes: what will be updated, names it doesn't know (you choose which to add), and rows it couldn't read, with the reason.
+
+Good to know:
+
+- Only the columns in your file change, and an empty cell changes nothing. A file with just `name` and `power` updates power and nothing else.
+- Players missing from the file are left alone.
+- If someone edits the roster between your preview and your confirm, the import is refused rather than overwrite their change.
 
 ## From a member's name
 
-Right-click a member, then **Apps → Edit player**, to open the player editor for the character they have claimed. With several claimed characters, it asks which.
+Right-click a member, then **Apps → Edit player**. It opens the player editor for the character they claimed. With several, it asks which.
 {% endraw %}
 
 </div>

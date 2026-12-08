@@ -18,17 +18,30 @@ description: "Adding your character with its World and jobs, and signing up for 
 <div class="wrap" markdown="1">
 
 {% raw %}
-In a Free Company you add your own character, and Alagos signs you up with the job for the role you press.
+Add your character once. Alagos then signs you up with the right job for the role you press.
 
 ## Add your character
 
-Open `/my-profile`, then the Final Fantasy XIV tab, then **👤 My characters** and **➕ Add my character**. Give its **name**, its **World**, and, if you like, your item level and FF Logs link. Then open it and pick your **main job** and **second job**, and tick **every job you play** under **🎭 Jobs I play**.
+1. Open `/my-profile`, then the Final Fantasy XIV tab.
+2. Press **👤 My characters**, then **➕ Add my character**.
+3. Give its **name** and **World**. Item level and an FF Logs link are optional.
+4. Open the character and pick your **main job** and **second job**.
+5. Under **🎭 Jobs I play**, tick **every job you play**.
 
 ## Sign up for a party
 
-Press the role you will play: **Tank**, **Pure healer**, **Barrier healer**, **Melee**, **Ranged** or **Caster**. Alagos signs you up as your main job if it plays that role, else your second job, else another job you play. The post shows you with it, like **Wol · Scholar**.
+Press the role you'll play: **Tank**, **Pure healer**, **Barrier healer**, **Melee**, **Ranged** or **Caster**. Alagos signs you up as:
 
-In the answer only you see, you can switch job or character. If your role is full you go on its **bench** and move up by yourself; Alagos tells you in a DM.
+1. your main job, if it plays that role;
+2. else your second job;
+3. else another job you play.
+
+The post shows your job, like **Wol · Scholar**.
+
+Good to know:
+
+- In the reply only you see, you can switch job or character.
+- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
 {% endraw %}
 
 </div>

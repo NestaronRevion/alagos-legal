@@ -18,7 +18,7 @@ description: "The buttons on an event post, changing your answer, and what happe
 <div class="wrap" markdown="1">
 
 {% raw %}
-Officers post events in the league's channels. Each post shows the time in your own timezone, the details, and who has signed up so far.
+Officers post events in the league's channels. Each post shows the time in your own timezone, the details, and who has signed up.
 
 ## Answering
 
@@ -28,44 +28,55 @@ Press one of the buttons under the event. Usually they are:
 - 🔶 **Tentative**
 - ⛔ **Won't Attend**
 
-Your officers may have renamed them. Alagos confirms your answer to you straight away, and your name appears under it on the post within a few seconds (when many people answer at once, the post is updated once for all of them).
+Your officers may have renamed them.
 
-The confirmation is private. After **Will Attend** or **Tentative** it has a **🔔 Notices** button: on, you get a reminder before the event and a message if it moves or is cancelled; press it to turn them off for this event only. Your notifications for every event are set in `/my-profile` (see [**Your profile**](/guides/my-profile/)).
+Alagos confirms your answer privately, straight away. Your name shows on the post within a few seconds. When lots of people answer at once, the post is updated once for all of them.
 
-**Changed your mind?** Press a different button: your answer moves. Pressing the button you already chose just tells you that you are signed up.
+After **Will Attend** or **Tentative**, the confirmation has a **🔔 Notices** button. When it's on, you get a reminder before the event and a message if it moves or is cancelled. Press it to turn them off for this event only. To change them for every event, use `/my-profile` (see [**Your profile**](/guides/my-profile/)).
 
-**Some events take more than one answer.** The post says "Multiple responses allowed". There, each button turns that answer on or off for you, and turning them all off takes you off the event.
+**Changed your mind?** Press a different button and your answer moves. Pressing the one you already chose just tells you you're signed up.
+
+**Some events take more than one answer.** The post says "Multiple responses allowed". Each button turns that answer on or off for you. Turning them all off takes you off the event.
 
 ## Events with roles
 
-Some events ask for a role, such as Tank, Healer or DPS: press your role's button (or **Sign up** and pick it). Only you see the answer, which says whether you are in, or on that role's **bench** and how far down. You move up by yourself when someone drops out.
+Some events ask for a role, such as Tank, Healer or DPS. Press your role's button, or press **Sign up** and pick it.
 
-From that answer you can pick a **second choice**, used if your role is full and the other has room; choose **which character** is coming, if you have more than one; turn this event's **🔔 Notices** on or off; or **Withdraw**. Pressing **Tentative** or **Won't Attend** gives up your role. When you move up from the bench, Alagos tells you in a DM.
+Only you see the answer. It says whether you're in, or on that role's **bench** and how far down. You move up by yourself when someone drops out, and Alagos DMs you when you do.
 
-## When you cannot sign up
+From that answer you can:
 
-The bot tells you why, privately:
+- pick a **second choice**, used if your role is full and the other has room;
+- choose **which character** is coming, if you have more than one;
+- turn this event's **🔔 Notices** on or off;
+- **Withdraw**.
+
+Pressing **Tentative** or **Won't Attend** gives up your role.
+
+## When you can't sign up
+
+Alagos tells you why, privately:
 
 - the event is **full** (the post shows the limit, for example "3/20");
-- signups have **closed** (the post says when they close);
-- the event is **restricted** to a role you do not have;
-- it has been **cancelled** or has **already started**.
+- sign-ups have **closed** (the post says when they close);
+- the event is **restricted** to a role you don't have;
+- it's been **cancelled** or has **already started**.
 
 ## The other buttons
 
-**✏️ Edit Event**, **📝 Edit Template** and **📋 Attendance** are for officers. Pressing them does nothing for anyone else.
+**✏️ Edit Event**, **📝 Edit Template** and **📋 Attendance** are for officers. They do nothing for anyone else.
 
 ## Before and after
 
-- **Reminders**: the officers may set a reminder, posted shortly before the start. If you said you will attend, you also get it in a DM, unless you have turned that off.
-- **Discussion**: each event may have its own thread under the post for questions.
-- **When it starts**: signups lock. Officers then record who actually came. Signing up is not the same as attending: only the people an officer confirms get credit.
-- **Repeating events**: each week's event is a new post with an empty list, usually posted an hour or so before it starts. Sign up again each time.
-- **A role for the event**: some events give everyone signed up a role until the event is over (the post says so), for a voice channel or a ping just for that night. It goes when you withdraw, and comes off by itself afterwards.
+- **Reminders**: officers may post a reminder shortly before the start. If you said you'll attend, you also get it by DM, unless you've turned that off.
+- **Discussion**: an event may have its own thread under the post for questions.
+- **When it starts**: sign-ups lock and officers record who actually came. Only the people an officer confirms get credit. Signing up isn't the same as attending.
+- **Repeating events**: each week is a new post with an empty list, usually posted an hour or so before it starts. Sign up again each time.
+- **A role for the event**: some events give everyone signed up a role until it's over (the post says so), for a voice channel or a ping just for that night. It goes when you withdraw, and comes off by itself afterwards.
 
 ## Your name in the lists
 
-If you have claimed your character, lists show your in-game name. Otherwise they show your server nickname. See [**Claiming your character**](/guides/claiming/).
+If you've claimed your character, lists show your in-game name. Otherwise they show your server nickname. See [**Claiming your character**](/guides/claiming/).
 {% endraw %}
 
 </div>

@@ -18,39 +18,70 @@ description: "Fixtures, entering or correcting a result, settling disputes, and 
 <div class="wrap" markdown="1">
 
 {% raw %}
-How to run a league of teams week to week once an admin has set it up (see [**Competitive/PvP setup**](/guides/fps-setup/)).
+Running a league of teams week to week, once an admin has set it up (see [**Competitive/PvP setup**](/guides/fps-setup/)).
 
 ## Fixtures
 
-In the championship, **🗓️ Fixtures** shows a week at a time. **Make the fixture list** pairs every team with every other, once or home and away, a week apart from the date you give. **Add a match** adds one by hand (a replay, a playoff). Pick a match to open it.
+In the championship, **🗓️ Fixtures** shows one week at a time. Pick a match to open it.
+
+- **Make the fixture list** pairs every team with every other, once or home and away, a week apart from the date you give.
+- **Add a match** adds one by hand (a replay, a playoff).
 
 ## Results
 
-Captains report their own results and the other team confirms them; you do not need to do anything. If you do need to, open the match and press **✏️ Enter the result** (or **Correct the result**): the maps with the home team's score first, or the series score, or which team forfeited. An officer's result counts at once.
+Captains report their own results, and the other team confirms. You don't need to do anything.
+
+To enter or fix one yourself:
+
+1. Open the match.
+2. Press **✏️ Enter the result** (or **Correct the result**).
+3. Type the maps with the home team's score first, or the series score, or pick which team forfeited.
+
+An officer's result counts at once.
 
 ## Disputes
 
-A disputed result goes to your stewards' channel as a card with its own thread, and does not count until it is settled. On the card:
+A disputed result goes to your stewards' channel as a card with its own thread. It doesn't count until it's settled. On the card:
 
-- **✏️ Set the result**: type the right result; it counts, and both teams are told.
+- **✏️ Set the result**: type the right result. It counts, and both teams are told.
 - **✅ Keep the reported result**: the result stands.
 - **⚖️ Give a penalty**: a points deduction or a warning, with a reason.
 
 ## Playoffs and cups
 
-**🏆 Playoffs** in the championship makes a single-elimination bracket. **Seed from the table** takes the top teams in order; **Seed by hand** lists teams in seed order, for a cup with no league. Choose each round's length, the final's, and whether there is a match for third place. Top seeds get a bye when the number of teams is not 4, 8, 16 or 32. Each round's match is made as soon as both teams are known, and captains report bracket results the same way. Playoff matches never change the league table.
+**🏆 Playoffs** in the championship makes a single-elimination bracket.
+
+1. Seed it: **Seed from the table** takes the top teams in order. **Seed by hand** lists teams in seed order, for a cup with no league.
+2. Choose each round's length, the final's, and whether there's a match for third place.
+
+Good to know:
+
+- Top seeds get a bye when the number of teams isn't 4, 8, 16 or 32.
+- Each next match is made as soon as both teams are known.
+- Captains report bracket results the same way.
+- Playoff matches never change the league table.
 
 ## Match times and check-in
 
-A captain sets the agreed time with **🕒 Set match time** on the standings post, and the other team is told. You can set it from a match's screen too. From 30 minutes before, each team presses **🟢 Check in**; the match line shows who has. A team that does not show: enter the result as a forfeit.
+- A captain sets the agreed time with **🕒 Set match time** on the standings post. The other team is told. You can also set it from a match's screen.
+- From 30 minutes before, each team presses **🟢 Check in**. The match line shows who has.
+- A team didn't show? Enter the result as a forfeit.
 
 ## Battle royale
 
-A championship with **Rounds** of three, four or six games is a battle royale series. Choose the **Battle royale** points (12, 9, 7 … for placing, and a point a kill). Type each game's placings with each team's kills: "Alpha 7k".
+A championship with **Rounds** of three, four or six games is a battle royale series.
+
+1. Choose the **Battle royale** points: 12, 9, 7 … for placing, and a point a kill.
+2. Type each game's placings with each team's kills: "Alpha 7k".
 
 ## In-house games
 
-On an in-house's post, **🎲 Make teams** splits the players in the slots into two teams: **Captains pick** (two captains pick in turn on a message in the channel: A, B, B, A …), or **Balanced by rank** using each player's rank for the game you choose (Premium). After the game, **🏁 Result** records who won. **📈 Ladder** shows everyone's wins and losses (Premium).
+1. On an in-house's post, press **🎲 Make teams**. It splits the players in the slots into two teams:
+   - **Captains pick**: two captains pick in turn on a message in the channel (A, B, B, A …).
+   - **Balanced by rank**: uses each player's rank for the game you choose (Premium).
+2. After the game, **🏁 Result** records who won.
+
+**📈 Ladder** shows everyone's wins and losses (Premium).
 
 ## Scrims
 

@@ -18,65 +18,94 @@ description: "Switching on a WoW version, who adds characters, raid templates an
 <div class="wrap" markdown="1">
 
 {% raw %}
-The World of Warcraft module brings raid sign-ups by class and spec, characters with their realms, the current raids as ready-made templates, and loot for your guild. Finish [**Setting up Alagos**](/guides/setting-up/) first.
+Raid sign-ups by class and spec, characters with their realm, the current raids as templates, and loot. Finish [**Setting up Alagos**](/guides/setting-up/) first.
 
 ## 1. Switch it on
 
-Run `/guild-settings modules` and press **Switch on** beside your version of the game:
+Run `/guild-settings modules` and press **Switch on** beside your version:
 
-- **WoW: Mists of Pandaria Classic**, the current Classic progression;
-- **WoW: Midnight (retail)**, the current expansion;
-- **WoW: Forever**, original Azeroth reimagined.
+- **WoW: Mists of Pandaria Classic**: the current Classic progression.
+- **WoW: Midnight (retail)**: the current expansion.
+- **WoW: Forever**: original Azeroth reimagined.
 
-A guild that plays more than one switches each on: a character in one version is a separate character from one in another. The version's tab appears in `/guild-settings show`.
+Its tab then appears in `/guild-settings show`.
 
-Switching it off later hides it and keeps everything: switching it back on brings it all back. A game you switch off can be switched on again after 7 days, or within 10 minutes if it was a misclick.
+Good to know:
+
+- Play more than one? Switch each on. A character in one version is separate from one in another.
+- Switching off hides the game and keeps everything. Switch it back on and it all returns.
+- After switching off, you can switch back on after 7 days, or within 10 minutes if it was a misclick.
 
 ## 2. Who adds characters
 
-In WoW your members add their own characters, main and alts, with their realm, class and specs. Officers can still add or fix anyone's from the roster.
+Members add their own characters, main and alts, with realm, class and specs. Officers can still add or fix anyone's from the roster.
 
-To change that, open the game's tab in `/guild-settings show` and press **👤 Who adds characters**:
+To change this, open the game's tab in `/guild-settings show` and press **👤 Who adds characters**:
 
-- **Members add their own** (the default);
-- **Members ask, an officer approves**: new characters wait in the claim requests;
+- **Members add their own** (the default).
+- **Members ask, an officer approves**: new characters wait in the claim requests.
 - **Officers only**.
 
 ## 3. Raids from templates
 
-Press **New event** (on the officer panel, or `/event-create`) and pick a template by name. A template fills in the type, the length and the role slots; you give the date and time.
+1. Press **New event** (on the officer panel, or `/event-create`).
+2. Pick a template by name. It fills in the type, length and role slots.
+3. Give the date and time.
+
+The templates:
 
 - **Mists of Pandaria Classic:** each raid at 25 (2 tanks, 6 healers, 17 damage) and 10 (2, 3, 5), such as **Siege of Orgrimmar (25)**.
-- **Midnight:** each raid as **Normal / Heroic**, which takes any number from 10 to 30 (the template starts at 25: 2 tanks, 5 healers, 18 damage), and **Mythic** at 20 (2, 4, 14), such as **The Venomous Abyss (Mythic)**. Also a Mythic+ night.
-- **Forever:** each raid as **flexible**, starting at 25 (2 tanks, 6 healers, 17 damage), such as **Onyxia's Lair (flexible)**: guilds bring different numbers for their strategy. **Start from** also offers 20 and 40.
+- **Midnight:** each raid as **Normal / Heroic** and **Mythic**, such as **The Venomous Abyss (Mythic)**, plus a Mythic+ night. Normal / Heroic takes any number from 10 to 30 and starts at 25 (2 tanks, 5 healers, 18 damage). Mythic is 20 (2, 4, 14).
+- **Forever:** each raid as **flexible**, such as **Onyxia's Lair (flexible)**. It starts at 25 (2 tanks, 6 healers, 17 damage), since guilds bring different numbers. **Start from** also offers 20 and 40.
 
-These are starting points: bring 17 or 22 by changing the slots. Change the slots on any event in its editor (**Sign-ups** → **Role slots**), where **Start from** also offers Tank / Healer / Melee / Ranged. Your own templates go in **📋 Event templates** on the **Features & limits** tab. Not running every raid? With Premium you can hide the templates you don't use there, and the raids in **📚 Game lists**.
+Templates are a starting point. To bring 17 or 22, change the slots in the event's editor (**Signups** → **Role slots**). **Start from** there also offers Tank / Healer / Melee / Ranged.
+
+Make your own templates in **📋 Event templates** on the **Features & limits** tab. With Premium you can hide templates you don't use there, and hide raids in **📚 Game lists**.
 
 ## 4. How sign-ups work
 
-The event post has a button for each role. When a member presses one, Alagos picks the spec of theirs that plays it: their main spec first, then their off-spec, then another spec of their class, on their main character first and then their alts. The post shows each name with their spec, like **Nestaron · Holy Paladin**. A member with no character yet is asked to add one first.
+The event post has a button for each role. When a member presses one, Alagos picks their spec for that role:
 
-Officers still move people between roles and the bench with **👥 Roles**.
+1. their main spec;
+2. else their off-spec;
+3. else another spec of their class.
+
+It checks their main character first, then their alts. The post shows the spec, like **Nestaron · Holy Paladin**. A member with no character is asked to add one first.
+
+Officers can still move people between roles and the bench with **👥 Roles**.
 
 ## 5. The game's lists
 
-Classes, specs, raids and (in Classic) tier tokens are in **📚 Game lists** on the game's tab. If something new appears in the game before Alagos knows it, add it there for your server.
+Classes, specs, raids and (in Classic) tier tokens are in **📚 Game lists** on the game's tab. If something new appears in the game before Alagos has it, add it there for your server.
 
 ## 6. Coming from Raid-Helper
 
-Bring your past raids with you. On the **Features & limits** tab press **📥 Import from Raid-Helper** and upload Raid-Helper's event export (the CSV) or an event's JSON from its web view. You see a preview first:
+Bring your past raids with you. It's free on every plan.
+
+1. On the **Features & limits** tab, press **📥 Import from Raid-Helper**.
+2. Upload Raid-Helper's event export (the CSV), or an event's JSON from its web view.
+3. Check the preview, then import.
+
+The preview shows:
 
 - each past event, with how many signed up, were late, benched, tentative or absent;
-- members matched to their claimed characters, with their class and spec;
-- what is left out and why: upcoming events (make those in Alagos), events from another Discord server, and events already imported.
+- members matched to their claimed characters, with class and spec;
+- what's left out and why: upcoming events (make those in Alagos), events from another Discord server, and events already imported.
 
-Raid-Helper's CSV gives no time zone, so the preview reads times in your server's time zone: press **🕒 Change time zone** if your Raid-Helper uses another. Importing the same file twice adds nothing twice. Free on every plan.
+Good to know:
 
-To bring DKP balances, put them in a file with **Name** and **Points** columns and import it in your loot pool (see the **Loot** guide).
+- Raid-Helper's CSV has no time zone, so times are read in your server's. If your Raid-Helper uses another, press **🕒 Change time zone**.
+- Importing the same file twice adds nothing twice.
+- DKP balances: put them in a file with **Name** and **Points** columns and import it in your loot pool (see the **Loot** guide).
 
 ## 7. Loot
 
-Make a pool in **💰 Loot pools** on the **Features & limits** tab and choose your guild's system: soft reserve, loot council or wishlists (free), or DKP, Zero-Sum DKP or EPGP (Premium). See the **Loot** guide.
+Make a pool in **💰 Loot pools** on the **Features & limits** tab and pick your guild's system:
+
+- Free: soft reserve, loot council or wishlists.
+- Premium: DKP, Zero-Sum DKP or EPGP.
+
+See the **Loot** guide.
 {% endraw %}
 
 </div>

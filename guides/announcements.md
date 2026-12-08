@@ -18,23 +18,28 @@ description: "Messages Alagos posts by itself, once or on a repeat: daily resets
 <div class="wrap" markdown="1">
 
 {% raw %}
-A scheduled announcement is a message Alagos posts for you: once, or on a repeat. Use it for a game's daily reset, a weekly reminder, or anything you would otherwise post by hand. This needs **Manage events** (officers by default).
+Alagos can post a message for you, once or on a repeat. Use it for a game's daily reset, a weekly reminder, or anything you'd post by hand. You need **Manage events** (officers have it by default).
 
 ## Making one
 
-Open **📢 Announcements** from `/guild-settings show` → **Features & limits**, or from the officer panel if your admins added the button. Press **➕ New announcement**:
+1. Open **📢 Announcements** from `/guild-settings show` → **Features & limits**, or from the officer panel if your admins added the button.
+2. Press **➕ New announcement** and fill in **the message**:
+   - a title (optional)
+   - the text, up to 2,000 characters. Discord formatting works.
+   - the channel. It starts as your **Announcements** channel, if you have one.
+   - a role to ping (optional)
+   - **delete the previous copy** when the next one posts, to keep a channel tidy
+   - **open a thread under each post** for members to talk. Alagos needs **Create Public Threads** in the channel.
+3. Press **🕒 Set when** and pick the first day, the time, and how it repeats.
 
-1. **The message**: a title (optional), the text (up to 2,000 characters; Discord formatting works), the channel to post in, a role to ping (optional), and two options: **delete the previous copy** when it posts the next one, which keeps a channel tidy, and **open a thread under each post** for members to talk about it (Alagos needs **Create Public Threads** in the channel). The channel starts as your server's **Announcements** channel, if you have one.
-2. **🕒 Set when**: the first day, the time, and how it repeats.
-
-Until you set when, it is saved but does not post.
+Until you set when, it's saved but doesn't post.
 
 ## When it posts
 
-- **Repeat**: once, every day, weekly on the days you tick, every 2 or 3 days, every 2 or 4 weeks, or every month on the same day. A monthly one on the 31st posts on the last day of shorter months.
-- **Server time or UTC**: server time follows your server's timezone and moves with daylight saving. Choose **UTC** for something tied to a game's daily reset, which does not move.
+- **Repeat**: once, every day, weekly on the days you tick, every 2 or 3 days, every 2 or 4 weeks, or monthly on the same day. A monthly one on the 31st posts on the last day of shorter months.
+- **Server time or UTC**: server time follows your timezone and moves with daylight saving. Choose **UTC** for a game's daily reset, which doesn't move.
 
-If Alagos was offline or being updated when one was due, it still posts when it is back, up to 6 hours late. Later than that it is skipped, so nobody gets yesterday's reminder.
+If Alagos was offline or being updated when one was due, it posts when it's back, up to 6 hours late. Any later and it's skipped, so nobody gets yesterday's reminder.
 
 ## Looking after them
 
@@ -42,17 +47,21 @@ The list shows each announcement, where it posts and when it posts next. Open on
 
 - **✏️ Message**: change the text, channel, ping or the tidy setting.
 - **🕒 When**: change the day, time or repeat.
-- **⏸ Pause / ▶ Resume**: a paused one does not post. Resuming starts from its next time; nothing missed is posted late.
-- **📤 Send now**: post it at once. The schedule does not change.
-- **🗑️ Delete**: it stops posting. Messages it already posted stay.
+- **⏸ Pause / ▶ Resume**: a paused one doesn't post. Resuming starts from its next time; nothing missed is posted late.
+- **📤 Send now**: post it at once. The schedule doesn't change.
+- **🗑️ Delete**: it stops posting. Messages already posted stay.
 
-Only the role you chose is ever pinged: `@everyone` or a name typed in the text does nothing.
+Good to know:
 
-If a post fails because the channel is gone or Alagos is missing a permission there (View Channel, Send Messages), your officers are told, and the announcement shows **⚠️ last post failed** until the next one works.
+- Only the role you chose is ever pinged. `@everyone` or a name typed in the text does nothing.
+- If a post fails because the channel is gone or Alagos lacks a permission there (View Channel, Send Messages), your officers are told. The announcement shows **⚠️ last post failed** until the next one works.
 
 ## How many
 
-The **Free** plan allows **5** announcements at once, and a paid plan **50**. A one-off that has posted no longer counts. Need more? Ask in the support server.
+- **Free**: **5** announcements at once.
+- A paid plan: **50**.
+
+A one-off that has posted no longer counts. Need more? Ask in the support server.
 {% endraw %}
 
 </div>

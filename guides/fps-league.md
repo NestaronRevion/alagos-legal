@@ -22,27 +22,44 @@ How results work in a league run with Alagos.
 
 ## Your team
 
-Officers add teams, or press **📝 Enter a team** on the standings post when entries are open: name your team and your teammates, and you are its captain. An officer approves it.
+Officers add teams. Or, when entries are open:
+
+1. Press **📝 Enter a team** on the standings post.
+2. Name your team and your teammates. You're the captain.
+3. An officer approves it.
 
 ## Reporting a result
 
-After a match, the **captain** presses **📋 Report a result** on the standings post and types the maps with your score first ("Haven 13-9"), or just the series score ("2-1"). If the other team did not show, choose that instead.
+After a match, the **captain** presses **📋 Report a result** on the standings post. Type the maps with your score first ("Haven 13-9"), or just the series score ("2-1"). If the other team didn't show, choose that instead.
 
-The other team's captain is asked to confirm it by direct message.
+The other team's captain gets a direct message asking them to confirm.
 
 ## Match time and check-in
 
-Your captain agrees a time with the other team and presses **🕒 Set match time** on the standings post. From 30 minutes before, any player of your team presses **🟢 Check in**.
+- Your captain agrees a time with the other team and presses **🕒 Set match time** on the standings post.
+- From 30 minutes before, any player on your team presses **🟢 Check in**.
 
 ## Confirming or disputing
 
-Any player of the other team presses **✅ Confirm a result** on the standings post. **Confirm** and it counts in the table. **Dispute** if it is wrong: say what is wrong and add a link to a screenshot or clip. The stewards settle it, and both teams hear their decision by direct message.
+Any player on the other team presses **✅ Confirm a result** on the standings post, then:
 
-With no confirmation and no dispute, a result counts by itself after the waiting time (24 hours, unless your league changed it). A disputed result never counts until the stewards decide.
+- **Confirm**: it counts in the table.
+- **Dispute**: if it's wrong. Say what's wrong and add a link to a screenshot or clip. The stewards decide, and both teams get the decision by direct message.
+
+Good to know:
+
+- No confirmation and no dispute? The result counts by itself after 24 hours, unless your league changed it.
+- A disputed result never counts until the stewards decide.
 
 ## The table
 
-The standings post shows each team's points, wins, draws and losses, maps and recent form, and the week's matches: ✅ played, 📨 waiting for the other team, ⚠️ disputed. **🗓️ Fixtures** shows every week.
+The standings post shows each team's points, wins, draws and losses, maps and recent form. It also shows the week's matches:
+
+- ✅ played
+- 📨 waiting for the other team
+- ⚠️ disputed
+
+**🗓️ Fixtures** shows every week.
 {% endraw %}
 
 </div>

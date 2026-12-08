@@ -18,19 +18,33 @@ description: "Adding your characters with their server and Discipline, and signi
 <div class="wrap" markdown="1">
 
 {% raw %}
-In a SWTOR guild you add your own characters, and Alagos signs you up with the right one.
+Add your characters once. Alagos then signs you up with the right one.
 
 ## Add your character
 
-Open `/my-profile`, then the SWTOR tab, then **👤 My characters** and **➕ Add my character**. Give its **name**, its **server**, its **Combat Style** (Sentinel, Marauder, Sorcerer…), and, if you like, its item rating and a logs link. Your first character is your **main**; add alts the same way.
+1. Open `/my-profile`, then the SWTOR tab.
+2. Press **👤 My characters**, then **➕ Add my character**.
+3. Give its **name**, **server** and **Combat Style** (Sentinel, Marauder, Sorcerer…). Item rating and a logs link are optional.
+4. Open the character and pick your **Discipline**, and an **off-Discipline** if you play one. The menus show only your style's three.
 
-Then open the character and pick your **Discipline** and, if you play one, an **off-Discipline**: the menus show only your style's three. **✏️ Edit** holds a build link or a note for your officers.
+Your first character is your **main**. Add alts the same way.
+
+**✏️ Edit** holds a build link or a note for your officers.
 
 ## Sign up for an Operation
 
-Press the role you want to play, such as **Healer**. Alagos picks your Discipline for it -- your main, then your off-Discipline, then your style's other one -- on your main character first, then your alts. The post shows you with it, like **Kallig · Corruption Sorcerer**.
+Press the role you want, such as **Healer**. Alagos picks your Discipline for it:
 
-In the answer only you see, you can switch Discipline or character. If your role is full you go on its **bench** and move up by yourself; Alagos tells you in a DM.
+1. your main Discipline;
+2. else your off-Discipline;
+3. else your style's other one.
+
+It checks your main character first, then your alts. The post shows it, like **Kallig · Corruption Sorcerer**.
+
+Good to know:
+
+- In the reply only you see, you can switch Discipline or character.
+- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
 {% endraw %}
 
 </div>
