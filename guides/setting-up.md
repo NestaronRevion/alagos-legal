@@ -29,8 +29,8 @@ When Alagos joins your server it **posts nothing where everyone can see**. The p
 **🧙 Start setup** works right there in the DM, or run `/setup` in your server at any time. Either way it takes you through **three quick steps**, privately:
 
 1. **Your timezone**: press **✅ Keep** to keep the one shown, or pick yours.
-2. **Where events are posted**: pick a channel, or press **🪄 Make #events for me**. This is your public events channel, where events post and members sign up, so members need to be able to see it. Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** there: right-click the channel, **Edit Channel** → **Permissions**, add the **Alagos Guild / League Management** role and allow those. Alagos can also post events to separate channels, such as a channel for each game you activate (**⚙️ More options**). You can also pick a different channel for any single event when you create or edit it.
-3. **Where Alagos reports problems** (the Audit Log): pick a channel, or press **🪄 Make #audit-log for me**. Alagos posts there only when it cannot do something, such as a missing permission, and says how to fix it. Keep it to admins.
+2. **Where events are posted**: pick a channel, or press **🪄 Make a channel for me** and type its name. This is your public events channel, where events post and members sign up, so members need to be able to see it. Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** there: right-click the channel, **Edit Channel** → **Permissions**, add the **Alagos Guild / League Management** role and allow those. Alagos can also post events to separate channels, such as a channel for each game you activate (**⚙️ More options**). You can also pick a different channel for any single event when you create or edit it.
+3. **Where Alagos reports problems** (the Audit Log): pick a channel, or press **🪄 Make a channel for me** and type its name. Alagos posts there only when it cannot do something, such as a missing permission, and says how to fix it. Keep it to admins.
 
 That is all a server needs to schedule events. **All set** then offers **➕ New event**. Each step saves as soon as you finish it, so you can close the wizard and come back with `/setup`: it opens at the first step still to do. The wizard is for **server admins**: a Discord administrator, a role holding Alagos's **Admin** bundle, or anyone with **Manage Server** (who can add bots, and so add Alagos).
 
@@ -79,7 +79,7 @@ Roles with a moderation or admin permission, and roles you have given an Alagos 
 
 ## 4. Pick your channels
 
-**During setup, Alagos can make its channels for you.** In /setup, press **🪄 Make #events for me** or **🪄 Make #audit-log for me** on those steps, or **🪄 Make Alagos's channels** on the channels step, and tick the channels you want. It offers only channels you have not set yet. Alagos makes an **Alagos** category with them, sets their permissions so Alagos can post and the right people can see each one, and switches your server to them:
+**During setup, Alagos can make its channels for you.** In /setup, press **🪄 Make a channel for me** on the events and Audit Log steps (you choose its name), or **🪄 Make Alagos's channels** on the channels step, and tick the channels you want. It offers only channels you have not set yet. Alagos makes an **Alagos** category with them, sets their permissions so Alagos can post and the right people can see each one, and switches your server to them:
 
 - **#audit-log**: problems only an admin or the owner can fix (permissions, channels, roles, your plan). Seen by the roles with Alagos's **Admin** permission, and the server owner.
 - **#officer-log**: game and event problems an officer can fix, reports and alerts. Seen by the **Officer** and **Admin** roles, and the owner.
