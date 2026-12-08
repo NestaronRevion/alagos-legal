@@ -256,6 +256,7 @@ section > .wrap > .shot { max-width: 820px; }
 .guide-filter { display: grid; gap: 6px; font-weight: 600; }
 .guide-filter input { font: inherit; font-weight: 400; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); width: 100%; }
 .guide-filter input:focus-visible { outline: 2px solid var(--bolt); outline-offset: 2px; }
+.guide-part { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-top: 28px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
 .guide-aud { display: grid; gap: 14px; }
 .guide-aud h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); padding-top: 10px; }
 .guide-group h3 { font-size: 1.15rem; margin-bottom: 8px; }
