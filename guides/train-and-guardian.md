@@ -20,54 +20,43 @@ description: "Run, edit and cancel the daily train and the weekly Guardian rotat
 {% raw %}
 ## What it does
 
-Alagos picks the daily train and the weekly Guardian posts fairly. Everyone eligible gets a turn before anyone gets a second one. That stretch is a **cycle**. When everyone has had a turn, a new cycle starts.
+Picks the daily train and the weekly Guardian posts fairly: everyone eligible gets a turn before anyone gets a second (a **cycle**).
 
-On Free, run them by hand. On Premium, either can run by itself on a schedule: see [**Automatic train and Guardian runs**](/guides/automatic-runs/).
+Free: run them by hand. Premium: they can run on a schedule (see [**Automatic train and Guardian runs**](/guides/automatic-runs/)).
 
 ## How it works
 
 - You need **Run the train** or **Run Guardian rotation** (officers by default).
-- Eligible: active players who aren't on leave, with **confirmed attendance** at the events that count. Recording attendance properly keeps both rotations fair.
-- Default (**Standard**) rules, train: at least one Guardian, Gotham, Krypton Rush or Forge Breach event in the last 7 days.
-- Standard rules, Guardian: a Guardian or Gotham event in the last 7 days. Guardian attendees are picked first. **Officer/R4** players are left out, since they run the rotation. The **Archon/R5** is included.
-- Your server can change these (see [**Guardian cities and eligibility**](/guides/guardian-cities/)). The pool reports always follow your server's rules.
-- **Conductor:** the strongest players take turns. With Standard rules that's the top 15 by power with at least two attendances in the last week; the top 10 are picked first.
-- **Carriages:** everyone else with at least one attendance, placed by their seat preference where possible (players set it in `/my-profile`).
-- The Conductor tier (top 15 by power) and anyone who's been Conductor this cycle never take a carriage seat. The strongest of them may fill one only if nobody else is left.
-- **Guardian:** each week every city gets a Banker, an Architect and a Researcher, alongside its city guardian, filled from eligible players who haven't held a post this cycle.
-- **Rotating cities:** a city in rotation mode is covered by its own group, who take turns at all four posts, guardian included. Set it up under **🏙️ Guardian cities** on the **DC Dark Legion** tab of `/guild-settings show` (see [**Guardian cities and eligibility**](/guides/guardian-cities/)).
+- Eligible: active players not on leave, with **confirmed attendance** at recent events. Record attendance to keep it fair.
+- **Conductor:** the strongest players take turns. **Carriages:** everyone else, by their seat preference in `/my-profile`.
+- **Guardian:** each city gets a Banker, an Architect and a Researcher alongside its city guardian.
+- Which events count, and rotating cities, are set in [**Guardian cities and eligibility**](/guides/guardian-cities/).
 
 ## How to run them
 
 ### The train
 
-1. Run `/train-run`. You get a preview only you can see.
-2. **Reroll** any seat to pick someone else, or **Reset assigned players** for a fresh pick.
-3. Press **Finish and post**. Nothing is saved before this, so closing a preview costs nobody their turn.
+1. Run `/train-run`. You get a preview only you see.
+2. **Reroll** any seat, or **Reset assigned players** for a fresh pick.
+3. Press **Finish and post**. Nothing is saved before this.
 4. Set the seats in the game.
 5. Press **Assigned in game ✅** on the post.
 
-It won't run on a day that already has a train. Use `force` to replace it. **Edit train** changes a posted run's seats.
+Use `force` to replace a day that already has a train. **Edit train** changes a posted run.
 
-**Cancelling:** press **Cancel run** on the post (it asks first), or run `/train-cancel`. The players go back into the pool as if they hadn't been picked. Not possible after departure. `/train-reset-epoch` starts a new cycle by hand, so everyone is eligible again.
+**Cancelling:** **Cancel run** on the post, or `/train-cancel`. Not possible once the train departs (four hours after **Assigned in game**). `/train-reset-epoch` starts a new cycle.
 
 ### Guardian
 
-1. Run `/guardian-run`, or let the weekly schedule run it (Premium). It won't run on a day that already has a run. `force` replaces that day's run entirely.
-2. On the post, press each city's button to mark it **assigned in-game**, so other officers see which cities are done.
+1. Run `/guardian-run` (`force` replaces that day's run).
+2. Press each city's button on the post once it's **assigned in-game**.
 
-**Edit rotation** opens an editor on that week:
-
-- Reroll a post. In a rotating city, someone from the city's group is tried first.
-- **Reset assigned people** for fresh picks across the static cities. Reset leaves rotating cities alone.
-- Press **Finish and post** to save.
+**Edit rotation** lets you reroll a post, **Reset assigned people**, then **Finish and post**.
 
 ## What you'll see and where to get help
 
-- **Assigned in game ✅** sends each rider who's claimed their character a DM with their seat (members choose this in `/my-profile`). Nothing is sent before it, so a preview or a changed run never messages anyone.
-- The train departs four hours after that. From then on it can't be cancelled, because those players really rode.
-- Marking a Guardian city **assigned in-game** DMs that city's players who've claimed their character with their post.
-- **📊 Reports** on the officer panel has the train and Guardian pools: who's waiting for a turn, who hasn't had one this cycle, and when each player last had one. These need **See rotation reports** (seniors and officers by default). See [**DC Dark Legion reports**](/guides/dcdl-reports/).
+- **Assigned in game ✅** DMs each rider their seat; marking a city assigned DMs its players their post.
+- **📊 Reports** on the officer panel shows who's waiting for a turn. See [**DC Dark Legion reports**](/guides/dcdl-reports/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

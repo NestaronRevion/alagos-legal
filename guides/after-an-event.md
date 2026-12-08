@@ -20,36 +20,29 @@ description: "Removing an event's messages from the channel once it's over."
 {% raw %}
 ## What it does
 
-By default, an event's messages stay in the channel. This setting has Alagos tidy them away after the event ends.
+Has Alagos remove an event's messages from the channel after it ends. Off by default.
 
 ## How it works
 
 - **What to remove**:
   - **Leave them** (the default).
-  - **Remove Alagos's own posts**: the event post, its "has started!" message, its reminders and, in DC Dark Legion, its team post. Its thread is archived. Nobody else's messages are touched.
-  - **Clear the whole event channel**: every message in the **Event Post** channel older than the delay, **members' messages too**, except pinned ones. Only use it for a channel where events are posted. Alagos needs **Manage Messages** and **Read Message History** there.
-- Nothing is cleared from the oldest event that's still on. An event that hasn't ended, is inside the delay, or is waiting for attendance keeps its post and every message after it. So members' talk about an upcoming event is never lost.
-- **When**: 1 hour, 6 hours, 1 day (the default), 3 days or a week after the event ends.
-- An event that records attendance waits for it to be saved. **Wait for attendance to be saved** sets how long: don't wait, 1, 3 or 7 days (the default). It's never longer than your attendance edit window. After that, its messages go even if attendance wasn't saved. You can still record it from **Record attendance** on the officer panel while the edit window allows.
-- The first event of a repeating series is never touched.
-- Switching this on only affects events that end from then on.
-- Saving a choice or tidying up starts at once. After that, Alagos works through about 20 events every 10 minutes.
+  - **Remove Alagos's own posts**: the event post, its reminders and start message. Nobody else's messages are touched.
+  - **Clear the whole event channel**: every message, **members' too**, except pinned ones. Alagos needs **Manage Messages** and **Read Message History** there.
+- **When**: 1 hour to a week after the event ends (1 day by default).
+- An event that records attendance waits for it to be saved, up to the time you choose.
+- Messages about an event that hasn't happened yet are never removed.
 
 ## How to set it up
 
-1. Open `/guild-settings show` → **Channels** → **🧹 After an event ends** (needs **Manage settings**).
+1. Open `/guild-settings show` → **Channels** → **🧹 After an event ends**.
 2. Pick what to remove and when.
-3. To clear the whole channel, confirm by typing the channel's name. Emojis, symbols and capitals can be left out: "raid signups" confirms "📅┃raid-signups".
+3. To clear the whole channel, confirm by typing the channel's name.
 
-### Older events
-
-**🧹 Tidy up past events** removes the messages of events that ended before. It also finds Alagos's own older messages in the event and reminder channels ("has started!" messages, reminders and team posts from before Alagos tracked them). It matches each to its event and removes those of events already tidied up. It reads only its own messages.
+**🧹 Tidy up past events** does the same for events that already ended.
 
 ## What you'll see and where to get help
 
-The screen shows the last pass, the next one, and what's still waiting and why (inside the delay, waiting for attendance, or no permission in a channel). Press **🔄 Refresh** to follow it.
-
-Nothing about the event is lost. Its sign-ups and attendance stay in Alagos, and **📜 Past events** in the reports shows them (see [**Reports**](/guides/reports/)).
+The screen shows what's waiting and why. Sign-ups and attendance stay in Alagos: see **📜 Past events** in [**Reports**](/guides/reports/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

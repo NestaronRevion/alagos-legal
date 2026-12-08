@@ -20,42 +20,29 @@ description: "Messages Alagos posts by itself, once or on a repeat: daily resets
 {% raw %}
 ## What it does
 
-Alagos can post a message for you, once or on a repeat. Use it for a game's daily reset, a weekly reminder, or anything you'd post by hand. You need **Manage events** (officers have it by default).
+Alagos posts a message for you, once or on a repeat: a daily reset, a weekly reminder, anything you'd post by hand.
 
 ## How it works
 
-- **Repeat**: once, every day, weekly on the days you tick, every 2 or 3 days, every 2 or 4 weeks, or monthly on the same day. A monthly one on the 31st posts on the last day of shorter months.
-- **Server time or UTC**: server time follows your timezone and moves with daylight saving. Choose **UTC** for a game's daily reset, which doesn't move.
-- Until you set when, it's saved but doesn't post.
-- If Alagos was offline or being updated when one was due, it posts when it's back, up to 6 hours late. Any later and it's skipped, so nobody gets yesterday's reminder.
-- Only the role you chose is ever pinged. `@everyone` or a name typed in the text does nothing.
-- **Free**: **5** announcements at once. A paid plan: **50**. A one-off that has posted no longer counts. Need more? Ask in the support server.
+- You need **Manage events** (officers by default).
+- Repeat once, daily, on chosen weekdays, every few days or weeks, or monthly.
+- Pick **UTC** for a game's daily reset; server time moves with daylight saving.
+- Only the role you choose is pinged.
+- Free: **5** at once. Premium: **50**.
 
 ## How to create one
 
-1. Open **📢 Announcements** from `/guild-settings show` → **Features & limits**, or from the officer panel if your admins added the button.
-2. Press **➕ New announcement** and fill in **the message**:
-   - a title (optional)
-   - the text, up to 2,000 characters. Discord formatting works.
-   - the channel. It starts as your **Announcements** channel, if you have one.
-   - a role to ping (optional)
-   - **delete the previous copy** when the next one posts, to keep a channel tidy
-   - **open a thread under each post** for members to talk. Alagos needs **Create Public Threads** in the channel.
-3. Press **🕒 Set when** and pick the first day, the time, and how it repeats.
+1. Open **📢 Announcements** from `/guild-settings show` → **Features & limits**.
+2. Press **➕ New announcement**: the title (optional), the text, the channel, and a role to ping (optional). You can also have it delete the previous copy, or open a thread under each post.
+3. Press **🕒 Set when** and pick the first day, the time and the repeat.
 
 ### Looking after them
 
-The list shows each announcement, where it posts and when it posts next. Open one to:
-
-- **✏️ Message**: change the text, channel, ping or the tidy setting.
-- **🕒 When**: change the day, time or repeat.
-- **⏸ Pause / ▶ Resume**: a paused one doesn't post. Resuming starts from its next time; nothing missed is posted late.
-- **📤 Send now**: post it at once. The schedule doesn't change.
-- **🗑️ Delete**: it stops posting. Messages already posted stay.
+Open one to change its **✏️ Message** or **🕒 When**, **⏸ Pause / ▶ Resume** it, **📤 Send now**, or **🗑️ Delete** it.
 
 ## What you'll see and where to get help
 
-If a post fails because the channel is gone or Alagos lacks a permission there (View Channel, Send Messages), your officers are told. The announcement shows **⚠️ last post failed** until the next one works. See [**When Alagos can't post**](/guides/channel-problems/).
+If a post fails, your officers are told and the announcement shows **⚠️ last post failed**. See [**When Alagos can't post**](/guides/channel-problems/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

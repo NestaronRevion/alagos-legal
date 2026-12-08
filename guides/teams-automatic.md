@@ -20,17 +20,16 @@ description: "On Premium, build the standing teams for you and set how they're b
 {% raw %}
 ## What it does
 
-On **Premium**, `/teams setup` builds the Gotham teams for you, and `/teams composition` sets how they're built: City Hall's size and how it's picked, the cannon teams, their sizes and which cannons each covers.
+On **Premium**, `/teams setup` builds the Gotham teams for you, and `/teams composition` sets how they're built.
 
 ## How it works
 
-- `/teams setup` previews teams from your active roster (on-leave players left out), balanced on recent Gotham attendance. Nothing changes until you confirm.
-- Running it again rebuilds **everyone**. The preview says how many would move and suggests `/teams drift` instead. Pinned players never move.
-- Ultimate and Battle for Gotham have separate rules. Changing rules needs **Manage settings & permissions**.
-- **City Hall** (default 30 players): **Top power** (the strongest players), **Power range** (players inside a power band you set) or **Spread across power** (some strong, some middle, some lower).
-- **Cannon teams** (1 to 6, default 3): **Balanced** (even total power) or **Tiered** (Team A strongest, down to the last team).
-- **Team sizes**: one per team, for example `25, 25, 20` (`any` for no limit). Extra players go to **Reserves**.
-- **Cannons each team covers**: by default Team A covers Cannon 1, B Cannon 2, and so on. An Ultimate has six cannons and a Battle for Gotham four, so in a BfG Teams E and F support the others. A cannon can have more than one team.
+- `/teams setup` previews teams from your active roster. Nothing changes until you confirm.
+- Running it again rebuilds **everyone**, except pinned players.
+- Ultimate and Battle for Gotham have separate rules. Changing them needs **Manage settings & permissions**.
+- **City Hall** (default 30): **Top power**, **Power range** or **Spread across power**.
+- **Cannon teams** (1 to 6, default 3): **Balanced** or **Tiered** (Team A strongest).
+- **Team sizes**: for example `25, 25, 20` (`any` for no limit). Extra players go to **Reserves**.
 - Saving a rule moves nobody.
 
 ## How to set it up
@@ -44,12 +43,11 @@ On **Premium**, `/teams setup` builds the Gotham teams for you, and `/teams comp
 
 1. Run `/teams composition`.
 2. Change City Hall, the cannon teams and the team sizes.
-3. To change the cannons each team covers, press **Edit** on the panel and write one line a team, like `A: 1, 2 | South Side | a note`. Leave the form blank to go back to the default.
-4. **Copy these rules to…** copies one kind's rules to the other.
+3. To change which cannons a team covers, press **Edit** and write one line a team, like `A: 1, 2 | South Side | a note`.
 
 ## What you'll see and where to get help
 
-After saving a rule, the panel shows who a rebuild would move, with **Rebuild teams now** or **Keep current teams**. The team post shows each team's cannon and its side around City Hall. Setting teams by hand and the post: [**Team assignments**](/guides/teams/). Keeping them fresh: [**Drift and the ERT**](/guides/teams-drift-and-ert/).
+After saving a rule, the panel shows who a rebuild would move, with **Rebuild teams now** or **Keep current teams**. See [**Team assignments**](/guides/teams/) and [**Drift and the ERT**](/guides/teams-drift-and-ert/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

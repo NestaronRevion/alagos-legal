@@ -20,25 +20,25 @@ description: "Event threads and the small numbers under Edit features & limits."
 {% raw %}
 ## What it does
 
-**✏️ Edit features & limits** holds a few smaller settings: event threads and some numbers you rarely need to change.
+A few smaller settings you rarely need to change.
 
 ## How it works
 
-- Automatic discussion threads on event posts: on or off (on by default).
+- Discussion threads on event posts: on or off (on by default).
 - How long attendance can be edited.
 - How often unclaimed players are reminded.
 - How long handled feedback is kept.
 - Which day the weekly feedback summary is sent.
-- Leave a number blank to go back to its default.
+- Leave a number blank to use its default.
 
 ## How to change them
 
 1. Run `/guild-settings show` and open the **Features & limits** tab.
-2. Press **✏️ Edit features & limits** and change what you need.
+2. Press **✏️ Edit features & limits**.
 
 ## What you'll see and where to get help
 
-Changes take effect at once. See also [**Your own event types**](/guides/event-types/) and [**Notifications for your server**](/guides/notification-settings/).
+Changes take effect at once.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

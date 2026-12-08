@@ -20,40 +20,30 @@ description: "Officers decide with a reason, or members rank the items they want
 {% raw %}
 ## What it does
 
-Two free ways to hand out loot without points. In a **loot council**, members say they want an item and what for, and officers decide and say why. With **wishlists**, members rank the items they want and the highest ranks come first.
+Two free ways to hand out loot without points. In a **loot council**, officers decide and give a reason. With **wishlists**, members rank the items they want.
 
 ## How it works
 
-Loot council:
-
-- Members choose **Main spec**, **Off spec** or **Minor upgrade**, with a note if they like.
-- The post shows who asked.
-- Only officers see what for and the notes, plus how many items each person got in the last 30 days.
-- Every award **needs a reason**. The winner and everyone who asked can read it with **📜 Why?** on the post. Nobody else can.
-
-Wishlists:
-
-- Each member keeps a list of up to 10 items for the pool, most wanted at the top.
-- When an item is put up, everyone with it on their list is shown. They're ordered by how high they put it, then by who got the fewest items lately (the last 8 weeks; change it in **⚙️ Settings**).
-- Someone without it on their list can still press **🙋 I want it**. Getting an item takes it off their list.
+- **Loot council**: members say **Main spec**, **Off spec** or **Minor upgrade**, with a note. Officers see that and how many items each got in the last 30 days. Every award needs a reason, which the winner and those who asked can read with **📜 Why?**.
+- **Wishlists**: each member ranks up to 10 items. When an item is put up, everyone with it on their list is shown, highest rank first, then fewest items lately (8 weeks; change it in **⚙️ Settings**).
 
 ## How to use it
 
 ### Loot council
 
-1. Put an item up with **🎁 Put up an item** (see [**Loot posts and bidding**](/guides/loot-posts/)).
+1. Press **🎁 Put up an item** (see [**Loot posts and bidding**](/guides/loot-posts/)).
 2. Members press **🙋 I want it** and choose what for.
 3. Award it and type the reason.
 
 ### Wishlists
 
-1. Post the pool's board with **📌 Post board**.
-2. Members use **📋 My wishlist** on it to keep their list.
-3. Put an item up; everyone with it on their list is shown.
+1. Press **📌 Post board** to post the pool's board.
+2. Members keep their list with **📋 My wishlist** on it.
+3. Put an item up. Everyone with it on their list is shown.
 
 ## What you'll see and where to get help
 
-The board shows the latest loot handed out; see [**The points board and importing**](/guides/points-board/). Setting up a pool is in [**Loot systems and points**](/guides/loot/).
+The board shows the latest loot. See [**The points board and importing**](/guides/points-board/) and [**Loot systems and points**](/guides/loot/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

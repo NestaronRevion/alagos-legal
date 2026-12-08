@@ -20,33 +20,25 @@ description: "Your own button panels, for a raid team, recruitment or your stewa
 {% raw %}
 ## What it does
 
-Your own button panels, for a raid team, recruitment or your stewards. The **Free** plan allows 2 custom panels, Premium 15.
+Your own button panels, for a raid team, recruitment or your stewards. Free allows 2, Premium 15.
 
 ## How it works
 
-- A panel holds any button from the member and officer panels, or a **shortcut** to something you've made:
-  - a championship's standings (and, for a league of teams, Report a result, Confirm a result and Check in)
-  - an application form's Apply
-  - an event template's New event
-  - a role panel's roles
-  - **🔗 Add a link** for your website or rules
+- A panel holds any button from the member and officer panels, plus shortcuts: a championship's standings, an application form's Apply, an event template's New event, a role panel's roles, and links.
 - Up to 20 buttons, 5 of them links.
-- Discord shows a panel to everyone who can see its channel, so for a few people, also put it in a channel only they can see. Each button's own permission still applies.
-- Changes redraw it by themselves, and it comes back if deleted.
+- Everyone who can see the channel sees the panel. For a few people, post it in a channel only they can see.
 
 ## How to create one
 
-On the **Panels** tab of `/guild-settings show`, open **🧩 Custom panels**.
-
-1. **➕ New panel**: a name (only officers see it), the title on the panel and a short text.
-2. **➕ Add buttons**: any of the buttons or shortcuts above.
-3. Pick a button to move it up or down, rename it, or remove it.
-4. **🔒 Who may press it**: everyone, or only the roles you choose.
-5. **📌 Post it.**
+1. Run `/guild-settings show`, open the **Panels** tab, then **🧩 Custom panels**.
+2. Press **➕ New panel** and give it a name, a title and a short text.
+3. Press **➕ Add buttons**. Pick a button to move, rename or remove it.
+4. Press **🔒 Who may press it** to limit it to certain roles.
+5. Press **📌 Post it**.
 
 ## What you'll see and where to get help
 
-The panel appears in its channel with your buttons. See also [**Member and officer panels**](/guides/panels/) and [**Role panels**](/guides/role-panels/).
+See also [**Member and officer panels**](/guides/panels/) and [**Role panels**](/guides/role-panels/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

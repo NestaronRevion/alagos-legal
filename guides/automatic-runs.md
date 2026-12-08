@@ -20,25 +20,24 @@ description: "On Premium, schedule the train and Guardian rotation to run by the
 {% raw %}
 ## What it does
 
-On **Premium**, the train and Guardian rotation can run by themselves. On **Free**, run them by hand with `/train-run` and `/guardian-run` (or **Run train** and **Run Guardian** on the officer panel). Everything else is the same.
+On **Premium**, the train and Guardian rotation run by themselves. On **Free**, run them with `/train-run` and `/guardian-run`, or **Run train** and **Run Guardian** on the officer panel.
 
 ## How it works
 
-- The train posts to the Train Post channel, the Guardian rotation to the Guardian Post channel.
-- A scheduled run is skipped on a day an officer already ran it by hand. You can always run them yourself.
-- If your server moves to Free, its schedules are kept but don't run. Switching one off still works.
-- **The first runs on a new server may come out empty.** Players qualify with confirmed attendance at certain events in the last week. Record attendance with Finish & Save for a week, or pick a broader preset (see [**Guardian cities and eligibility**](/guides/guardian-cities/)).
+- The train posts to the Train Post channel, Guardian to the Guardian Post channel.
+- A scheduled run is skipped if an officer already ran it by hand that day.
+- Players need confirmed attendance in the last week. If the first runs come out empty, record attendance for a week, or pick a broader preset (see [**Guardian cities and eligibility**](/guides/guardian-cities/)).
 
 ## How to set it up
 
 1. Run `/schedule` and press **➕ New schedule**.
-2. Choose **Train** or **Guardian**, and how often (usually daily for the train, weekly for Guardian).
+2. Choose **Train** or **Guardian**, and how often.
 3. **Set time** (your server's time) and, for weekly, **Set day**.
-4. Press **Confirm**. It warns you if the post channel isn't set yet.
+4. Press **Confirm**.
 
 ## What you'll see and where to get help
 
-`/schedule` also lists your runs. Pick one from the menu to change its time or switch it off. It warns you if a run is set up twice or can't post. What a run posts: [**The train and Guardian**](/guides/train-and-guardian/).
+`/schedule` lists your runs. Pick one to change its time or switch it off. What a run posts: [**The train and Guardian**](/guides/train-and-guardian/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

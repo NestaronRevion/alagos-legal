@@ -20,22 +20,22 @@ description: "Set the timezone everything you type or read in Alagos uses."
 {% raw %}
 ## What it does
 
-Everything you type or read in Alagos uses your server's timezone. Set it once so event times are right for your members.
+Event times you type and read use your server's timezone. Set it once.
 
 ## How it works
 
-- **A new server starts on New York's.**
-- Repeating events run on a fixed 24-hour clock. After a daylight-saving change, an event set for 18:00 may show an hour earlier or later. Edit its time if that matters.
+- A new server starts on New York's.
+- After a daylight-saving change, a repeating event may show an hour earlier or later. Edit its time if that matters.
 
 ## How to set it
 
 1. Run `/guild-settings show`. On the **Overview** tab, press **🕒 Timezone**.
-2. Pick your region, then your timezone. Each shows its offset from UTC today and a place you know, for example **UTC−05:00 · New York (Eastern)**. Picking the current one confirms it.
-3. Not listed? Press **Other…** and type its name, for example `America/Chicago` or `Europe/London`. If the name isn't quite right, Alagos shows the ones you probably meant as buttons. Press one to use it.
+2. Pick your region, then your timezone.
+3. Not listed? Press **Other…** and type its name, for example `America/Chicago`.
 
 ## What you'll see and where to get help
 
-The setup checklist on the **Overview** tab marks the timezone as confirmed. See [**Setting up Alagos**](/guides/setting-up/) for the rest of setup.
+The **Overview** tab marks the timezone as confirmed. See [**Setting up Alagos**](/guides/setting-up/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

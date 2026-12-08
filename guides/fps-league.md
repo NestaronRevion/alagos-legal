@@ -20,48 +20,25 @@ description: "Your team, reporting and confirming results, disputes, and the tab
 {% raw %}
 ## What it does
 
-How results work in a league run with Alagos: your team, reporting and confirming results, disputes, and the table.
+Enter your team, play your matches, and report and confirm the results.
 
 ## How it works
 
-- Officers add teams, or you enter one when entries are open.
-- The **captain** reports a result; the other team's captain gets a direct message asking them to confirm.
-- No confirmation and no dispute? The result counts by itself after 24 hours, unless your league changed it.
-- A disputed result never counts until the stewards decide.
+- The **captain** reports a result. The other team confirms or disputes it.
+- With no confirmation and no dispute, a result counts after 24 hours (your league may change this).
+- A disputed result doesn't count until the stewards decide.
 
 ## How to play
 
-### Entering a team
-
-1. Press **📝 Enter a team** on the standings post.
-2. Name your team and your teammates. You're the captain.
-3. An officer approves it.
-
-### Match time and check-in
-
-- Your captain agrees a time with the other team and presses **🕒 Set match time** on the standings post.
-- From 30 minutes before, any player on your team presses **🟢 Check in**.
-
-### Reporting a result
-
-After a match, the **captain** presses **📋 Report a result** on the standings post. Type the maps with your score first ("Haven 13-9"), or just the series score ("2-1"). If the other team didn't show, choose that instead.
-
-### Confirming or disputing
-
-Any player on the other team presses **✅ Confirm a result** on the standings post, then:
-
-- **Confirm**: it counts in the table.
-- **Dispute**: if it's wrong. Say what's wrong and add a link to a screenshot or clip. The stewards decide, and both teams get the decision by direct message.
+1. **Enter a team**: press **📝 Enter a team** on the standings post and name your teammates. You're the captain. An officer approves it.
+2. **Set the time**: the captain agrees a time with the other team and presses **🕒 Set match time**.
+3. **Check in**: from 30 minutes before, any player presses **🟢 Check in**.
+4. **Report**: after the match, the captain presses **📋 Report a result**. Type the maps with your score first ("Haven 13-9"), or the series score ("2-1"). If they didn't show, choose that.
+5. **Confirm**: the other team presses **✅ Confirm a result**, then **Confirm**, or **Dispute** with what's wrong and a link to a screenshot or clip.
 
 ## What you'll see and where to get help
 
-The standings post shows each team's points, wins, draws and losses, maps and recent form. It also shows the week's matches:
-
-- ✅ played
-- 📨 waiting for the other team
-- ⚠️ disputed
-
-**🗓️ Fixtures** shows every week.
+The standings post shows the table and the week's matches: ✅ played, 📨 waiting for the other team, ⚠️ disputed. **🗓️ Fixtures** shows every week. Dispute decisions come by direct message.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

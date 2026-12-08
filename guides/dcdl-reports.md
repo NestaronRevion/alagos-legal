@@ -20,30 +20,27 @@ description: "Gotham and Krypton Rush seasons, Red Box history, and the train an
 {% raw %}
 ## What it does
 
-DC Dark Legion adds its own reports: Gotham and Krypton Rush seasons, Red Box history, and the train and Guardian pools.
+Reports on Gotham and Krypton Rush seasons, Red Boxes, and the train and Guardian pools.
 
 ## How it works
 
-- They're on the **📊 Reports** panel with the core reports (see [**Reports**](/guides/reports/)), once DC Dark Legion is switched on.
-- **🏙️ Gotham season**, **⚡ AKR season** and **🎁 Red Box history** are open to everyone.
+- Season and Red Box reports are open to everyone.
 - The rotation reports need **See rotation reports** (seniors and officers by default).
 
 ## How to use it
 
 1. Open **📊 Reports** on the officer panel.
-2. Pick a report. Every report has **◀ Back** to the panel.
+2. Pick a report.
 
 ## What you'll see and where to get help
 
-- **🏙️ Gotham season**: who came to the season's Battle for Gotham and its Ultimates, and who holds a box.
-- **⚡ AKR season**: the season's Krypton Rush events and how often each player came. Officers award AKR boxes here too (see [**Seasons and Red Boxes**](/guides/seasons-and-red-boxes/)).
-- **🎁 Red Box history**: every player's boxes, most recent first.
-- **🚂 Train pool by seat**: who's eligible this week, the Conductor group, who's kept off carriages, and each carriage's seat preferences.
-- **🎟️ Not on the train yet**: who's still waiting for a turn this cycle.
-- **🕐 Last train ride**: when each player last rode, oldest first.
-- **🛡️ Guardian pool**, **🏙️ No Guardian post yet** and **🕐 Last Guardian post**: the same for Guardian.
+- **🏙️ Gotham season**: who came to the Battle for Gotham and the Ultimates, and who holds a box.
+- **⚡ AKR season**: how often each player came. Officers award AKR boxes here (see [**Seasons and Red Boxes**](/guides/seasons-and-red-boxes/)).
+- **🎁 Red Box history**: every player's boxes, newest first.
+- **🚂 Train pool by seat**, **🎟️ Not on the train yet**, **🕐 Last train ride**: who's eligible, who's waiting a turn, and when each last rode.
+- **🛡️ Guardian pool**, **🏙️ No Guardian post yet**, **🕐 Last Guardian post**: the same for Guardian.
 
-See [**The train and Guardian**](/guides/train-and-guardian/).
+See [**Reports**](/guides/reports/) and [**The train and Guardian**](/guides/train-and-guardian/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

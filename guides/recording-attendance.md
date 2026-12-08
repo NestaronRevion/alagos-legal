@@ -20,49 +20,39 @@ description: "Ticking who came, finding names fast, and saving."
 {% raw %}
 ## What it does
 
-Signing up isn't attending. A player only gets credit once an officer confirms they were there. Every report, rotation and Red Box uses that confirmed list.
+A player only gets credit for an event once an officer confirms they were there. Reports, rotations and Red Boxes all use that list.
 
 ## How it works
 
 - You need the **Record attendance** permission. Officers have it by default.
-- The panel is private to you. At the top it shows who you've ticked, and who **signed up but isn't ticked yet**. Players who signed up as Will Attend and have claimed their character start out ticked.
-- Nothing is saved until you press **✅ Finish & Save**. The saved list is exactly what's ticked. Anyone unticked loses credit for that event.
-- Pressing Finish & Save twice, or on an old panel, is safe. The second press changes nothing.
-- Officers can change attendance for 7 days after an event, by default. To change that, set **Attendance Edit Window** on the **Features & limits** tab of `/guild-settings show`. 0 means no limit.
-- A panel left open and never saved is cleared after a week. Nothing in it was saved.
+- Players who signed up as Will Attend start out ticked.
+- Nothing is saved until **✅ Finish & Save**. Anyone unticked loses credit for that event.
+- You can change attendance for 7 days after an event. Change this with **Attendance Edit Window** on the **Features & limits** tab of `/guild-settings show`.
 
 ## How to record attendance
 
-1. Open the panel. Any of these opens it:
-   - Press **📋 Attendance** on the "has started" message Alagos posts when an event starts.
-   - Press **📋 Attendance** under the event's post.
-   - Run `/attendance-start` and pick the event.
+1. Press **📋 Attendance** on the event's post or its start message, or run `/attendance-start`.
 2. Tick who came (below).
-3. Press **✅ Finish & Save**. **Cancel** closes the panel and saves nothing.
+3. Press **✅ Finish & Save**.
 
 ### Ticking names
 
-**Name ranges.** Buttons like `A–Ch · 12/41` each open checkboxes for part of the alphabet. Tick everyone who came and submit. What's checked when you submit becomes that range's ticks, so you can untick people there too.
+**Name ranges.** Buttons like `A–Ch · 12/41` open checkboxes for part of the alphabet. Tick or untick, then submit.
 
-**🔍 Find by name.** Type several names at once, separated by commas or new lines. It's the quickest way when reading names off the game screen.
-
-- Exact names are ticked straight away. Capitals don't matter.
-- Close matches and typos come back as buttons to pick from.
+**🔍 Find by name.** Type several names, separated by commas or new lines. Exact names are ticked; close matches come back as buttons.
 
 **Shortcuts:**
 
-- **📋 Tick all sign-ups**: everyone who signed up but isn't ticked yet.
-- **🔁 Same as last time**: the people confirmed at the last event of the same type.
-- **Untick all**: start again. It asks first.
-- **📄 Import CSV** (premium plans): upload a file with a `name` column, or one name per line. Exact matches are ticked; near ones are listed for Find by name.
+- **📋 Tick all sign-ups**
+- **🔁 Same as last time**: who came to the last event of the same type.
+- **Untick all**
+- **📄 Import CSV** (Premium): a file with a `name` column, or one name per line.
 
-### Fixing it later
-
-Open the panel again from the event, correct it and save.
+To fix it later, open the panel again, correct it and save.
 
 ## What you'll see and where to get help
 
-The saved list is the event's attendance. It shows in [**Reports**](/guides/reports/), and counts towards rotations and Red Boxes.
+The saved list shows in [**Reports**](/guides/reports/) and counts towards rotations and Red Boxes.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

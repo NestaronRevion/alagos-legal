@@ -20,32 +20,31 @@ description: "Who has outgrown their job, and the Emergency Response Team."
 {% raw %}
 ## What it does
 
-**Drift** (Premium) shows cannon players who now outrank City Hall members, so you can swap them. The **Emergency Response Team** (ERT) is an extra list: its players keep their usual job and jump in when something needs fixing mid-match.
+**Drift** (Premium) shows cannon players who now outrank City Hall members, so you can swap them. The **Emergency Response Team** (ERT) is an extra list of players who keep their usual job and jump in when something needs fixing mid-match.
 
 ## How it works
 
-- A drift swap is suggested only once the player outranks at least **Drift Threshold** City Hall members (default 3), for **Drift Patience** weeks (default 3).
-- Drift is noticed when a team post is built, so your Gotham events need a Team Post time. It only works when City Hall is picked by **Top power** (see [**Automatic teams and team rules**](/guides/teams-automatic/)).
-- The bot picks the ERT from the most active cannon players and the strongest City Hall players: 8 and 4 by default (**ERT from Cannons** and **ERT from City Hall**).
-- Once you edit the ERT, setup leaves it alone. On Free you always pick the ERT yourself.
+- A swap is suggested once a player outranks **Drift Threshold** City Hall members (default 3) for **Drift Patience** weeks (default 3).
+- Drift needs a Team Post time on your Gotham events, and City Hall picked by **Top power**.
+- On Premium the bot picks the ERT (8 from Cannons, 4 from City Hall by default). On Free, or once you edit it, you pick it yourself.
 
 ## How to use it
 
 ### Drift
 
-1. Run `/teams drift`. Each cannon player is paired with the member they'd swap with.
-2. Press a numbered button to swap exactly that pair.
-3. To change the threshold and patience: the **DC Dark Legion** tab of `/guild-settings show` → **✏️ Edit numbers**.
+1. Run `/teams drift`.
+2. Press a numbered button to swap that pair.
+3. Change the threshold and patience on the **DC Dark Legion** tab of `/guild-settings show` → **✏️ Edit numbers**.
 
 ### The ERT
 
-1. Run `/teams ert` to see the ERT and add or remove people.
+1. Run `/teams ert` to add or remove people.
 2. **↩ Let the bot pick again** hands it back (Premium).
 3. Set the sizes on the **DC Dark Legion** tab of `/guild-settings show`.
 
 ## What you'll see and where to get help
 
-Each drift button swaps exactly its pair; `/teams ert` shows the ERT as it stands. More: [**Team assignments**](/guides/teams/).
+See [**Team assignments**](/guides/teams/) and [**Automatic teams and team rules**](/guides/teams-automatic/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

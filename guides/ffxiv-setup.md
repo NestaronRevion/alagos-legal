@@ -20,30 +20,24 @@ description: "Switching on FFXIV, characters and their jobs, static and raid tem
 {% raw %}
 ## What it does
 
-Savage, Ultimate and Alliance sign-ups by job, characters with their World, static nights and loot for your Free Company. Finish [**Setting up Alagos**](/guides/setting-up/) first.
+Savage, Ultimate and Alliance sign-ups by job, characters with their World, static nights and loot. Finish [**Setting up Alagos**](/guides/setting-up/) first.
 
 ## How it works
 
-- Alagos calls your group a **Free Company**.
-- In FFXIV one character plays every job, so characters have no class. Members add their own, with: the name and **World**; a **main job** and a **second job**; the **jobs they play** (a list). Officers can add or fix anyone's.
-- A party has **Tank**, **Pure healer** (White Mage, Astrologian), **Barrier healer** (Scholar, Sage), **Melee**, **Ranged** (Bard, Machinist, Dancer) and **Caster**.
-- When a member presses a role, Alagos signs them up with: their main job, if it plays that role; else their second job; else another job on their list.
-- If an event has just one Healer or one DPS role, both kinds of healer fill Healer, and every damage job fills DPS.
-- Templates: **Savage night**, **Ultimate prog**, **Extreme trial** (8): 2 tanks, a pure and a barrier healer, 2 melee, 1 ranged, 1 caster. **Start from** also offers a party with any 4 damage. Also **Alliance raid** (24), **Deep Dungeon** (4), **Treasure maps** (8). You can change the slots on any event to fit your static.
-- Raid-Helper sign-ups come in with their job and role: a White Mage as a pure healer, Magical as Caster. Blue Mage comes in with its role and no job.
-- **Evercold** (February 23, 2027) brings Bastion and Zephyr. They're added to the job list when it launches.
+- Members add their own character: name, **World**, a main job, a second job and the jobs they play. Officers can add or fix anyone's.
+- Roles are **Tank**, **Pure healer**, **Barrier healer**, **Melee**, **Ranged** and **Caster**.
+- A member presses a role; Alagos signs them up with a job that plays it.
+- Templates: **Savage night**, **Ultimate prog**, **Extreme trial** (8 players), **Alliance raid** (24), **Deep Dungeon** (4), **Treasure maps** (8). You can change the slots on any event.
 
 ## How to set it up
 
-1. Run `/guild-settings modules` and press **Switch on** beside **Final Fantasy XIV**. Its tab appears in `/guild-settings show`.
-2. To rename your group (to Static, say), press **✏️ What kind of group** on the Overview tab.
-3. Press **New event** and pick a template by name.
-4. Coming from Raid-Helper? **📥 Import from Raid-Helper** on the **Features & limits** tab brings in Raid-Helper's FFXIV events.
+1. Run `/guild-settings modules` and press **Switch on** beside **Final Fantasy XIV**.
+2. Press **New event** and pick a template.
+3. Coming from Raid-Helper? Press **📥 Import from Raid-Helper** on the **Features & limits** tab.
 
 ## What you'll see and where to get help
 
-- The game's tab in `/guild-settings show`, and its templates when you press **New event**.
-- See [**What your group is called**](/guides/group-name/), [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/role-slots/) and [**Loot systems and points**](/guides/loot/). Members read [**Your FFXIV character and party sign-ups**](/guides/ffxiv-characters/).
+See [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/role-slots/) and [**Loot systems and points**](/guides/loot/). Members read [**Your FFXIV character and party sign-ups**](/guides/ffxiv-characters/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

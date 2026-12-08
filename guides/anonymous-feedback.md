@@ -20,35 +20,34 @@ description: "Send a comment, question or complaint to the officers without your
 {% raw %}
 ## What it does
 
-`/feedback` lets you tell the league's officers something without them knowing who said it. Your name is never recorded: not stored, not logged, not hidden somewhere the officers could look it up.
+`/feedback` lets you tell the officers something without them knowing who said it. Your name is never recorded.
 
 ## How it works
 
-- Alagos sends you a **direct message**, so nothing you write can end up in the channel by mistake.
-- Most choices go to **all officers**. If it's about an officer, choose one marked **Leader only**. It goes to the DMs of the one leader your server chose, and nobody else.
-- Your message arrives a few minutes after you send it (up to 15 minutes, on purpose). That way the time it arrives doesn't point to you.
-- You get a **reference code** such as `F-AB12CD`. **Write it down.** It's the only way to see a reply. Alagos keeps no record of who sent the message, so it can't send you the answer.
-- **What you write is the one thing Alagos can't protect.** If your message mentions something only you would know, it can point to you.
-- Messages the officers mark as dealt with are deleted after a while (your server sets 30 to 90 days). The check screen shows the date. Messages not yet dealt with are kept.
-- To stop misuse there are limits: 3 messages an hour each, and a daily limit for the whole server.
+- Alagos sends you a **direct message** to write it in.
+- If it's about an officer, choose one marked **Leader only**. Only your server's leader sees it.
+- It arrives up to 15 minutes after you send it.
+- You get a **reference code** such as `F-AB12CD`. **Write it down.** It's the only way to see a reply.
+- If your message mentions something only you would know, it can point to you.
+- You can send 3 messages an hour.
 
 ## How to send feedback
 
-1. Run `/feedback` in the server. Alagos sends you a direct message.
-2. In that DM, choose what it is: a **comment**, **question**, **suggestion** or **complaint**.
-3. Write your message in the form that opens, and send it.
+1. Run `/feedback` in the server.
+2. In the DM, choose a **comment**, **question**, **suggestion** or **complaint**.
+3. Write your message and send it.
 4. Write down your reference code.
 
-No DM? Allow direct messages from the server's members (right-click the server, **Privacy Settings**, **Direct Messages**). Then run `/feedback` again.
+No DM? Allow direct messages from the server (right-click the server, **Privacy Settings**, **Direct Messages**), then try again.
 
 ### Getting a reply
 
-1. Choose **📬 Check for a reply** in the same DM, or run `/feedback` again for a fresh one.
+1. Choose **📬 Check for a reply** in the DM, or run `/feedback` again.
 2. Enter your code.
 
 ## What you'll see and where to get help
 
-The check shows whether your message has been delivered or dealt with, and any replies. Officers can also answer **publicly** in the league's feedback answers channel, under your code. A public answer shows only their reply, never your message.
+The check shows whether it was delivered or dealt with, and any replies. Officers may also answer publicly under your code, without your message.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

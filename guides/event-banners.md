@@ -20,37 +20,29 @@ description: "The picture at the top of an event's post: built-in banners and yo
 {% raw %}
 ## What it does
 
-The banner is the picture at the top of an event's post. Every server has built-in banners for free, and can add its own.
+The banner is the picture at the top of an event's post. Built-in banners are free, and you can add your own.
 
 ## How it works
 
-- The free **built-in banners** are Raid, PvP, PvE, Social, Training, Racing, Announcement and General.
-- **An event with no banner chosen gets the one that fits its type.** A raid gets Raid, a scrim PvP, a practice Training, and your own event types General.
-- The Free plan holds **3** of your own. Premium has no limit. Going back to Free never removes any; you just can't add more until you're under 3.
-- Events that used a deleted banner go back to their type's banner.
+- Built-in banners: Raid, PvP, PvE, Social, Training, Racing, Announcement and General.
+- An event with no banner chosen gets the one that fits its type.
+- Free holds **3** of your own banners. Premium has no limit.
 
 ## How to set it up
 
 ### Picking a banner
 
-Pick a banner on the editor's **Core Info** tab: **By event type** (the default), **No banner**, a built-in, or one of your own. Templates have the same choice under **Extras**.
+On the editor's **Core Info** tab, pick **By event type** (the default), **No banner**, a built-in, or one of your own. Templates have the same choice under **Extras**.
 
-### Your own banners
+### Adding your own
 
-Open `/guild-settings show` → **Features & limits** → **🖼️ Banners**:
-
-- **⬆️ Upload** an image: JPG, PNG, GIF or WEBP, up to 10 MB. Wide 3:1 images look best.
-- **🔗 Add by link**. A link typed into the editor's banner field joins the library too.
-- Pick one of yours to rename or delete it.
-
-`/event-banner-upload`, `/event-banner-list` and `/event-banner-set` still work, with the same limit.
+1. Open `/guild-settings show` → **Features & limits** → **🖼️ Banners**.
+2. Press **⬆️ Upload** (JPG, PNG, GIF or WEBP, up to 10 MB; wide 3:1 images look best), or **🔗 Add by link**.
+3. Pick one of yours to rename or delete it.
 
 ## What you'll see and where to get help
 
-The banner shows at the top of the event's post. Your own banners are listed in the 🖼️ Banners library.
-
-- The rest of the editor: [**Creating an event**](/guides/running-events/).
-- Banners in templates: [**Event templates**](/guides/event-templates/).
+See [**Creating an event**](/guides/running-events/) and [**Event templates**](/guides/event-templates/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

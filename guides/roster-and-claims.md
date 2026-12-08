@@ -20,16 +20,14 @@ description: "Your list of players: adding them, editing them, and what happens 
 {% raw %}
 ## What it does
 
-The roster is your list of players. Attendance, reports, claims and rotations all use it. A name must be on the roster before anyone can be confirmed for an event or claim it.
+The roster is your list of players. Attendance, reports, claims and rotations all use it.
 
 ## How it works
 
-- Managing the roster needs **Manage the roster**. Officers have it by default.
-- `/roster` posts a roster panel that stays there for officers, 15 players a page. The player editor opens privately; the shared panel doesn't change.
-- **Renaming** keeps the player's whole history: past attendance and awards follow the new name.
-- **Inactive** is for players who've left. They drop out of attendance lists, rotations and reports, but keep their history. Use it instead of deleting.
-- **On leave** is temporary. Rotations and team lists leave the player out until it's cleared. Players can set it themselves in `/my-profile`.
-- A name already on the roster is refused, whatever its capitals.
+- You need **Manage the roster** (officers by default).
+- **Renaming** keeps the player's history.
+- **Inactive** is for players who've left: they drop out of lists and rotations but keep their history. Use it instead of deleting.
+- **On leave** is temporary. Players can set it themselves in `/my-profile`.
 
 ## How to manage the roster
 
@@ -37,42 +35,29 @@ The roster is your list of players. Attendance, reports, claims and rotations al
 
 1. Run `/roster` in an officers' channel.
 2. Page with **⏮ First**, **◀ Prev**, **Next ▶** and **Last ⏭**. **Inactive** and **On leave** show or hide those players.
-3. Pick a player from the menu to open the **player editor**.
+3. Pick a player to open the **player editor**.
 
 ### Adding a player
 
-Press **Add** and type the in-game name exactly as the game shows it. With DC Dark Legion, add their power if you know it.
+Press **Add** and type the in-game name exactly as the game shows it.
 
 ### The player editor
 
-The **Core** tab has the name, active, on leave, previous leagues and who referred them.
+The **Core** tab has the name, active, on leave, previous leagues and referrer. Your game adds its own tab (power and rank, or class and spec).
 
-- **DC Dark Legion** adds power and rank, plus **Train seats** and **Events** tabs.
-- **Other games** (World of Warcraft, SWTOR, Guild Wars 2, Final Fantasy XIV, Sim Racing, Competitive) put the main character's details on a **Character** tab: class, spec, item level and the like.
-- With two or more games that have player details, a menu on the Core tab picks which game to show.
-
-1. **Active** and **On leave** save the moment you press them.
-2. Everything else waits until you press **Review changes**, which shows before and after.
-3. Press **Confirm save** to save.
+1. **Active** and **On leave** save at once.
+2. For anything else, press **Review changes**.
+3. Press **Confirm save**.
 
 ### When a member leaves the server
 
-To choose what happens, open **Guild Settings → Features & limits → 👥 Members**:
-
-- Tell the officers (the default).
-- **Set them inactive automatically and tell the officers** (Premium).
-- Do nothing. The roster still shows it.
+In **Guild Settings → Features & limits → 👥 Members**, choose: tell the officers (default), **Set them inactive automatically and tell the officers** (Premium), or do nothing.
 
 ## What you'll see and where to get help
 
-When a member who claimed a character leaves your Discord server:
+When a member with a claimed character leaves, the roster shows **🚪 left the server**, and the **Officer Log** gets a notice with **Set inactive** or **Keep**.
 
-- The roster shows **🚪 left the server** with the date beside their Discord name.
-- Your **Officer Log** gets a notice with **Set inactive** (they drop out of lists, rotations and reports, and keep their history) or **Keep** (nothing changes, for someone who'll be back).
-- If they rejoin, the date goes and officers are told again, with **Set active again** if they were set inactive. Their automatic roles come back too.
-- Members who never claimed a character aren't on the roster by their Discord account, so nothing is posted about them. Alagos also checks once a day for anyone who left while it was offline. The first check only marks the roster.
-
-Linking players to Discord accounts is in [**Approving claims**](/guides/claims/); members adding characters in [**Members' own characters**](/guides/own-characters/); bulk power and CSV files in [**Updating many players**](/guides/bulk-updates/).
+See [**Approving claims**](/guides/claims/), [**Members' own characters**](/guides/own-characters/) and [**Updating many players**](/guides/bulk-updates/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

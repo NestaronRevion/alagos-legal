@@ -20,33 +20,25 @@ description: "One Start here message that walks newcomers through your rules, ro
 {% raw %}
 ## What it does
 
-One **🧙 Start here** message that walks newcomers through your server privately, step by step. Alagos speaks as a light-hearted wizard, or plainly for Sim Racing, Competitive and SWTOR servers.
+One **🧙 Start here** message that walks newcomers through your server privately, step by step.
 
 ## How it works
 
 The steps:
 
-1. **The rules**: your rules and **✅ I agree**, which gives an "agreed" role. In Discord, open your channels to that role and keep the Start here channel open to everyone, so people agree before they see the rest.
-2. **Pick your roles**: one of your role panels, for the games they play, their region or platform.
-3. **Your character** (when a game is on): **Claim my character**, or **Add my character** if your game lets members add their own. A good moment to get everyone on the roster.
-4. **The finish**: they're all set.
+1. **The rules**: your rules and **✅ I agree**, which gives an "agreed" role. Open your channels to that role so people agree before they see the rest.
+2. **Pick your roles**: one of your role panels.
+3. **Your character**: claim or add their character.
+4. **The finish**.
 
-Pressing **Start here** again lets people change their roles or claim later.
-
-That's the free setup. A paid plan adds:
-
-- **questions** whose answers give a role, show a message or open a form (a question must be answered before going on): see [**Welcome questions and answers**](/guides/welcome-questions/)
-- up to five role-pick steps
-- your own wording on every step, the intro and the finish, and whether Alagos speaks as a wizard or plainly, whatever your game
-- links on the finish
+Premium adds questions (see [**Welcome questions and answers**](/guides/welcome-questions/)), up to five role-pick steps, your own wording and links on the finish.
 
 ## How to set it up
 
-On the **Panels** tab of `/guild-settings show`, open **👋 Welcome flow**.
-
-1. Press **Channel and intro** to choose the channel.
-2. Add steps from the **➕ Add a step** menu.
-3. **📤 Post it.**
+1. On the **Panels** tab of `/guild-settings show`, open **👋 Welcome flow**.
+2. Press **Channel and intro** to choose the channel.
+3. Add steps from the **➕ Add a step** menu.
+4. Press **📤 Post it.**
 
 ## What you'll see and where to get help
 

@@ -20,51 +20,41 @@ description: "Loot pools: choosing a system, points for attendance, settings and
 {% raw %}
 ## What it does
 
-Alagos can keep your loot. Each **pool** belongs to your guild (or group) and uses one system: DKP, EPGP, soft reserve, loot council or wishlists. Points systems are Premium; the others are free.
+Alagos keeps your loot in **pools**. Each pool uses one system. Points systems are Premium; the others are free.
 
 ## How it works
 
-- Every change to anyone's points is a line in the pool's history: points for attendance, an officer's adjustment, loot bought. Nobody's balance is ever typed in. It's always the sum of their lines, so it can be explained.
-- Setting up pools needs **Manage loot**, which officers have.
-- The systems, free ones first:
-  - **Wishlist priority** (free): everyone ranks the items they want. Whoever ranks an item highest gets it first.
-  - **Loot council** (free): members say they want an item and what for. Officers decide, and say why.
-  - [**Soft reserve**](/guides/soft-reserve/) (free): before the raid, everyone reserves an item. When it drops, those who reserved it roll.
-  - **Traditional DKP** (requires a Premium subscription): points for attendance, spent on items.
-  - **Zero-Sum DKP** (requires a Premium subscription): an item's price is shared out among the others, so the pool's total never changes.
-  - **EPGP** (requires a Premium subscription): effort points (EP) for attendance, gear points (GP) for items. Highest EP ÷ GP has priority.
-- Points systems are Premium: up to 3 per group. Soft reserve, loot council and wishlists are **free** and don't count. A group can have up to 10 active pools.
-- Once points per event are set, everyone confirmed with **Finish & Save** earns them. If attendance is corrected later, the points follow. A player taken off loses them again, with a line saying "attendance changed".
+- You need **Manage loot** (officers by default).
+- The systems:
+  - **Wishlist priority** (free): members rank the items they want.
+  - **Loot council** (free): members ask, officers decide and say why.
+  - [**Soft reserve**](/guides/soft-reserve/) (free): members reserve an item and roll for it.
+  - **Traditional DKP** (Premium): points for attendance, spent on items.
+  - **Zero-Sum DKP** (Premium): an item's price is shared among the others.
+  - **EPGP** (Premium): highest EP ÷ GP has priority.
+- Premium: up to 3 points pools per group. A group can have 10 active pools in all.
+- Points for attendance are given at **Finish & Save**, and follow later attendance changes.
 
 ## How to set it up
 
-1. Run `/guild-settings show`.
-2. Open the **Features & limits** tab and press **💰 Loot pools**.
-3. If your server has more than one group, choose the group first.
-4. Press **➕ New pool** and give a name and a system.
+1. Run `/guild-settings show` → **Features & limits** → **💰 Loot pools**.
+2. Press **➕ New pool** and give a name and a system.
 
 ### Points for attendance
 
-1. Press **✏️ Points per event**.
-2. List what each kind of event is worth, one a line, like `Raid: 10`.
+Press **✏️ Points per event** and list each event's value, one a line, like `Raid: 10`.
 
 ### Settings
 
-**⚙️ Settings** holds the system's own options:
-
-- **Zero-Sum DKP**: who shares an item's price. Everyone present except the winner (the classic way), everyone present including the winner, or the whole active roster except the winner.
-- **Spending** (DKP): fixed prices, open bids or sealed bids. This is how members ask for an item on a loot post.
-- **EPGP**: base GP (default 100) and weekly decay (default 10%).
-- **Weekly decay** (any points system, off by default for DKP): a week after you switch it on, and every week after, everyone's points (and GP in EPGP) go down by that percentage. Each decay is a line in their history.
-- **Points kept by**: **Alagos** or **the in-game addon**. Pick the addon if your guild already keeps points in game. Alagos then only shows its numbers and never changes them, so nothing is counted twice.
+**⚙️ Settings** has the system's options: who shares a Zero-Sum price, fixed or bid **Spending**, EPGP's base GP, **Weekly decay**, and **Points kept by** (**Alagos** or **the in-game addon**; pick the addon if your guild keeps points in game).
 
 ### Adjusting points
 
-**➕ Adjust points** adds or takes away points for one player, by their roster name. A reason is required (for example "on time bonus"). It's kept in their history with who made the change.
+**➕ Adjust points** adds or takes points for one player. A reason is required.
 
 ## What you'll see and where to get help
 
-The pool's screen lists everyone's balance. **Archive** stops a pool earning anything new and keeps its history.
+The pool's screen lists everyone's balance. **Archive** stops a pool and keeps its history.
 
 Next: [**Loot posts and bidding**](/guides/loot-posts/), [**Soft reserve**](/guides/soft-reserve/), [**Loot council and wishlists**](/guides/loot-council-and-wishlists/), and [**The points board and importing**](/guides/points-board/).
 

@@ -20,32 +20,25 @@ description: "Ready-made events you start from instead of filling in every field
 {% raw %}
 ## What it does
 
-A template is a ready-made event. Start a new event from one and only the title, date and time are left to fill in.
+A template is a ready-made event. Start from one and fill in only the title, date and time.
 
 ## How it works
 
-- A template holds everything except the date, time and channel: type, title, description, length, attendee limit, role slots, reminder and timing, answers, and whether it repeats.
-- A game such as DC Dark Legion adds its own settings, like the Team Post time.
-- Your game may come with some templates built in.
+- A template holds everything except the date, time and channel.
+- Your game may come with some built in.
 - The Free plan holds 3 of your own.
 
 ## How to create one
 
 1. Open `/guild-settings show` → **Features & limits** → **📋 Event templates**.
 2. Press **➕ New template**.
-3. Fill in each part: **Name & type**, **Timing**, **Sign-ups**, and **Extras** (a banner and roles).
+3. Fill in **Name & type**, **Timing**, **Sign-ups** and **Extras**.
 
-### Using one
-
-1. Press **New event** on the officer panel.
-2. It asks which game (only if you have two or more), then which template (or **Start blank**), then the title, date and time.
-3. The editor opens with the template's settings, ready to adjust and post.
-
-`/event-create` takes a **template** too.
+To use one, press **New event** on the officer panel and pick it. `/event-create` takes a **template** too.
 
 ## What you'll see and where to get help
 
-Your templates are listed in the library, and on **New event** when you pick one. The event itself is edited and posted as usual: see [**Creating an event**](/guides/running-events/).
+The editor opens with the template's settings, ready to adjust and post. See [**Creating an event**](/guides/running-events/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

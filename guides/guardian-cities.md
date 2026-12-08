@@ -20,40 +20,37 @@ description: "Add the cities you defend, and choose who the train and Guardian m
 {% raw %}
 ## What it does
 
-Guardian cities are the cities your league defends; the weekly Guardian rotation fills their posts. Eligibility sets who the train and Guardian rotations may pick, with presets for every plan and your own values on a paid plan.
+Guardian cities are the cities your league defends. Eligibility sets who the train and Guardian may pick.
 
 ## How it works
 
-- Up to 25 cities. Each works one of two ways:
-  - **Static**: one fixed city guardian. Each week the rotation fills its Banker, Architect and Researcher posts from your eligible players.
-  - **Rotation**: a named group covers the whole city and takes turns at all four posts. A player can be in one city's group only.
-- In a rotating city, **Guardian minimum** can require a rank or a power for the guardian post. If nobody in the group qualifies that week, last week's guardian keeps it.
-- A city you no longer use can be **retired**: it leaves the rotation but keeps its history. **Delete** is only offered for a city that's never been used.
-- Eligibility presets:
-  - **Standard** (default): the last 7 days. For the train, Guardian, Krypton Rush, Gotham and Forge Breach count, and the top 15 by power are Conductors (two attendances needed). For Guardian, Guardian counts first and Gotham if needed, and Officer/R4 is left out.
-  - **Relaxed**: 14 days back, and one attendance is enough to be Conductor. For smaller or less active leagues.
-  - **Any activity**: every event counts, your own event types included.
-- On a paid plan, **✏️ Customise** lets you set each value: days to look back, which event types count, attendances needed, the Conductor tier's size and how many of it are picked first, and ranks to leave out.
-- Changes apply from the next run, reroll or reset. A posted run isn't changed.
-- City guardians, this cycle's Conductors and "already served this cycle" aren't settings: they keep the rotation fair.
+- Up to 25 cities. Each is either:
+  - **Static**: one fixed city guardian; the rotation fills its other posts.
+  - **Rotation**: a named group takes turns at all four posts.
+- **Retire** a city you no longer use. It keeps its history.
+- Eligibility presets (free):
+  - **Standard** (default): the last 7 days.
+  - **Relaxed**: 14 days, and one attendance is enough to be Conductor.
+  - **Any activity**: every event counts.
+- **✏️ Customise** (Premium) sets each value yourself.
+- Changes apply from the next run.
 
 ## How to set it up
 
 ### Cities
 
 1. On the **DC Dark Legion** tab of `/guild-settings show`, press **🏙️ Guardian cities**.
-2. Press **➕ Add city** for each city you defend.
-3. Give its name and its city guardian (a name on your roster).
-4. For a rotating city, press **Switch to rotation**, then **➕ Add members**.
+2. Press **➕ Add city** and give its name and city guardian.
+3. For a rotating city, press **Switch to rotation**, then **➕ Add members**.
 
 ### Who the rotations may pick
 
-1. On the same tab, press **🚂 Train eligibility** or **🛡️ Guardian eligibility**. They show the rules in plain words.
-2. Pick a preset, or press **✏️ Customise** (paid plan).
+1. On the same tab, press **🚂 Train eligibility** or **🛡️ Guardian eligibility**.
+2. Pick a preset, or press **✏️ Customise**.
 
 ## What you'll see and where to get help
 
-The next Guardian run fills your cities' posts, and the next train and Guardian runs pick from the rules you chose. Running them: [**The train and Guardian**](/guides/train-and-guardian/) and [**Automatic train and Guardian runs**](/guides/automatic-runs/).
+The next runs use your cities and rules. See [**The train and Guardian**](/guides/train-and-guardian/) and [**Automatic train and Guardian runs**](/guides/automatic-runs/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

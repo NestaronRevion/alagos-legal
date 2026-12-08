@@ -20,58 +20,31 @@ description: "Three quick steps to your first event, then extras for guilds and 
 {% raw %}
 ## What it does
 
-Setup takes three quick steps, all in Discord, and then you can schedule events. Only you see the setup screens.
+Three quick steps, and you can schedule events.
 
 ## How it works
 
-- Each step saves at once. Close setup any time and run `/setup` to carry on.
-- Setup is for server admins: a Discord administrator, anyone with **Manage Server**, or a role with Alagos's **Admin** permission.
-- No DM? If Alagos can't tell who added it, the DM goes to the server owner. If their DMs are closed, Alagos makes a private **#alagos-setup** channel instead. Delete it when you're done.
-- In the DM, channel and role lists are Alagos's own, with **🔍 Search**: Discord's menus can't list a server's channels there.
-- Want events in more than one channel, such as one per game? Use **⚙️ More options**. You can also pick a channel for any single event in the event editor.
+- Each step saves at once. Stop any time and run `/setup` to carry on.
+- Setup is for server admins: anyone with **Manage Server**, or a role with Alagos's **Admin** permission.
+- No DM? Alagos sends it to the server owner, or makes a private **#alagos-setup** channel. Delete it when you're done.
 
 ## How to set it up
 
-### Add Alagos
+1. Open **alagos.gg/invite** and pick your server. Alagos DMs you a **🧙 Start setup** button.
+2. Press it, or run `/setup` in your server.
+3. **Timezone**: press **✅ Keep**, or pick yours.
+4. **Events channel**: pick where events are posted, or press **🪄 Make a channel for me**. Members must be able to see it.
+5. **Problems channel** (the Audit Log): pick a channel, or press **🪄 Make a channel for me**. Keep it to admins.
 
-Open **alagos.gg/invite** and pick your server. You need **Manage Server** there.
+That's it. Press **➕ New event** to make your first one.
 
-Alagos then sends **you** a DM with a **🧙 Start setup** button. It posts nothing in your server.
-
-### The three steps
-
-Press **🧙 Start setup** in the DM, or run `/setup` in your server.
-
-1. **Timezone**: press **✅ Keep**, or pick yours.
-2. **Events channel**: pick the channel where events are posted and members sign up, or press **🪄 Make a channel for me**. Members must be able to see it.
-3. **Problems channel** (the Audit Log): pick a channel, or press **🪄 Make a channel for me**. Alagos posts here only when something needs fixing. Keep it to admins.
-
-That's it: you can schedule events. The last screen has **➕ New event** to make your first one, and **📖 Help**.
-
-### For guilds, squads and teams (optional)
-
-On **All set**, **⚙️ More options** walks you through the rest, one screen at a time:
-
-- **your game** (for example DC Dark Legion or World of Warcraft) and its settings: see [**DC Dark Legion setup**](/guides/dcdl-setup/)
-- your **officer roles**: see [**Who can do what**](/guides/who-can-do-what/)
-- **more channels**, the Officer Log, reminders, claims and feedback: see [**Alagos's own channels**](/guides/alagos-channels/) and [**Picking your channels**](/guides/picking-channels/)
-- the member and officer **panels**: see [**Member and officer panels**](/guides/panels/)
-- **what your group is called**, and who gets private feedback: see [**What your group is called**](/guides/group-name/) and [**Private feedback**](/guides/private-feedback/)
-- **features and limits**: see [**Smaller settings**](/guides/smaller-settings/) and [**Plans and limits**](/guides/plans/)
-
-Skip anything you like. None of it is needed to schedule events, and the checklist never counts it as unfinished. Until you set an Officer role, server admins run Alagos.
+**⚙️ More options** sets up the rest when you want it: your game, officer roles, more channels, panels. All of it is optional.
 
 ## What you'll see and where to get help
 
-Run `/guild-settings show`. The **Overview** tab is a checklist of the three things Alagos needs:
+`/guild-settings show` → **Overview** shows what's done and says **Setup complete** when all three are set.
 
-- your **timezone**, confirmed
-- an **Event Post** channel
-- an **Audit Log** channel (where Alagos reports problems)
-
-It also shows which game modules are on, and says **Setup complete** once all three are done. You change every setting on the panel itself. Each tab has buttons that open a short form, filled in with what's set now. Changes take effect at once.
-
-Next: make your first event with [**Creating an event**](/guides/running-events/). Playing DC Dark Legion? See [**DC Dark Legion setup**](/guides/dcdl-setup/).
+Next: [**Creating an event**](/guides/running-events/). Playing DC Dark Legion? See [**DC Dark Legion setup**](/guides/dcdl-setup/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

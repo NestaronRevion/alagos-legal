@@ -20,55 +20,41 @@ description: "A form people fill in to join, a card and thread for each applicat
 {% raw %}
 ## What it does
 
-People who want to join apply through Alagos. Each application is posted for your officers with its own thread. Approving gives them their roles and puts them on the roster.
+People apply to join through Alagos. Each application is posted for your officers with its own thread. Accepting gives them their roles and puts them on the roster.
 
 ## How it works
 
-- Pressing **🧾 Apply** opens Discord's own forms: the character first, specs from a menu, then the questions, five at a time. Nothing is sent until the last page.
-- Each person can have one application waiting at a time.
-- Your game adds its own questions first. In World of Warcraft: the character's name, realm, class, specs, item level, logs link and talent build, then raid experience and when they can raid.
-- Roles with moderation or admin permissions, or an Alagos permission, are refused as approval roles.
-- Only one officer decides. A second press is told it was already decided.
-- Deciding needs **Review applications**, which is in the Officer bundle. You can give it to a recruitment role in `/guild-settings permissions`.
-- Premium adds:
-  - Up to 15 of your own questions (3 on Free), several forms (Raider and Social, say), and your own line on the Apply post.
-  - **Voting**: officers vote for, against or abstain on the card, and the tally shows. Votes never decide by themselves.
-  - **🔍 Recruiting for…**: when you need a tank, see the tanks you benched, newest first. **Reopen** one for a new decision.
-  - **📤 Export** your applications as a spreadsheet file.
-- Applications are deleted 180 days after they're decided. Benched ones after 365.
+- Deciding needs **Review applications** (officers by default; you can give it to a recruitment role in `/guild-settings permissions`).
+- Your game adds its own questions first, such as character, realm, class and specs.
+- Free: 3 of your own questions. Premium: up to 15, several forms, **voting**, **🔍 Recruiting for…** to find benched players, and **📤 Export**.
 
 ## How to set it up
 
 ### Making a form
 
-1. Open `/guild-settings show` and go to the **Panels** tab.
-2. Press **📝 Applications**, then **➕ New form**.
-3. Fill in the form's parts:
-   - **✏️ Settings**: its name, the channel applications go to (an officer channel), and whether you're taking applications. Also how many days someone waits to apply again after a Deny (7 by default, 0 for no wait), and whether a Deny shows them your reason.
-   - **❓ Questions**: your own questions, one a line. End a line with **(optional)** if it can be left blank.
-   - **The roles an approval gives**: pick them in the menu.
+1. `/guild-settings show` → **Panels** tab → **📝 Applications** → **➕ New form**.
+2. **✏️ Settings**: the name, the officer channel applications go to, and the wait before re-applying after a Deny.
+3. **❓ Questions**: one a line. End a line with **(optional)** if it can be left blank.
+4. Pick **the roles an approval gives** in the menu.
 
 ### Putting the Apply button out
 
-Either:
-
-- Press **📌 Post the Apply button** to post it in a channel people can see.
-- Or add **📝 Apply to join** as a step of your **👋 Welcome flow**, so newcomers can apply as they arrive.
+Press **📌 Post the Apply button** in a channel people can see, or add **📝 Apply to join** as a step of your **👋 Welcome flow**.
 
 ### Deciding
 
-Each application is posted in your channel as a card, with a thread under it for officers. On the card:
+On each application's card:
 
-- **✅ Accept**: they get your roles, go on the roster with their character, and are told by DM.
-- **📋 With conditions**: the same, plus conditions you write (a trial of four raids, say), sent to them.
-- **🪑 Bench**: a good player you have no spot for now. Pick the role they'd fill. They're told you may reach out.
-- **❌ Deny**: with a reason if you like. The applicant sees it only if your form says so.
+- **✅ Accept**: they get your roles, go on the roster and are told by DM.
+- **📋 With conditions**: the same, plus conditions you write.
+- **🪑 Bench**: a good player with no spot now. Pick the role they'd fill.
+- **❌ Deny**: with a reason if you like.
 
 ## What you'll see and where to get help
 
-Once decided, the card shows who decided and when, and its thread is locked. The applicant is told by DM.
+Once decided, the card shows who decided and its thread is locked. The applicant is told by DM.
 
-See [**The welcome flow**](/guides/welcome-flow/) for adding the Apply step, and [**Who can do what**](/guides/who-can-do-what/) for giving out **Review applications**.
+See [**The welcome flow**](/guides/welcome-flow/) and [**Who can do what**](/guides/who-can-do-what/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

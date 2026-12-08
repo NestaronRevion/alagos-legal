@@ -20,43 +20,31 @@ description: "Let Alagos make its channels, with the right permissions, in its o
 {% raw %}
 ## What it does
 
-Instead of picking channels yourself, you can let Alagos make them. It makes an **Alagos** category, sets each channel's permissions and switches your server to them.
+Alagos makes its channels for you, in an **Alagos** category, with the right permissions.
 
 ## How it works
 
-- **#audit-log**: problems only an admin or the owner can fix (permissions, channels, roles, your plan). Seen by roles with Alagos's **Admin** permission, and the server owner.
-- **#officer-log**: game and event problems an officer can fix, reports and alerts. Seen by the **Officer** and **Admin** roles, and the owner.
-- **#events**: event posts and reminders. Everyone can read it. Only Alagos posts; members answer with the buttons.
-- **#announcements**: scheduled announcements. Everyone can read it; only Alagos posts.
-- **#claim-requests**: members' character claims. Seen by the Officer and Admin roles, and the owner.
-- **#feedback**: anonymous feedback. Seen by the Officer and Admin roles, and the owner.
-- **#feedback-answers**: officers' public replies to anonymous feedback. Everyone can read it; only Alagos posts.
+- **#audit-log**: problems an admin must fix. Admins and the owner see it.
+- **#officer-log**: game and event problems, reports and alerts. Officers, admins and the owner see it.
+- **#events**: event posts. Everyone reads it; members answer with the buttons.
+- **#announcements**: scheduled announcements. Everyone reads it.
+- **#claim-requests** and **#feedback**: officers, admins and the owner see them.
+- **#feedback-answers**: public replies to feedback. Everyone reads it.
 
-With **two or more games** on, each game can have its own events channel too (for example #wow-mop-events beside #dcdl-events). Each game's settings tab gets its own **Event Post** setting, and a new event of that game starts there.
+With two or more games on, each game can have its own events channel.
 
-Good to know:
-
-- Alagos needs Discord's **Manage Channels** permission for this. If it was added before it asked for that, the button shows a **Give Alagos the permission** link. Press **Authorize** on Discord's screen, then press the button again.
-- Alagos only ever changes channels it made itself.
-- If you change your Officer or Admin roles later, who can see the private channels follows.
-- You can rename the channels or move the category. If one is deleted, Alagos tells you: pick another channel on the Channels tab.
+Alagos needs the **Manage Channels** permission. If it's missing, the button shows a **Give Alagos the permission** link.
 
 ## How to set it up
 
-1. In /setup, press **🪄 Make a channel for me** on the events and Audit Log steps (you choose the name).
-2. For the rest, open **⚙️ More options** → the channels step, press **🪄 Make Alagos's channels** and tick the ones you want. It only offers channels you haven't set yet.
+1. In /setup, press **🪄 Make a channel for me** on the events and Audit Log steps.
+2. For the rest, open **⚙️ More options** → the channels step, press **🪄 Make Alagos's channels** and tick the ones you want.
 
-### If Alagos loses access to one of its channels
-
-Alagos tells you. To fix it:
-
-1. Right-click the channel → **Edit Channel** → **Permissions**.
-2. Add the **Alagos Guild / League Management** role.
-3. Allow **View Channel** and **Send Messages**, then **Save Changes**.
+You can rename the channels or move the category.
 
 ## What you'll see and where to get help
 
-The new channels appear under the **Alagos** category and are set on the **Channels** tab. To use channels you already have, see [**Picking your channels**](/guides/picking-channels/). For posting problems, see [**When Alagos can't post**](/guides/channel-problems/).
+The channels appear under the **Alagos** category. To use your own channels instead, see [**Picking your channels**](/guides/picking-channels/). If Alagos can't post, see [**When Alagos can't post**](/guides/channel-problems/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

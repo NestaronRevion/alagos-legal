@@ -20,42 +20,30 @@ description: "Your profile, the messages Alagos sends you, and your loot points.
 {% raw %}
 ## What it does
 
-`/my-profile` shows your character and the settings you control, including which messages Alagos sends you. Only you see it. Every change saves at once.
+`/my-profile` shows your character and your settings, including which messages Alagos sends you. Only you see it. Changes save at once.
 
 ## How it works
 
-- **Core** tab: your attendance over the last 30 days, your leave, previous leagues and referral.
-- **A tab for your game**, if your server plays one Alagos supports. With more than one game, it's called **Game** and has a menu to pick the game.
-- **Notifications** tab: which messages Alagos sends you.
-- **Not claimed your character yet?** You can still open `/my-profile` and set your notifications. Everything else needs your character first (see [**Claiming your character**](/guides/claiming/)).
-- Officers keep whether you're active on the roster, and game details such as power or rank. Ask one if something's wrong.
-
-Alagos can DM you about things that concern you. Everything starts **on**:
-
-- **Event reminders**: shortly before an event you said you'll attend.
-- **Event moved or cancelled**: when an event you signed up for (Will Attend or Tentative) changes time or is cancelled.
-- **Off the bench**: when you move up from a role's bench into a slot.
-- **Claim decisions**: when an officer approves or denies your character claim.
-- **Problems fixed**: if something you did failed and gave you a reference starting with E-, you're told once it's fixed, so you can try again.
-- In a server playing DC Dark Legion, **Train seat** and **Guardian post**: your seat or post, once officers mark it assigned in the game. These need a claimed character (they show 🔒 until then).
-
-One server sends you at most 10 messages a day. **Your DMs must be open.** If Discord refuses a message because your DMs are closed, Alagos stops trying for a week.
+- **Core** tab: your attendance over the last 30 days, leave, previous leagues and referral.
+- **A tab for your game**, if your server plays one Alagos supports.
+- **Notifications** tab: which messages Alagos DMs you. All start **on**: event reminders, event moved or cancelled, off the bench, claim decisions, problems fixed, and (DC Dark Legion) train seat and Guardian post.
+- Not claimed your character yet? You can still set notifications. The rest needs [**Claiming your character**](/guides/claiming/) first.
+- Officers keep your active status and game details such as power or rank. Ask one if something's wrong.
 
 ## How to use it
 
-1. Run `/my-profile`. Other ways in: the **member panel**'s **My profile** button, if your officers have put one up, or right-click your own name, then **Apps → View profile**.
-2. On **Notifications**, press **✏️ Choose notices** to tick the ones you want. A kind marked ⛔ has been switched off for the whole server by its officers.
-3. **🌙 Quiet hours**: press **Change** and give two times, such as 22:00 and 08:00. Messages in between wait until they end. Add your timezone if it isn't the server's (for example `Europe/London`). Leave both times empty to remove them.
-4. **⏸️ Pause all** stops every message until you press **▶ Resume**. Messages aren't saved up while paused.
-5. To allow DMs: right-click the server icon, **Privacy Settings**, turn on **Direct Messages**.
+1. Run `/my-profile`, or press **My profile** on the member panel.
+2. On **Notifications**, press **✏️ Choose notices** to pick what you get.
+3. **🌙 Quiet hours**: press **Change** and give two times, such as 22:00 and 08:00.
+4. **⏸️ Pause all** stops every message until you press **▶ Resume**.
+5. Your DMs must be open: right-click the server icon → **Privacy Settings** → turn on **Direct Messages**.
 
-Every message has a **Stop these** button that switches that kind off. A message about an event also has **Not for this event**.
+Each message has **Stop these** to switch that kind off.
 
 ## What you'll see and where to get help
 
-- **Loot points**: if your server keeps loot with Alagos, the **Core** tab shows your balance in each points pool, and how many items you got in the others. **History** shows every points line (what you earned, for which event, any adjustment and its reason), and the items you got, with the officers' reason. Only you and your officers see the details. The server's points board shows everyone's balance.
-- **In a server playing DC Dark Legion**, the **DC Dark Legion** tab shows your power and rank (kept by your officers). It also has **Train seats** (your preferred and alternate carriage for the daily train) and **Events and Krypton Rush times** (the events you can usually make, and which Krypton Rush times suit you).
-- Right-clicking someone else's name and choosing **View profile** shows their character, like the roster does.
+- **Loot points**: the **Core** tab shows your balance in each pool. **History** shows every line and the items you got.
+- **DC Dark Legion** tab: your power and rank, **Train seats** and **Events and Krypton Rush times**.
 
 Going on leave and your alts: see [**Leave and your characters**](/guides/leave-and-characters/).
 

@@ -20,30 +20,22 @@ description: "Ask newcomers questions in the welcome flow and read their answers
 {% raw %}
 ## What it does
 
-Questions in the welcome flow ask newcomers something, and their answers can give a role, show a message or open a form. Questions are part of a paid plan.
+Ask newcomers questions in the welcome flow. An answer can give a role, show a message or open a form. Paid plans only.
 
 ## How it works
 
-A question can be answered in one of three ways:
-
-- **pick one of the answers**
-- **pick an answer, or type one under ✏️ Other…**
-- **type an answer** (up to 500 characters), for things like "Which leagues have you been in?"
-
-Don't ask for anything personal, such as an email address or a real name.
-
-- Each member's latest answer is kept. Answering again replaces it.
-- Someone coming back doesn't have to answer again.
-- Removing a question deletes its answers. Alagos says how many first.
+- A question is answered by picking an answer, picking or typing one under **✏️ Other…**, or typing (up to 500 characters).
+- Don't ask for anything personal, such as an email address or a real name.
+- Removing a question deletes its answers.
 
 ## How to use it
 
-1. In the **👋 Welcome flow** setup, add a question step from the **➕ Add a step** menu and choose how it's answered.
-2. To read answers, press **📋 Answers**, on the welcome flow or on a question.
+1. In the **👋 Welcome flow** setup, choose **➕ Add a step**, add a question and choose how it's answered.
+2. Press **📋 Answers** to read the answers.
 
 ## What you'll see and where to get help
 
-**📋 Answers** shows how many picked each answer and who answered what, newest first, one answer at a time if you like, with **📄 Export CSV**. Whoever can set up the welcome flow can read them. See [**The welcome flow**](/guides/welcome-flow/).
+**📋 Answers** shows who answered what, newest first, with **📄 Export CSV**. See [**The welcome flow**](/guides/welcome-flow/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

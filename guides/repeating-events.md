@@ -20,49 +20,41 @@ description: "Weekly events, skipping one week, and cancelling an event or a ser
 {% raw %}
 ## What it does
 
-A repeating event posts itself every week (or two weeks, or every other day), each with a fresh sign-up list. You can skip one week without ending it, or cancel it.
+A repeating event posts itself every week (or two weeks, or every other day), each with a fresh sign-up list. You can skip a week or cancel it.
 
 ## How it works
 
-- The event you're editing becomes the first of the series. Each later one is made by itself shortly before it's due, as its own post with a fresh sign-up list. How early is **Post before** on the Notifications tab (an hour by default).
-- A series repeats from the date and time you set. **Recurrence Day** only changes the wording on the post ("Weekly on Thursday"). To move a series to another day, change its date.
-- **Weekday time shift** moves the time on certain weekdays. For example, `thu:-60` starts an hour earlier on Thursdays. Use minutes, separated by commas.
-- Series repeat on a fixed 24-hour clock. After a daylight-saving change, the time may shift by an hour. Edit the time if that matters.
-- On the Free plan, a server can have 3 repeating events at a time.
-- On one week of a series, the post also has **📝 Edit Template**. That edits the series itself, so every later week changes. Editing a single week changes only that week.
+- Each week's post appears shortly before it's due: **Post before** on the Notifications tab (an hour by default).
+- To move a series to another day, change its date. **Recurrence Day** only changes the wording on the post.
+- **Weekday time shift** moves the time on certain weekdays: `thu:-60` starts an hour earlier on Thursdays.
+- After a daylight-saving change, the time may shift by an hour. Edit the time if that matters.
+- Free allows 3 repeating events at a time.
+- **📝 Edit Template** on a week's post changes every later week. Editing a single week changes only that week.
 
 ## How to use it
 
 ### Repeating
 
-On the editor's **Schedule** tab, set **Recurrence** to **Weekly**, **Biweekly** (every two weeks) or **Every Other Day**.
+On the editor's **Schedule** tab, set **Recurrence** to **Weekly**, **Biweekly** or **Every Other Day**.
 
 ### Skipping a week
 
-To call off one week without ending the series, use `/event-skip`:
+Use `/event-skip`:
 
-- `next` skips the next one. Run it twice to skip two.
+- `next` skips the next one.
 - `date` skips a particular date.
 - `list` shows what's coming and what's skipped.
 - `undo` brings a skipped date back.
 
-A skipped date gets no post, no reminder and no attendance. You can skip a date days ahead, before its post exists.
-
 ### Cancelling
 
-1. Press **🚫 Cancel event** in the editor (it asks you to confirm), or run `/event-cancel`.
-2. The post is marked cancelled and its buttons stop working. `/event-cancel` can delete the post instead.
+Press **🚫 Cancel event** in the editor, or run `/event-cancel`. The post is marked cancelled.
 
 **Cancelling the first event of a series ends the whole series.** To call off one week, skip it.
 
-Before an event is posted, the editor shows **🗑️ Delete event** instead. On an event you just created, it deletes it. On one made earlier, it only throws away your unsaved changes.
-
 ## What you'll see and where to get help
 
-Each week appears as its own post. `/event-skip list` shows what's coming and skipped; `/event-list` shows cancelled events under Cancelled.
-
-- The editor itself: [**Creating an event**](/guides/running-events/).
-- Starting from a ready-made event: [**Event templates**](/guides/event-templates/).
+Each week appears as its own post. See [**Creating an event**](/guides/running-events/) and [**Event templates**](/guides/event-templates/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

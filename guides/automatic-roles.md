@@ -20,37 +20,33 @@ description: "Roles Alagos gives and takes by itself: roster, game, leave and ra
 {% raw %}
 ## What it does
 
-Alagos gives and takes these roles by itself, so the right channels open without anyone pressing anything. Roster and game roles are free; leave and game-detail roles are Premium.
+Alagos gives and takes roles by itself, so the right channels open for the right people.
 
 ## How it works
 
 The rules you can add:
 
-- **On the roster**: a member whose character claim is approved. A good way to open your members' channels.
+- **On the roster**: a member whose character claim is approved.
 - **Plays a game**: a member with a character in that game.
-- **On leave** (Premium): while they're marked on leave. They keep the roster role.
-- **A game detail** (Premium): for example a role for each DC Dark Legion rank. One rule is one value, so add a rule per rank.
+- **On leave** (Premium): while they're marked on leave.
+- **A game detail** (Premium): for example one role per DC Dark Legion rank. Add a rule for each value.
 
-How it behaves:
+Good to know:
 
-- Only members linked to their character get automatic roles.
-- A player marked inactive loses them all.
-- Removing a rule takes its role off again.
-- A role a member had before Alagos gave it is never taken away.
-- A role two rules give stays while either still applies.
-- If someone removes an automatic role by hand in Discord, Alagos doesn't notice and leaves it off. Give it back by hand.
-
-Some roles are refused: roles with a moderation or admin permission, and roles you've given an Alagos permission (such as your Officer role). So editing someone's rank can never promote them. Alagos needs **Manage Roles**, with its own role above the roles it gives.
+- Only members linked to their character get these roles. An inactive player loses them all.
+- A role someone had before Alagos gave it is never taken away.
+- Roles with moderation or admin permissions, or an Alagos permission, can't be used.
+- Alagos needs **Manage Roles**, with its own role above the roles it gives.
 
 ## How to set it up
 
-1. Run `/guild-settings show` and open the **Roles** tab, then **🤖 Automatic roles**.
-2. Press **➕ Add a rule**, then choose who gets it and which role.
-3. Alagos tells you how many people it will go to. Confirm.
+1. Run `/guild-settings show`, open the **Roles** tab, then **🤖 Automatic roles**.
+2. Press **➕ Add a rule** and choose who gets it and which role.
+3. Check how many people it goes to, then confirm.
 
 ## What you'll see and where to get help
 
-Alagos then gives it to everyone it fits and keeps it up to date as claims, characters, leave and ranks change. See also [**Role panels**](/guides/role-panels/) and [**Who can do what**](/guides/who-can-do-what/).
+Alagos gives the role to everyone it fits and keeps it up to date. Removing a rule takes its role off. See also [**Role panels**](/guides/role-panels/) and [**Who can do what**](/guides/who-can-do-what/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

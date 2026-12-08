@@ -20,15 +20,13 @@ description: "A board of everyone's points, each member's own history, and movin
 {% raw %}
 ## What it does
 
-The points board is a post showing everyone's balance, kept up to date by Alagos. Members see their own history from it. You can also export balances, or import them when bringing points from another tool.
+A post showing everyone's points, kept up to date. You can also export balances, or import them from another tool.
 
 ## How it works
 
-- For a points pool the board shows everyone's balance, highest first.
-- Alagos updates it a few seconds after points change. If someone deletes it, Alagos posts it again on its next restart.
-- **📜 My points** shows whoever presses it their own history, privately: what they earned, for which event, and every adjustment with its reason. Nobody sees anyone else's details on the board.
-- For soft reserve, loot council and wishlists, the board shows the latest loot handed out. **📜 My loot** shows the presser what they got.
-- An import needs a **name** column and a **points** column (**ep** and **gp** for EPGP). Names are matched to your roster, ignoring capitals. Names not on the roster are listed and skipped. Nobody is added.
+- A points pool's board shows everyone's balance, highest first. Soft reserve, loot council and wishlist pools show the latest loot instead.
+- **📜 My points** (or **📜 My loot**) shows the presser their own history, privately.
+- An import needs a **name** column and a **points** column (**ep** and **gp** for EPGP). Names not on your roster are skipped.
 
 ## How to use it
 
@@ -36,17 +34,14 @@ The points board is a post showing everyone's balance, kept up to date by Alagos
 
 Press **📌 Post board** on the pool's screen and pick a channel.
 
-### Moving your points to Alagos
+### Importing or exporting
 
 1. **📄 CSV → 📤 Export** gives everyone's balance as a file.
-2. **📥 Import** sets balances from a file, for a guild bringing points from another tool.
-3. You see a preview first. Press **Confirm**.
+2. **📥 Import** sets balances from a file. Check the preview, then press **Confirm**.
 
 ## What you'll see and where to get help
 
-On **Confirm**, each balance becomes the file's, recorded as one "imported" line.
-
-Officers see any player's history with **📜 A player's lines** (or **A player's loot**) on the pool's screen. **💰 Loot** in the reports menu shows the points balances; see [**Reports**](/guides/reports/).
+Officers see anyone's history with **📜 A player's lines** (or **A player's loot**) on the pool's screen. Balances are also in **💰 Loot** in the reports menu; see [**Reports**](/guides/reports/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

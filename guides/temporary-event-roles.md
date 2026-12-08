@@ -20,30 +20,26 @@ description: "A role for everyone signed up, taken away after the event."
 {% raw %}
 ## What it does
 
-A temporary role is given to everyone signed up for an event and taken away afterwards. Use it to ping that night's group or open a channel just for them.
+A role given to everyone signed up for an event and taken away afterwards. Use it to ping that night's group or open a channel just for them.
 
 ## How it works
 
-- **Who gets it**: everyone who will attend. With role slots, the people in a slot. **Options** decides if the **bench** gets it too (off by default).
-- **It follows sign-ups**: anyone who withdraws or drops to the bench loses it. Anyone who moves up off the bench gets it.
-- **When it comes off**: an hour after the event ends, by default. Change it under **Options** (0 to 1440 minutes). The end is the start plus the event's length, or 2 hours if it has none. Cancelling the event takes it off too.
-- **Nobody loses a role they already had.** If the same role is on two events, it stays until the last one is over.
-- Alagos never gives a role that carries a moderation or admin permission. It needs **Manage Roles**, with its own role above this one.
-- Templates can carry the temporary role too (**Extras**), and each week of a repeating event gets it.
+- Everyone who will attend gets it. With role slots, those in a slot; the bench only if you turn it on under **Options**.
+- Anyone who withdraws loses it. Anyone who moves up off the bench gets it.
+- It comes off an hour after the event ends (change it under **Options**), or when the event is cancelled.
+- Nobody loses a role they already had.
+- Alagos needs **Manage Roles**, with its own role above this one.
 
 ## How to set it up
 
-1. Make the role in Discord first, like "Raid tonight". Pick a role that already exists.
+1. Make the role in Discord first, like "Raid tonight".
 2. In the event editor, open the **Notifications** tab.
 3. Set **Temporary role** to that role.
 4. Press **Options** to change when it comes off or to include the bench.
 
 ## What you'll see and where to get help
 
-Members who sign up get the role in Discord, and lose it after the event.
-
-- Slots and the bench: [**Role slots**](/guides/role-slots/).
-- Carrying it in a template: [**Event templates**](/guides/event-templates/).
+Templates can carry it too, under **Extras**. See [**Role slots**](/guides/role-slots/) and [**Event templates**](/guides/event-templates/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

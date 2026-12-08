@@ -20,27 +20,27 @@ description: "What each Discord permission Alagos asks for is used for."
 {% raw %}
 ## What it does
 
-The invite asks Discord for a set of permissions so Alagos can post, run events and look after roles and channels. Alagos is never an administrator.
+What each permission Alagos asks for is used for. Alagos is never an administrator.
 
 ## How it works
 
-- **View Channels, Send Messages, Embed Links, Read Message History**: posting and updating its own posts.
+- **View Channels, Send Messages, Embed Links, Read Message History**: posting and updating its posts.
 - **Attach Files**: event banners.
 - **Create Public Threads, Send Messages in Threads, Manage Threads**: a thread on each event.
-- **Manage Roles**: role panels and event roles. Alagos's role must sit above the roles it gives.
-- **Manage Channels**: making its own channels, only when you ask.
-- **Manage Messages**: clearing old event posts, only when you ask.
-- **Mention Everyone**: so an event can ping any role. If your server added Alagos before it asked for that, the role must allow **@mention by anyone** (Server Settings → Roles → the role). The event editor warns you when it doesn't.
-- **Use External Emoji**: your server's own emoji.
+- **Manage Roles**: role panels and event roles. Alagos's role must be above the roles it gives.
+- **Manage Channels**: making its own channels, when you ask.
+- **Manage Messages**: clearing old event posts, when you ask.
+- **Mention Everyone**: so an event can ping any role.
+- **Use External Emoji**: your server's emoji.
 - **View Audit Log**: to see who added Alagos, so setup goes to them.
 
 ## How to give them
 
-1. Added Alagos before some of these were asked for? Run `/guild-settings show` and press **🔑 Give Alagos its permissions** on the setup checklist.
+Added Alagos before some of these were asked for? Run `/guild-settings show` and press **🔑 Give Alagos its permissions** on the setup checklist.
 
 ## What you'll see and where to get help
 
-A channel can still block Alagos, as officer-only channels often do. Alagos tells you which permission is missing; see [**When Alagos can't post**](/guides/channel-problems/).
+A channel can still block Alagos. It tells you which permission is missing; see [**When Alagos can't post**](/guides/channel-problems/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

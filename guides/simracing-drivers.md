@@ -20,39 +20,24 @@ description: "Your driver, entering, signing up for a round, your results, and r
 {% raw %}
 ## What it does
 
-How to race in your league's championships: your driver, entering, signing up for rounds, your results and reporting incidents.
+Add your driver, enter a championship, sign up for rounds, and report incidents.
 
 ## How it works
 
-- Your results are matched to you by your name in the sim and your Steam id, iRacing customer id, or EA, PSN or Xbox name.
-- Full-time drivers keep their seat, whenever they sign up.
-- Reserves fill seats that full-timers give up, in sign-up order. You get a direct message when you move up.
-- You can report an incident until 48 hours after the round, unless your league changed it.
+- Full-time drivers keep their seat. Reserves fill seats that are given up, in sign-up order, and get a direct message when they move up.
+- You can report an incident until 48 hours after the round (your league may change this).
 
 ## How to race
 
-### Your driver
-
-Open **My profile**, then the **Sim Racing** tab, and add your driver: your name as it shows in the sim; your nationality and the car number you like; your Steam id, iRacing customer id, or EA, PSN or Xbox name.
-
-### Entering
-
-If entries are open, press **📝 Enter** on the standings post. Ask for a car number, a team and a class. An officer approves it. Entries closed? Ask an officer to enter you.
-
-### Signing up for a round
-
-1. Each round's post has a button for each class (or one for the whole grid). Press yours.
-2. Can't make it? Press **Won't attend** so a reserve gets your seat.
-
-### Reporting an incident
-
-1. After a round starts, press **🚩 Report an incident** on its post.
-2. Give the session, the car numbers or drivers involved, when it happened and what happened. Add a video link if you have one.
+1. **Add your driver**: **My profile** → **Sim Racing** tab. Give your name as it shows in the sim, your nationality and car number, and your Steam id, iRacing customer id, or EA, PSN or Xbox name. Your results are matched by these.
+2. **Enter**: press **📝 Enter** on the standings post and ask for a number, team and class. An officer approves it. Entries closed? Ask an officer.
+3. **Sign up for a round**: press your class's button on the round's post. Can't make it? Press **Won't attend** so a reserve gets your seat.
+4. **Report an incident**: press **🚩 Report an incident** on the round's post. Give the session, the cars or drivers, when and what happened, and a video link if you have one.
 
 ## What you'll see and where to get help
 
-- On the standings post, **📊 My results** shows your points round by round, dropped rounds and any penalties. **🗓️ Results by round** shows a whole round.
-- The stewards discuss a report, and you get their decision by direct message.
+- **📊 My results** on the standings post shows your points by round, dropped rounds and penalties. **🗓️ Results by round** shows a whole round.
+- Steward decisions come by direct message.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

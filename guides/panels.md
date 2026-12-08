@@ -20,14 +20,13 @@ description: "Two button panels Alagos keeps up to date, one for members and one
 {% raw %}
 ## What it does
 
-Two messages with buttons that Alagos keeps up to date, so people press a button for the things they do every week instead of typing commands.
+Two messages with buttons, so people press a button instead of typing commands.
 
 ## How it works
 
-- **Member panel**, in a channel your members can see: **My profile**, **Claim my character**, **Send feedback** and **Help**.
-- **Officer panel**, in a channel only officers can see: **New event**, **Events**, **Record attendance**, **Roster**, **Claim requests**, **Feedback**, [**Reports**](/guides/reports/) and **Settings**, plus your game's own buttons (DC Dark Legion adds **Run train**, **Run Guardian** and **Teams**). It also shows how many claim requests and feedback items are waiting.
-- Each button opens privately for whoever pressed it, and checks their permission like the matching command.
-- If a panel is deleted, Alagos posts it again.
+- **Member panel**: **My profile**, **Claim my character**, **Send feedback** and **Help**. Put it where members can see it.
+- **Officer panel**: **New event**, **Events**, **Record attendance**, **Roster**, **Claim requests**, **Feedback**, [**Reports**](/guides/reports/), **Settings**, plus your game's buttons. Put it where only officers can see it.
+- Each button opens privately for whoever pressed it.
 
 ## How to set it up
 
@@ -36,7 +35,7 @@ Two messages with buttons that Alagos keeps up to date, so people press a button
 
 ## What you'll see and where to get help
 
-Want your own set of buttons? See [**Custom panels**](/guides/custom-panels/). For newcomers, see [**The welcome flow**](/guides/welcome-flow/).
+Want your own buttons? See [**Custom panels**](/guides/custom-panels/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

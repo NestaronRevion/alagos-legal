@@ -24,22 +24,19 @@ Raid and Fractals sign-ups by squad role and build, characters with their profes
 
 ## How it works
 
-- Members add their own characters, with: the name and **profession**; the **build** they play: the core profession or an elite specialization (the menu shows only that profession's); a second build; their **account name** (Name.1234); a logs link (dps.report or Wingman). Officers can add or fix anyone's.
-- A squad signs up by what each player brings: **Tank**, **Healer**, **Support** (boons such as Quickness and Alacrity) or **DPS**.
-- In Guild Wars 2 any build can fill these, depending on its gear. So a member presses the role they're playing tonight and keeps their build. A Herald can be Support one night and Healer the next.
-- Templates: **Raid night (10)** and **Guardian's Glade (10)**: 1 tank, 2 healers, 2 support, 5 DPS. **Start from** also offers a squad with no tank. **Fractals (5)**: 1 healer, 1 support, 3 DPS. **World vs World night**, **Meta train** and **Guild missions**: no fixed slots. **Start from** also offers a World vs World squad of 50.
-- You can change the slots on any event to fit your squad's plan.
+- Members add their own characters: name, profession, build, second build, account name and a logs link. Officers can add or fix anyone's.
+- Squad roles are **Tank**, **Healer**, **Support** and **DPS**. A member presses the role they're playing tonight and keeps their build.
+- Templates: **Raid night (10)**, **Guardian's Glade (10)**, **Fractals (5)**, **World vs World night**, **Meta train** and **Guild missions**. You can change the slots on any event.
 
 ## How to set it up
 
-1. Run `/guild-settings modules` and press **Switch on** beside **Guild Wars 2**. Its tab appears in `/guild-settings show`.
-2. Press **New event** and pick a template by name.
-3. Coming from Raid-Helper? **📥 Import from Raid-Helper** on the **Features & limits** tab brings in Raid-Helper's Guild Wars 2 events.
+1. Run `/guild-settings modules` and press **Switch on** beside **Guild Wars 2**.
+2. Press **New event** and pick a template.
+3. Coming from Raid-Helper? Press **📥 Import from Raid-Helper** on the **Features & limits** tab.
 
 ## What you'll see and where to get help
 
-- Imported sign-ups come in with the role pressed and the build.
-- See [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/role-slots/) and [**Loot systems and points**](/guides/loot/). Members read [**Your Guild Wars 2 characters and squad sign-ups**](/guides/gw2-characters/).
+See [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/role-slots/) and [**Loot systems and points**](/guides/loot/). Members read [**Your Guild Wars 2 characters and squad sign-ups**](/guides/gw2-characters/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

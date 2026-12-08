@@ -20,17 +20,13 @@ description: "Switch the module on, set its channels, and get Gotham and the tea
 {% raw %}
 ## What it does
 
-The DC Dark Legion module adds Gotham and Krypton Rush seasons and Red Boxes, the train and Guardian rotations, team assignments and the battle tracker. Do [**Setting up Alagos**](/guides/setting-up/) first.
+Adds Gotham and Krypton Rush seasons and Red Boxes, the train and Guardian rotations, team assignments and the battle tracker. Do [**Setting up Alagos**](/guides/setting-up/) first.
 
 ## How it works
 
-- Switching it on adds its commands within a few seconds. Its jobs then show in `/guild-settings permissions`, where you can give them to other roles (for example, who may run the train).
-- Switching it off hides everything it added and stops its scheduled runs. Nothing is deleted.
-- Once off, it can't be switched on again for 7 days. Did it by mistake? Switch it back on within 10 minutes and nothing is lost.
-- `/train-run` and `/guardian-run` won't run until their channel is set, and say so. A Guardian run also needs at least one city (see [**Guardian cities and eligibility**](/guides/guardian-cities/)).
-- Officers set each player's power and rank in `/roster`: open a player, or use **Bulk power** for many at once.
-- Players set their train seat preferences and the events they can make in `/my-profile`, once they've claimed their character.
-- Seasons start themselves. Confirming attendance on a Battle for Gotham opens a new Gotham season. Krypton Rush seasons are 4-week blocks from your first season.
+- Switching it off hides everything it added. Nothing is deleted, but it can't come back on for 7 days. Switched off by mistake? Switch it back on within 10 minutes.
+- Officers set each player's power and rank in `/roster`.
+- Seasons start themselves: saving attendance on a Battle for Gotham opens a new Gotham season.
 
 ## How to set it up
 
@@ -45,20 +41,18 @@ In `/guild-settings show`, open the **DC Dark Legion** tab and press **✏️ Ed
 
 1. **Train Post**: the daily train.
 2. **Guardian Post**: the weekly Guardian rotation.
-3. **Battle Tracker**: the City Hall tracker panel, posted when a Gotham match starts.
-4. **Battle Call-outs** (optional): one line per capture, for relaying in game. Without it, they go to the Battle Tracker channel.
+3. **Battle Tracker**: the City Hall tracker panel.
+4. **Battle Call-outs** (optional): one line per capture.
 
 ### Gotham and team posts
 
-1. Create a Gotham event as normal and set its type to **Gotham Events** in the editor.
-2. On its **Notifications** tab, set the **Team Post** time. The team assignments post automatically at that time each week.
-3. Set the standing teams with `/teams show` → **✏️ Assign players** (any plan).
-
-On Premium, `/teams setup` can build the teams for you, and `/teams composition` sets team sizes and how players are picked.
+1. Create a Gotham event and set its type to **Gotham Events** in the editor.
+2. On its **Notifications** tab, set the **Team Post** time.
+3. Set the teams with `/teams show` → **✏️ Assign players**.
 
 ## What you'll see and where to get help
 
-The train, Guardian and tracker post in the channels you set; the team assignments post in the event's channel at the Team Post time. If a Krypton Rush season's start is wrong, fix it with `/akr-season set-start`.
+The train, Guardian and tracker post in the channels you set; the team assignments post at the Team Post time.
 
 Next: [**Guardian cities and eligibility**](/guides/guardian-cities/), [**Automatic train and Guardian runs**](/guides/automatic-runs/), [**Team assignments**](/guides/teams/) and [**Automatic teams and team rules**](/guides/teams-automatic/).
 

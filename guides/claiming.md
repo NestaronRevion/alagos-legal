@@ -20,33 +20,29 @@ description: "Link your Discord account to your name on the league roster."
 {% raw %}
 ## What it does
 
-Claiming links your Discord account to your character on the league's roster. An officer approves it once. After that sign-up lists show your in-game name, and you can use `/my-profile`.
+Links your Discord account to your character on the roster. After an officer approves it, sign-up lists show your in-game name and you can use `/my-profile`.
 
 ## How it works
 
-- Once claimed, sign-up lists show your in-game name, not your Discord name.
-- When you sign up, you're already ticked when officers record attendance.
-- You can use `/my-profile` to set your preferences and go on leave.
 - You can only claim a name that's already on the roster.
 - A character can be linked to one Discord account.
-- You can have up to 3 requests waiting at once. You can't ask twice for the same character.
-- If you sign up for an event before claiming, Alagos may remind you to claim. At most once a week, and your officers can turn it off.
+- You can have up to 3 requests waiting at once.
 
 ## How to claim
 
-1. Run `/claim`. Only you see the reply.
-2. If a character on the roster has your Discord name, Alagos asks **Is this you?**. Pick it, then press **Request claim**.
-3. Otherwise, press **Search** and type part of your in-game name. Leave it blank to list everyone.
+1. Run `/claim`.
+2. If Alagos asks **Is this you?**, pick your character and press **Request claim**.
+3. Otherwise, press **Search** and type part of your in-game name.
 4. Pick yourself from the list, then press **Request claim**.
 
-Play more than one character on the roster? Claim each one. `/my-profile` then asks which one to show.
+Play more than one character? Claim each one.
 
 ## What you'll see and where to get help
 
-An officer approves or declines it. Alagos DMs you the answer, so keep DMs from server members open if you can.
+Alagos DMs you the answer.
 
-- **Not in the list?** If your name is missing or spelled differently, ask an officer to add or fix it. Then search again.
-- **Someone else has claimed it?** If yours is linked to someone else by mistake, ask an officer. They can move the link from the roster.
+- **Not in the list?** Ask an officer to add or fix your name, then search again.
+- **Someone else has claimed it?** Ask an officer to move the link.
 
 Next: [**Signing up for events**](/guides/signing-up/) and [**Your profile and notifications**](/guides/my-profile/).
 

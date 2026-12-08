@@ -20,42 +20,30 @@ description: "Pick your officer roles, rename titles, and give single jobs to ot
 {% raw %}
 ## What it does
 
-Decides which Discord roles can run Alagos. Optional: until an Officer role is set, only server administrators can manage Alagos. That suits a server that only schedules events.
+Decides which Discord roles can run Alagos. Until you set an Officer role, only server administrators can.
 
 ## How it works
 
 Each **bundle** is a set of jobs, held by the roles you pick:
 
 - **Admin**: everything, including settings. Only server administrators can change who is Admin.
-- **Officer**: runs the league: events, attendance, the roster, rotations, teams, reports and settings.
-- **Senior**: an optional tier for trusted members who aren't officers, who can see how the rotations are treating people. Officers can do everything a senior can.
-
-Server administrators always have everything. Picking `@everyone`, or a role another bot manages, is refused.
+- **Officer**: events, attendance, the roster, rotations, teams, reports and settings.
+- **Senior** (optional): trusted members who can see how the rotations are treating people.
 
 ## How to set it up
 
-### Your officer role
+1. Run `/guild-settings permissions`.
+2. Under **Officer**, pick your officers' Discord role. Do the same for the other bundles if you want them.
 
-1. Run `/guild-settings show`. On the **Roles** tab, press **🛡️ Open permissions** (or run `/guild-settings permissions`).
-2. Under **Officer**, pick the Discord role your officers have. You can pick more than one. Each bundle has a role picker under it in the same way.
+### Optional
 
-### Titles and single jobs
-
-- **Rename titles** lets you use your community's own names, for example "R4" for Officer. The new names show in the panel and when someone is told they don't have permission.
-- **Advanced: single actions** gives one job to another role too, for example letting a Recruiter role **Manage the roster**. This is part of a premium plan. You can always remove a role you added. Your Officer roles keep every job whatever you pick.
-
-### More than one game or group
-
-Once your server has two, **By game or group** appears. On the Community plan you can:
-
-- make someone **Game Manager** for one game, or **Group Leader** for one group
-- give Officer or Senior for just that game or group
-
-A Game Manager or Group Leader can open `/guild-settings permissions` themselves. They see only their own game or group, and can give the places below theirs there. A Game Manager can also change their game's settings: `/guild-settings show` opens on their game's tab.
+- **Rename titles**: use your own names, for example "R4" for Officer.
+- **Advanced: single actions** (Premium): give one job to another role, for example letting a Recruiter role **Manage the roster**.
+- **By game or group** (Community plan, shown once you have two): make someone **Game Manager** for one game or **Group Leader** for one group.
 
 ## What you'll see and where to get help
 
-Members with a role you picked can use that bundle's buttons and commands at once. To give roles by themselves, see [**Automatic roles**](/guides/automatic-roles/); to let members pick roles, see [**Role panels**](/guides/role-panels/).
+Roles you pick can use that bundle's buttons and commands at once. See also [**Automatic roles**](/guides/automatic-roles/) and [**Role panels**](/guides/role-panels/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

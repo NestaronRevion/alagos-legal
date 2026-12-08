@@ -20,31 +20,26 @@ description: "Choose which of your channels Alagos posts in, kind by kind."
 {% raw %}
 ## What it does
 
-Tells Alagos which of your own channels to use for events, logs, claims and feedback.
+Tells Alagos which of your channels to use for events, logs, claims and feedback.
 
 ## How it works
 
-The ones that matter most:
-
-- **Officer Log**: game and event problems an officer can fix, and reports. Set this first.
-- **Audit Log**: problems only an admin or the owner can fix (permissions, channels, roles, your plan). Keep it to admins.
+- **Officer Log**: problems an officer can fix, and reports. Set this first.
+- **Audit Log**: problems only an admin can fix. Keep it to admins.
 - **Event Post**: where new events are posted.
-- **Event Reminder**: where reminders go. Without it, reminders go to the event's own channel.
+- **Event Reminder**: where reminders go (else the event's channel).
 - **Announcements**: where a new scheduled announcement starts.
-- **Claim Requests**: where character claims wait for an officer. Without it, they go to the Officer Log.
-- **Anonymous Feedback**: where anonymous feedback arrives. Without it, it goes to the Officer Log.
-- **Feedback Answers**: where public replies to feedback are posted. Pick a channel your members can read. This one has no fallback.
-
-Leaving a picker empty clears that channel.
+- **Claim Requests** and **Anonymous Feedback**: where these arrive (else the Officer Log).
+- **Feedback Answers**: where public replies to feedback go. Pick a channel members can read.
 
 ## How to set them
 
 1. Run `/guild-settings show` and open the **Channels** tab.
-2. The two buttons open forms with a channel picker for each kind. Pick a channel for each.
+2. Press a button and pick a channel for each kind. Leave one empty to clear it.
 
 ## What you'll see and where to get help
 
-If Alagos can't post in a channel you pick, the panel tells you as soon as you save: see [**When Alagos can't post**](/guides/channel-problems/). To let Alagos make channels for you instead, see [**Alagos's own channels**](/guides/alagos-channels/).
+If Alagos can't post in a channel you pick, it tells you when you save; see [**When Alagos can't post**](/guides/channel-problems/). To have Alagos make channels for you, see [**Alagos's own channels**](/guides/alagos-channels/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

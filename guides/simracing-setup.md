@@ -24,32 +24,27 @@ Championships for any sim: a grid with reserves, results, standings that update 
 
 ## How it works
 
-- Alagos calls your group a **League**.
-- Members add their own driver from **My profile**, with: their name, nationality and preferred car number; the id their results are matched by: Steam id (ACC and Le Mans Ultimate), iRacing customer id, or their EA, PSN or Xbox name. Officers can add or fix anyone's.
-- The free plan runs one championship at a time.
-- **🧮 Points**: F1, IndyCar-style, MotoGP-style, or one point per car beaten. Premium adds your own table, bonus points for pole and fastest lap, and dropped rounds.
-- **The grid:** each round's post has a sign-up button per class. Full-time drivers get their seat before reserves, whenever they sign up. A reserve fills a seat a full-timer gives up. They move up by themselves and get a direct message. Officers can still move anyone with 👥 Roles.
-- A guest races but scores nothing. Two to four drivers can share a car for endurance races.
-- Penalty points and race bans are Premium.
+- Members add their own driver from **My profile** (name, number, and the id their results match: Steam, iRacing, EA, PSN or Xbox). Officers can add or fix anyone's.
+- Free runs one championship at a time. Premium adds your own points table, bonus points, dropped rounds, penalty points and race bans.
+- Full-time drivers get their grid seat before reserves. Reserves move up by themselves.
 
 ## How to set it up
 
-1. Run `/guild-settings modules` and press **Switch on** beside **Sim Racing**. To rename your group, press **✏️ What kind of group** on the Overview tab.
-2. On the **Features & limits** tab, press **🏆 Championships**, then **➕ New championship**.
-3. Give a name, the sim, and what each round has: race only, qualifying and a race, a sprint and a feature, or two races.
-4. **🏎️ Classes & teams**: classes such as "GT3: 20" (cars per class on the grid), or none for one grid. Add your teams.
-5. **🧮 Points**: pick the table.
-6. **👥 Entries**: each driver's car number, team and class, and whether they're full-time, reserve or guest.
-7. **🗓️ Rounds**: make your events first (the Sim Racing templates are ready), then add them as rounds. A repeating event keeps making rounds.
-8. **✏️ Settings**: set it to **Running** when the season starts.
-9. In **⚖️ Stewarding**, choose the stewards' channel (each report goes there, with its own thread), a decisions channel (optional), and how long after a round drivers can report (48 hours by default).
-10. Give your stewards the **Steward championships** permission in the permissions panel, on its own or with the Officer bundle.
-11. Press **📌 Post the standings** to put them in a channel your drivers can see.
+1. Run `/guild-settings modules` and press **Switch on** beside **Sim Racing**.
+2. **Features & limits** tab → **🏆 Championships** → **➕ New championship**. Give a name, the sim, and the round format.
+3. **🏎️ Classes & teams**: classes such as "GT3: 20", and your teams.
+4. **🧮 Points**: pick the table.
+5. **👥 Entries**: each driver's number, team, class, and full-time, reserve or guest.
+6. **🗓️ Rounds**: make your events first (templates are ready), then add them.
+7. **✏️ Settings**: set it to **Running** when the season starts.
+8. **⚖️ Stewarding**: the stewards' channel, a decisions channel (optional), and the report window.
+9. Give stewards the **Steward championships** permission.
+10. Press **📌 Post the standings** in a channel drivers can see.
 
 ## What you'll see and where to get help
 
-- The standings post updates a few seconds after every result or penalty. If someone deletes it, it's posted again.
-- See [**Running a championship**](/guides/championships/) for results and penalties, and [**Who can do what**](/guides/who-can-do-what/) for permissions. Drivers read [**Racing in a championship**](/guides/simracing-drivers/).
+- The standings post updates after every result or penalty.
+- See [**Running a championship**](/guides/championships/) and [**Who can do what**](/guides/who-can-do-what/). Drivers read [**Racing in a championship**](/guides/simracing-drivers/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

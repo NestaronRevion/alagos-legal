@@ -20,23 +20,13 @@ description: "What Alagos needs in a channel, how it tells you when it's blocked
 {% raw %}
 ## What it does
 
-When a channel keeps Alagos out, it tells you what's missing and how to fix it, instead of failing silently.
+When Alagos can't post in a channel, it tells you what's missing and how to fix it.
 
 ## How it works
 
-Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** in every channel it posts in. The applications channel also needs **Create Public Threads** and **Send Messages in Threads**. Every channel picker says so. A private channel, or one in a private category, keeps Alagos out until you add it.
-
-What Alagos does when a post is blocked:
-
-- It tries **3 times, 5 minutes apart**, then stops trying that post.
-- It tells you once, in your log channel: which channel, what for, what's missing, and how to send the post once it's fixed. At most one message a day per channel.
-- Once the channel works again, the warning stops by itself.
-- The event editor warns you as soon as it opens if Alagos can't post in that event's channel.
-
-Where problems are reported:
-
-- The **Audit Log** and **Officer Log** back each other up. If Alagos can't post in your Audit Log, its notices go to your Officer Log, with a line saying so.
-- If it can't post in either, it DMs the server owner the steps, once for each blocked log channel and at most once a day. That DM can't be switched off: it's the last way Alagos can tell you something is wrong.
+- Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** in every channel it posts in.
+- When a post is blocked, Alagos tries 3 times, then tells you once in your Audit Log (or Officer Log): which channel and what's missing.
+- If it can't post in either log, it DMs the server owner.
 
 ## How to fix it
 
@@ -46,7 +36,7 @@ Where problems are reported:
 
 ## What you'll see and where to get help
 
-**🔍 Check channels** on the Channels tab checks every channel Alagos uses, including your events' own channels, and shows what to fix. See [**Alagos's permissions**](/guides/alagos-permissions/) for what each permission is for.
+**🔍 Check channels** on the Channels tab checks every channel Alagos uses and shows what to fix. See [**Alagos's permissions**](/guides/alagos-permissions/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

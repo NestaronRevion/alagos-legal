@@ -20,48 +20,44 @@ description: "Creating an event, the editor's tabs, sign-up options and editing.
 {% raw %}
 ## What it does
 
-An event is a post members sign up for: a raid, a match, a meeting. You build it in a private editor, then post it to a channel.
+An event is a post members sign up for: a raid, a match, a meeting. You build it in a private editor, then post it.
 
 ## How it works
 
-- You need the **Manage events** permission. Officers have it by default. The editor is private to you.
+- You need **Manage events** (officers by default).
 - Times are in your server's timezone. Add `UTC` after the time to give it in UTC.
-- Changes collect under **Pending changes** at the bottom. The editor closes after about half an hour of no use. `/event-list` reopens it.
 - The editor has four tabs:
-  - **Core Info**: title, description, event type and banner. Your server's own types are under **🏷️ Our event types**. Make them in `/guild-settings show` → **Features & limits** → **🏷️ Event types** (a name, an emoji and a line of description).
-  - **Schedule**: the channel, date and time, how long it lasts, and whether it repeats.
-  - **Signups**: whether members can sign up, the answer buttons, limits, when sign-ups close, and whether attendance is recorded.
-  - **Notifications**: a reminder before the start, a role to ping, how early each week's event is posted, and a temporary role for those signed up.
+  - **Core Info**: title, description, event type and banner.
+  - **Schedule**: channel, date and time, length, and whether it repeats.
+  - **Signups**: the answer buttons, limits, when sign-ups close, and attendance.
+  - **Notifications**: a reminder, a role to ping, and a temporary role.
 
 ## How to create one
 
 1. Run `/event-create` with a **title**, a **date** (`YYYY-MM-DD`) and a **time** (`HH:MM`, 24-hour).
-2. The editor opens. Make your changes on its four tabs.
-3. Press **💾 Save** to keep them, or **📢 Post to channel** to save and post the event for members.
+2. Make your changes on the editor's tabs.
+3. Press **💾 Save**, or **📢 Post to channel** to post it.
 
 ### Sign-up options
 
 On the **Signups** tab:
 
-- **Max attendees** limits the first answer (Will Attend). Leave it blank for no limit.
-- **Signups close** stops new answers at a set time.
-- **Response labels** renames the three buttons, one per line. Add a colon and a number to give one its own limit, like `Subs:10`.
-- **Multi-Response** lets members pick more than one answer.
-- **Signup role** lets only one role sign up.
-- **Record attendance** adds an attendance step when the event starts. It needs sign-ups on.
+- **Max attendees**: a limit on Will Attend. Blank for none.
+- **Signups close**: stops new answers at a set time.
+- **Response labels**: renames the buttons, one per line. `Subs:10` gives one its own limit.
+- **Multi-Response**: members can pick more than one answer.
+- **Signup role**: only one role can sign up.
+- **Record attendance**: adds an attendance step when it starts.
 
 ### Editing
 
-Run `/event-list` (filter by Active, Cancelled, Completed or All) and pick an event. Or press **✏️ Edit Event** under its post. Saving updates the live post.
+Run `/event-list` and pick an event, or press **✏️ Edit Event** under its post. Saving updates the post.
 
 ## What you'll see and where to get help
 
-The posted event shows its details and the answer buttons. Members sign up from it (see [**Signing up for events**](/guides/signing-up/)).
+Members sign up from the post (see [**Signing up for events**](/guides/signing-up/)).
 
-- Ready-made events: [**Event templates**](/guides/event-templates/).
-- Raids with set roles: [**Role slots**](/guides/role-slots/).
-- Weekly events, skipping and cancelling: [**Repeating, skipping and cancelling**](/guides/repeating-events/).
-- The picture at the top: [**Event banners**](/guides/event-banners/).
+See [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/role-slots/), [**Repeating, skipping and cancelling**](/guides/repeating-events/) and [**Event banners**](/guides/event-banners/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

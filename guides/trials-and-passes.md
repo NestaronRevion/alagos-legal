@@ -20,36 +20,23 @@ description: "Your 30-day free trial of Premium, trial codes, and one-time Premi
 {% raw %}
 ## What it does
 
-When Alagos joins your server for the first time, you get Premium free for 30 days. Sometimes, for example on Black Friday, Premium is also sold for 3, 6 or 12 months as a one-time purchase that doesn't renew.
+A new server gets Premium free for 30 days. Premium is also sometimes sold for 3, 6 or 12 months as a one-time pass that doesn't renew.
 
 ## How it works
 
-### The free trial
-
-- The welcome message and `/tier view` say until when.
-- Your officers' log channel is told three days before it ends.
+- One free trial per server.
+- You're told before a trial or pass ends.
 - When it ends, the server goes back to Free. Nothing is deleted.
-- Each server can have one free trial.
-
-### A Premium pass
-
-- Once applied, it stays with that server. A second pass starts when the first ends.
-- Your officers' log channel is told a month before it ends, and again 3 days before.
-- When it ends, the server goes back to Free. Nothing is deleted.
+- A second pass on the same server starts when the first ends.
 
 ## How to use them
 
-### A trial code
-
-1. Got a code from the Alagos team instead? Press **🎟️ Redeem a code** on `/tier view` (on the Free plan, for whoever manages settings).
-
-### A Premium pass
-
-1. Whoever buys it presses **🎟️ Apply my Premium pass** on `/tier view` in the server it's for. They need to be able to change its settings.
+1. **A trial code:** press **🎟️ Redeem a code** on `/tier view`.
+2. **A Premium pass:** whoever bought it presses **🎟️ Apply my Premium pass** on `/tier view` in that server. They need to be able to change its settings.
 
 ## What you'll see and where to get help
 
-Premium is on until the date shown on `/tier view`. See [**Plans and limits**](/guides/plans/).
+`/tier view` shows the date Premium runs until. See [**Plans and limits**](/guides/plans/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

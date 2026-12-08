@@ -20,13 +20,12 @@ description: "Last week's attendance, posted for officers on the day you choose.
 {% raw %}
 ## What it does
 
-Posts last week's attendance for officers on the day you choose. It needs a Community subscription.
+Posts last week's attendance for officers on the day you choose. Needs a Community subscription.
 
 ## How it works
 
-- It's posted at 18:00 your time.
-- It shows events held, attendances against the week before, by type, the most active members, and how many have gone quiet.
-- It goes to the channel you pick, or the Officer Log.
+- Posted at 18:00 your time, in the channel you pick or the Officer Log.
+- Shows events held, attendance against the week before, the most active members, and how many have gone quiet.
 
 ## How to set it up
 
@@ -35,7 +34,7 @@ Posts last week's attendance for officers on the day you choose. It needs a Comm
 
 ## What you'll see and where to get help
 
-The summary appears in that channel each week. See [**Reports**](/guides/reports/) for attendance at any time.
+See [**Reports**](/guides/reports/) for attendance at any time.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

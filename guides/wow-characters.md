@@ -25,25 +25,23 @@ Add your characters once. Alagos then signs you up with the right one.
 ## How it works
 
 - Your first character is your **main**. Add alts the same way, up to 10.
-- The spec menus only show your class's specs. If you change class, a spec that no longer fits is cleared.
-- When you press a role, Alagos picks your spec for it: your main spec, if it plays that role; else your off-spec; else another spec of your class. It checks your main character first, then your alts.
-- Your off-spec's role is your **second choice**. It's used if your role is full and that one has room.
+- When you press a role, Alagos uses a spec of yours that plays it, main character first.
+- Your off-spec's role is your **second choice** if your role is full.
 - Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
 
 ## How to sign up
 
 1. Open `/my-profile`, then the WoW tab.
 2. Press **👤 My characters**, then **➕ Add my character**.
-3. Give its **name** and **realm** (as in the game) and its **class**. If you like, add its **item level** and a **logs link** (Warcraft Logs).
-4. Open the character in **👤 My characters**. Pick your **main spec**, and your **off-spec** if you play one.
-5. Want officers to see your build? Press **✏️ Edit** and paste your talent string or a build link (Wowhead, Raidbots).
+3. Give its **name**, **realm** and **class**. Add its **item level** and a **logs link** if you like.
+4. Open the character and pick your **main spec**, and **off-spec** if you play one.
+5. Optional: press **✏️ Edit** and paste your talent string or a build link.
 6. On a raid's post, press the role you want, such as **Healer**.
 
 ## What you'll see and where to get help
 
 - The post shows your spec, like **Nestaron · Holy Paladin**.
 - In the reply only you see, you can **switch spec** or **character**.
-- If none of your characters can play the role, Alagos says so. Press another role, or add a character that can.
 - See [**Signing up for events**](/guides/signing-up/).
 
 Questions? Ask on the Alagos support server.

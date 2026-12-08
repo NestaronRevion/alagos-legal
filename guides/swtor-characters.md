@@ -25,24 +25,22 @@ Add your characters once. Alagos then signs you up with the right one.
 ## How it works
 
 - Your first character is your **main**. Add alts the same way.
-- When you press a role, Alagos picks your Discipline for it: your main Discipline; else your off-Discipline; else your style's other one. It checks your main character first, then your alts.
-- Role full? You go on its **bench** and move up by yourself. Alagos tells you in a DM.
+- Press a role and Alagos picks the character and Discipline that play it, main first.
+- Role full? You go on its **bench** and move up by yourself.
 
 ## How to sign up
 
 1. Open `/my-profile`, then the SWTOR tab.
 2. Press **👤 My characters**, then **➕ Add my character**.
-3. Give its **name**, **server** and **Combat Style** (Sentinel, Marauder, Sorcerer…). Item rating and a logs link are optional.
-4. Open the character and pick your **Discipline**, and an **off-Discipline** if you play one. The menus show only your style's three. **✏️ Edit** holds a build link or a note for your officers.
+3. Give its **name**, **server** and **Combat Style**.
+4. Open the character and pick your **Discipline**, and an **off-Discipline** if you play one.
 5. On an Operation's post, press the role you want, such as **Healer**.
 
 ## What you'll see and where to get help
 
-- The post shows your Discipline, like **Kallig · Corruption Sorcerer**.
-- In the reply only you see, you can switch Discipline or character.
-- See [**Signing up for events**](/guides/signing-up/).
+The post shows your Discipline, like **Kallig · Corruption Sorcerer**. You can switch Discipline or character in the reply only you see.
 
-Questions? Ask on the Alagos support server.
+See [**Signing up for events**](/guides/signing-up/). Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>

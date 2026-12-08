@@ -24,12 +24,10 @@ Every player keeps the same Gotham job each week: City Hall, a cannon team, or R
 
 ## How it works
 
-- Ultimate (UBG) and Battle for Gotham (BfG) teams are kept separately. Every `/teams` command takes `type:`, and defaults to Ultimate.
+- Ultimate (UBG) and Battle for Gotham (BfG) teams are kept separately. `/teams` commands take `type:` (Ultimate by default).
 - You need **Post team assignments** (officers by default).
-- **Free**: teams are set by hand. Nothing is built for you, and there's no team post until some teams are set. **Premium**: setting by hand is the quick way to fix a few people without a rebuild.
-- The post never moves anyone. Signups don't change the standing teams.
-- **Premium**: the post places **newcomers** (active players with no job) where there's room, and lists anyone it couldn't place. An **inactive** player's seat counts as room, so City Hall fills first. Someone **on leave** keeps their seat.
-- **Free**: nobody is placed for you. Players with no job are listed under **🙋 Not on a team yet**.
+- **Free**: you set the teams by hand. Players with no job are listed under **🙋 Not on a team yet**.
+- **Premium**: the post also places newcomers where there's room.
 
 ## How to set the teams
 
@@ -37,31 +35,28 @@ Every player keeps the same Gotham job each week: City Hall, a cannon team, or R
 
 1. Run `/teams show` and press **✏️ Assign players**.
 2. Pick a job: **City Hall**, **Cannon Team A** to **F**, or **Reserves**.
-3. Open a range of names. Whoever holds the job is already ticked. Inactive and on-leave players who hold a job are in the lists too, marked, so you can untick them.
-4. Tick someone to move them into the job. Untick them to take them off it (they're then "not on a team yet").
+3. Open a range of names. Tick to put someone in the job, untick to take them off.
 
 ### The weekly team post
 
 1. Open a Gotham event in the event editor.
-2. On the **Notifications** tab, set the **Team Post** time. Set it on one week and it carries over to the next. If your league relays teams in game, post them the day before.
+2. On the **Notifications** tab, set the **Team Post** time. It carries over to the next weeks.
 
 ### Looking after the teams
 
-`/teams show` lists the teams, each cannon team's power and how far apart they are, who's pinned, who's not on a team, and who holds a job but is inactive or on leave.
+`/teams show` lists the teams, their power, who's pinned, and who's not on a team.
 
-- **🧹 Remove inactive players** (shown when an inactive player holds a job): takes only them off their jobs, pinned or not, after you confirm. On-leave players keep their jobs.
-- **📌 Pin a player**: keeps them in their job through every rebuild and drift suggestion. Unpin them from the menu.
-- **Start over**: removes every standing job (it asks first). On Premium, posts are then built from scratch each week until you run `/teams setup` again. On Free there's no post until you assign players again.
-- **🩹 Fill the gaps** (Premium, shown when a seat can be filled): refills empty seats with as few moves as possible. It shows the moves first. **City Hall** gets the strongest player in **Reserves** who qualifies (inside the power range, if City Hall uses one); if nobody in Reserves does, the strongest qualifying cannon player moves up. **A cannon team with a set size** gets the strongest player left in Reserves. Nobody in Reserves? The seat stays empty: it never pulls someone off another team. Pinned players and the ERT are never moved.
+- **🧹 Remove inactive players**: takes inactive players off their jobs.
+- **📌 Pin a player**: keeps them in their job through every rebuild.
+- **Start over**: removes every job (it asks first).
+- **🩹 Fill the gaps** (Premium): refills empty seats from Reserves with as few moves as possible. It shows the moves first.
 
 ## What you'll see and where to get help
 
 At the Team Post time the teams are posted in the event's channel, pinging its mention role.
 
-Under the post:
-
-- **📋 Copy for in-game mail**: the teams as plain text, names only. Officers only.
-- **🔄 Rebuild**: redraws the post with the latest roster. It doesn't reshuffle anyone.
+- **📋 Copy for in-game mail**: the teams as plain text (officers only).
+- **🔄 Rebuild**: redraws the post with the latest roster.
 
 More: [**Automatic teams and team rules**](/guides/teams-automatic/) and [**Drift and the ERT**](/guides/teams-drift-and-ert/).
 

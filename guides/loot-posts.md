@@ -20,50 +20,43 @@ description: "Putting an item up, how members bid or ask for it, awarding it, an
 {% raw %}
 ## What it does
 
-When something drops, put it up on a loot post. Members bid or ask for it there, and an officer awards it. Bidding with points needs a Premium points pool; see [**Loot systems and points**](/guides/loot/).
+When something drops, put it up on a loot post. Members bid or ask for it, and an officer awards it. Bidding with points needs a Premium points pool (see [**Loot systems and points**](/guides/loot/)).
 
 ## How it works
 
 How members ask depends on the pool's **Spending** setting:
 
-- **Fixed price**: members press **🙋 I want it**. Officers see them with the most points first.
-- **Open bids**: members press **💰 Bid**. Each bid must beat the highest, and everyone sees the bids. A price you set is the minimum bid.
-- **Sealed bids**: the same, but the post only shows how many bids there are. Only officers see the amounts.
-- **EPGP**: members press **🙋 I want it**. Officers see them by priority (EP ÷ GP).
+- **Fixed price**: **🙋 I want it**. Most points first.
+- **Open bids**: **💰 Bid**. Each bid must beat the highest.
+- **Sealed bids**: the same, but only officers see the amounts.
+- **EPGP**: **🙋 I want it**. Highest EP ÷ GP first.
 
-Rules:
-
-- Nobody can bid more points than they have. A member with several claimed characters picks which one. **Withdraw** takes a bid back.
-- In DKP the winner pays their bid (or the fixed price). In EPGP the item's GP is added to theirs.
-- **Zero-Sum DKP** shares the price among everyone confirmed present at the event (with or without the winner, as the pool says), or the whole active roster except the winner. An item awarded during the raid is shared once attendance is saved with **Finish & Save**. If attendance is corrected later, the shares follow. Odd cents go to the first few shares, so the pool always adds up.
+Nobody can bid more than they have. In DKP the winner pays; in EPGP the item's GP is added to theirs. Zero-Sum DKP shares the price among those present once attendance is saved.
 
 ## How to use it
 
 ### Putting an item up
 
 1. Press **🎁 Put up an item** on the pool's screen.
-2. Give the item's name, its price, the event it dropped in, and the channel (blank means the event's channel).
+2. Give the item's name, price, the event, and the channel (blank: the event's channel).
 
 ### Awarding
 
-- **🏆 Award (officers)** on the post, or pick the item from the **Items** menu on the pool's screen, then choose who gets it.
-- **✏️ Award to someone else** gives it to anyone at a price you type, for loot handed out without bids.
-- **Close without awarding** ends it with nobody paying.
-
-Made a mistake? **Undo award** on the item gives the points back, the winner's and every share, as new lines in the history.
+- **🏆 Award (officers)** on the post, or pick the item from **Items** on the pool's screen.
+- **✏️ Award to someone else**: anyone, at a price you type.
+- **Close without awarding**: nobody pays.
+- **Undo award** gives the points back.
 
 ### Tokens
 
-Some games drop a token you exchange for the real piece, like LOTRO's Rift tokens or WoW's tier tokens.
-
-1. Tick **It's a token** when you put it up. A game that knows its tokens needs no tick. In WoW, an item named like **Gauntlets of the Cursed Protector** is a token by itself, and its post says which classes can use it.
-2. After the award, the winner (or an officer) presses **✏️ Piece taken** and types the piece.
+1. Tick **It's a token** when you put it up.
+2. After the award, the winner or an officer presses **✏️ Piece taken** and types the piece.
 
 ## What you'll see and where to get help
 
-The post shows the bids (or their count, if sealed) and then the award. An undone award says so on the post. A token's piece shows in the winner's history.
+The post shows the bids (or their count, if sealed), then the award.
 
-See [**Soft reserve**](/guides/soft-reserve/) and [**Loot council and wishlists**](/guides/loot-council-and-wishlists/) for the free ways to hand out loot.
+See [**Soft reserve**](/guides/soft-reserve/) and [**Loot council and wishlists**](/guides/loot-council-and-wishlists/) for the free ways.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

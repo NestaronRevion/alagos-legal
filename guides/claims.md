@@ -20,49 +20,39 @@ description: "Linking players to Discord accounts: claim requests, the Claim tab
 {% raw %}
 ## What it does
 
-A claim links a player on the roster to a Discord account. Members ask with `/claim`, and officers approve or deny. You can also set the link yourself, or match players to members with the same name.
+A claim links a player on the roster to a Discord account. Members ask with `/claim`; officers approve or deny. You can also set the link yourself.
 
 ## How it works
 
-- Approving claims needs **Review claims**. Officers have it by default.
-- When a member uses `/claim`, the player with their name is offered first ("Is this you?").
-- Each request appears in your **Claim Requests** channel (or the Officer Log if that isn't set).
-- Only one officer can decide a request. Anyone pressing after is told it was already decided.
+- You need **Review claims**. Officers have it by default.
+- Requests appear in your **Claim Requests** channel (or the Officer Log).
 - A character that belongs to someone else can't be approved for another member. Move it from the Claim tab instead.
 
 ## How to handle claims
 
 ### Approving a request
 
-On the request, press one of:
+On the request, press **✅ Approve**, **✖️ Deny** or **📝 Deny with reason**.
 
-- **✅ Approve**
-- **✖️ Deny**
-- **📝 Deny with reason**: the member sees your reason by DM.
+`/claim-requests` lists the requests still waiting.
 
-`/claim-requests` lists the requests still waiting, claims and character requests both, if the notices have scrolled away.
+### The Claim tab
 
-### The Claim tab: who a player is on Discord
-
-1. Open the player in `/roster`, then the **Claim** tab. It shows the link.
-2. **Set link** and **Clear link** work at once.
+1. Open the player in `/roster`, then the **Claim** tab.
+2. Press **Set link** or **Clear link**.
 
 Use it to move a character to another account, or to link someone who can't use `/claim`.
 
 ### Match members
 
-1. Press **🔗 Match members** on the roster. It lists unclaimed players beside a server member with the same name, or one or two letters off.
-2. Check each pair, then press **Link**. The claim is approved as if they'd claimed it and you'd approved it.
-
-### From a member's name
-
-Right-click a member, then **Apps → Edit player**. It opens the player editor for the character they claimed. With several, it asks which.
+1. Press **🔗 Match members** on the roster. It pairs unclaimed players with server members of the same or a similar name.
+2. Check each pair and press **Link**.
 
 ## What you'll see and where to get help
 
-The member is told the outcome by DM. If their DMs are closed, Alagos tells you, so you can let them know.
+The member is told by DM. If their DMs are closed, Alagos tells you.
 
-See [**The roster and player editor**](/guides/roster-and-claims/) for the roster itself, and [**Members' own characters**](/guides/own-characters/) for character requests. Members read [**Claiming your character**](/guides/claiming/).
+See [**The roster and player editor**](/guides/roster-and-claims/) and [**Members' own characters**](/guides/own-characters/). Members read [**Claiming your character**](/guides/claiming/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

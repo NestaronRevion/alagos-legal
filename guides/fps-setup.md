@@ -24,43 +24,40 @@ For shooter and esports clans: Counter-Strike 2, Valorant, Overwatch 2, Marvel R
 
 ## How it works
 
-- Alagos calls your group a **Clan**.
-- Members add a character for each game they play from **My profile**, with: their in-game name and the game; a main and second role (only that game's roles are offered); their rank; their in-game ID (Riot ID, Steam, Battle.net and so on). Officers can add or fix anyone's.
-- Templates: a scrim for each game (one slot per role, plus substitutes), an official match, a battle royale session or an in-house.
+- Members add a character for each game they play from **My profile**: in-game name, game, main and second role, rank and in-game ID. Officers can add or fix anyone's.
+- Templates: a scrim for each game, an official match, a battle royale session or an in-house.
 - Members sign up by role. When a role is full, they wait as a substitute and move up by themselves.
-- The free plan runs one championship at a time.
-- Points are 3 for a win, 1 for a draw, 0 for a loss. Your own points and tie-breaks are Premium.
-- Counter-Strike 2 and Valorant come with their current map pools.
+- Free runs one championship at a time. Your own points and tie-breaks are Premium.
 
 ## How to set it up
 
 ### Switch it on
 
 1. Run `/guild-settings modules` and press **Switch on** beside **Competitive/PvP (FPS & Esports)**.
-2. To rename your group (to Team or Org, say), press **✏️ What kind of group** on the Overview tab.
-3. Add other games' maps, or a new season's, in **📚 Game lists** on the game's settings tab.
+2. Add other games' maps, or a new season's, in **📚 Game lists** on the game's settings tab.
 
 ### Scrims and matches
 
 1. Press **New event** and pick a template.
-2. After a scrim or match, **🏁 Result** on its post records the opponent and the maps ("Mirage 13-9", your score first).
+2. After it, press **🏁 Result** on its post and enter the opponent and the maps ("Mirage 13-9", your score first).
 
 ### A league or cup
 
 1. On the **Features & limits** tab, press **🏆 Championships**, then **➕ New championship**.
-2. Give a name, the game, and **Matches** (teams play each other).
-3. **✏️ Settings**: best of 1, 3 or 5, and how long before a reported result counts by itself (24 hours by default).
+2. Give a name, the game, and **Matches**.
+3. **✏️ Settings**: best of 1, 3 or 5, and how long before a reported result counts by itself.
 4. **👥 Teams**: each team's name, tag and players, captain first.
-5. **🗓️ Fixtures**: make the fixture list (every team plays every other, once or home and away), or add matches yourself.
-6. **⚖️ Disputes**: the channel where disputed results go to your stewards.
-7. **📌 Post the standings**: the table, the week's matches and the captains' buttons.
+5. **🗓️ Fixtures**: make the fixture list, or add matches yourself.
+6. **⚖️ Disputes**: the channel for disputed results.
+7. **📌 Post the standings**.
 
-Other formats: **🏆 Playoffs** adds a knockout bracket after the league, or makes a cup on its own. A **Rounds** championship with three, four or six games a round is a battle royale series. In-house games are made from the in-house template's post.
+**🏆 Playoffs** adds a knockout bracket or makes a cup on its own.
 
 ## What you'll see and where to get help
 
-- **📊 Our record** shows your wins and losses overall, by game, by map and by opponent. It's also on the game's settings tab.
-- See [**Running a league of teams**](/guides/fps-running/). Members read [**Playing in a league**](/guides/fps-league/).
+**📊 Our record** shows your wins and losses by game, map and opponent.
+
+See [**Running a league of teams**](/guides/fps-running/). Members read [**Playing in a league**](/guides/fps-league/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

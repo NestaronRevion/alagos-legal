@@ -20,16 +20,12 @@ description: "What the Free plan includes, and how paid features are marked."
 {% raw %}
 ## What it does
 
-Your plan decides how much of Alagos your server can use. New servers start on the **Free** plan: up to 5 upcoming one-off events and 3 repeating events at a time.
+Your plan decides how much of Alagos your server can use. The **Free** plan allows 5 upcoming one-off events and 3 repeating events at a time.
 
 ## How it works
 
-- Weekly occurrences of a repeating event don't count towards the limit.
-- Anything that needs a paid plan is marked, on a server without that plan:
-  - a button reads, for example, **📄 CSV (Premium)**
-  - a choice in a form or menu reads **· requires a Premium subscription**
-  - a few things need **Community** and say so
-- On a plan that includes them, the marks aren't shown.
+- Weekly occurrences of a repeating event don't count.
+- Paid features are marked: a button reads, for example, **📄 CSV (Premium)**, and a choice reads **· requires a Premium subscription**.
 
 ## How to check your plan
 
@@ -39,7 +35,7 @@ Your plan decides how much of Alagos your server can use. New servers start on t
 
 `/tier view` shows your plan and what you're using.
 
-See [**Free trial and Premium passes**](/guides/trials-and-passes/) for trying or buying Premium, and [**What Alagos can do**](/guides/what-alagos-can-do/) for what each plan includes.
+See [**Free trial and Premium passes**](/guides/trials-and-passes/) and [**What Alagos can do**](/guides/what-alagos-can-do/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

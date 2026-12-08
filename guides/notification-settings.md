@@ -20,22 +20,21 @@ description: "Choose which personal messages Alagos may send your members."
 {% raw %}
 ## What it does
 
-Chooses which personal messages Alagos may send members of this server: event reminders, event changes, off the bench, claim decisions, and your game's own.
+Choose which DMs Alagos may send your members: event reminders, event changes, off the bench, claim decisions, and your game's own.
 
 ## How it works
 
-- All are on by default.
+- All are on by default. Unticking one stops it for everyone.
 - Members also choose their own in `/my-profile`.
-- Unticking one stops it for everyone.
 
 ## How to set it up
 
 1. Run `/guild-settings show` and open the **Features & limits** tab.
-2. Press **🔔 Notifications** and untick any you don't want sent.
+2. Press **🔔 Notifications** and untick any you don't want.
 
 ## What you'll see and where to get help
 
-Members only get the kinds left ticked. See [**Your profile and notifications**](/guides/my-profile/) for the member's side.
+See [**Your profile and notifications**](/guides/my-profile/) for the member's side.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

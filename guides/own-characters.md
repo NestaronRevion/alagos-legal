@@ -20,29 +20,25 @@ description: "Who adds characters in each game: members, members with approval, 
 {% raw %}
 ## What it does
 
-Each game on your server chooses who adds characters: members themselves, members with an officer's approval, or officers only. Members add their main and alts, as is usual in games like World of Warcraft.
+Each game chooses who adds characters: members themselves, members with an officer's approval, or officers only.
 
 ## How it works
 
-- **Members add their own**: members add their main and alts themselves. A member not on the roster yet is added with their first character.
-- **Members ask, an officer approves**: each new character waits, with the claim requests, under **Approve** and **Deny**. The member is told what you decided.
+- **Members add their own**: their main and alts. A member not on the roster yet is added with their first character.
+- **Members ask, an officer approves**: new characters wait with the claim requests.
 - **Officers only**: DC Dark Legion starts here.
-- A player can have up to 10 characters in a game. A character name is unique in a game on your server.
-- Officers can always add, change or remove anyone's characters.
+- Up to 10 characters a player in a game. Officers can always change anyone's.
 
 ## How to set it up
 
-1. Run `/guild-settings show` and open the game's settings tab.
-2. Press **👤 Who adds characters** and pick one of the three.
+1. Run `/guild-settings show` and open the game's tab.
+2. Press **👤 Who adds characters** and pick one.
 
-To change a player's characters yourself:
-
-1. Open the player in `/roster`.
-2. Go to the **Claim** tab and press **👤 Characters**.
+To change a player's characters yourself: open the player in `/roster`, go to the **Claim** tab, and press **👤 Characters**.
 
 ## What you'll see and where to get help
 
-Characters waiting for approval appear with the claim requests; see [**Approving claims**](/guides/claims/). Members manage theirs as in [**Leave and your characters**](/guides/leave-and-characters/).
+See [**Approving claims**](/guides/claims/) and [**Leave and your characters**](/guides/leave-and-characters/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

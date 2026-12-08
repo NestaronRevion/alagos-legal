@@ -20,28 +20,26 @@ description: "Members reserve an item before the raid; when it drops, those who 
 {% raw %}
 ## What it does
 
-Before the raid, everyone reserves an item. When it drops, those who reserved it roll for it. Soft reserve is free.
+Before the raid, everyone reserves an item. When it drops, those who reserved it roll for it. Free.
 
 ## How it works
 
-- Each member reserves one item, or up to three if you change it in **⚙️ Settings**.
-- Capitals don't matter: "Ashkandi" and "ashkandi" are the same item.
-- Reserves **lock when the event starts**, or earlier with **🔒 Lock (officers)**.
-- If people reserved an item, only they roll. If nobody reserved it, anyone can roll.
-- Alagos rolls 1 to 100 and re-rolls a tie at the top. In **⚙️ Settings**, choose whether **an officer confirms the highest roll** (the default) or **the highest roll wins at once**.
+- Each member reserves one item (up to three; change it in **⚙️ Settings**).
+- Reserves lock when the event starts, or earlier with **🔒 Lock (officers)**.
+- Only those who reserved an item roll for it. If nobody did, anyone can.
+- In **⚙️ Settings**, choose whether an officer confirms the highest roll (the default) or it wins at once.
 
 ## How to use it
 
 1. Set up a soft reserve pool (see [**Loot systems and points**](/guides/loot/)).
-2. Press **📝 Open reserves** on the pool's screen.
-3. Choose the event (one in the next seven days) and a channel (blank means the event's).
-4. Members press **📝 Reserve** and type the item they want.
-5. When an item drops, **🎁 Put up an item** for that event.
-6. Reservers press **🎲 Roll**, or you press **🎲 Roll for the reservers** on the award screen and Alagos rolls for anyone who hasn't.
+2. Press **📝 Open reserves** on the pool's screen, and choose the event and a channel.
+3. Members press **📝 Reserve** and type the item.
+4. When an item drops, press **🎁 Put up an item** for that event.
+5. Reservers press **🎲 Roll**, or you press **🎲 Roll for the reservers**.
 
 ## What you'll see and where to get help
 
-Alagos posts the reserve list, and the post shows who reserved what. The latest loot handed out shows on the pool's board; see [**The points board and importing**](/guides/points-board/).
+The post shows who reserved what. See [**The points board and importing**](/guides/points-board/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

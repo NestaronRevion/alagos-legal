@@ -20,22 +20,22 @@ description: "What Alagos does when a claimed member leaves, and how it greets n
 {% raw %}
 ## What it does
 
-Chooses what happens when people join and leave your server: whether officers are told when a member leaves, and whether newcomers are greeted.
+Choose what happens when people join and leave your server.
 
 ## How it works
 
-- **When a member with a claimed character leaves**: tell the officers (the default), set them inactive and tell the officers (Premium), or do nothing.
-- **When someone joins**: no greeting (the default), a greeting by DM (with a link to your 🧙 Start here message, if you have one), or a greeting posted in a channel you pick.
-- The greeting fits your game: a welcome to the guild hall for the MMORPGs, the paddock for Sim Racing, a team welcome for Competitive, and Alagos's wizard for DC Dark Legion. On Premium you can write your own: `{member}` becomes the newcomer and `{server}` your server's name.
+- **A member with a claimed character leaves**: tell the officers (the default), set them inactive and tell the officers (Premium), or do nothing.
+- **Someone joins**: no greeting (the default), a greeting by DM, or a greeting in a channel you pick.
+- On Premium you can write your own greeting: `{member}` becomes the newcomer and `{server}` your server's name.
 
 ## How to set it up
 
 1. Run `/guild-settings show` and open the **Features & limits** tab.
-2. Press **👥 Members** and choose an option for leaving and for joining.
+2. Press **👥 Members** and choose what happens on leaving and joining.
 
 ## What you'll see and where to get help
 
-Officers are told in their log channel, and newcomers get the greeting you chose. See also [**The welcome flow**](/guides/welcome-flow/).
+Officers are told in their log channel. See also [**The welcome flow**](/guides/welcome-flow/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

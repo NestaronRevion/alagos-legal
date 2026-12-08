@@ -20,33 +20,26 @@ description: "Set numbers per role, a bench when a role is full, and moving peop
 {% raw %}
 ## What it does
 
-Role slots give an event set roles, like a raid's tanks, healers and DPS. Each role has a number of places, and anyone past that waits on a bench.
+Give an event set roles, like a raid's tanks, healers and DPS. Each role has a number of places. Anyone past that waits on a bench.
 
 ## How it works
 
-- The form starts with your game's usual set for that kind of event, if Alagos knows one. Otherwise it starts with **Tank 2 / Healer 4 / DPS 14**. In games without classes, such as DC Dark Legion, it starts empty.
-- Each role gets a button on the post instead of Will Attend. Past five roles, there's one **Sign up** button with a menu. Tentative and Won't Attend stay.
-- When a role is full, the next people go on its **bench**, in sign-up order. They move up by themselves when a place frees.
-- Members can pick a second choice ("Tank, or DPS if Tank is full"). With more than one character in the game, they pick which one is coming.
+- Each role gets a button on the post. Past five roles, there's one **Sign up** button with a menu.
+- When a role is full, the next people go on its **bench** and move up by themselves when a place frees.
+- Members can pick a second choice, and which character is coming.
 - Attendance is pre-filled with the people in slots, not the bench.
 
 ## How to set it up
 
 1. In the event editor, on the **Signups** tab, press **Edit** beside **Role slots**.
-2. Type one role a line, like `🛡️ Tank: 2` or `Shotcaller: 1`. Or use **Start from** to load a ready-made set.
-3. Leave the box empty to switch role slots off.
+2. Type one role a line, like `🛡️ Tank: 2`, or use **Start from** to load a ready-made set.
+3. Leave it empty to switch role slots off.
 
-### Moving people
-
-**👥 Roles** on the post shows each role and its bench. Officers can move someone into a role, onto the bench, or back to sign-up order.
+To move people, press **👥 Roles** on the post. You can move someone into a role, onto the bench, or back to sign-up order.
 
 ## What you'll see and where to get help
 
-The post lists each role with who's in it and who's on its bench.
-
-- The rest of the editor: [**Creating an event**](/guides/running-events/).
-- A role for those in a slot: [**Temporary event roles**](/guides/temporary-event-roles/).
-- How members sign up: [**Signing up for events**](/guides/signing-up/).
+See also [**Creating an event**](/guides/running-events/), [**Temporary event roles**](/guides/temporary-event-roles/) and [**Signing up for events**](/guides/signing-up/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

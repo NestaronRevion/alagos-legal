@@ -20,28 +20,26 @@ description: "Buttons members press to take a role, such as their game or region
 {% raw %}
 ## What it does
 
-A role panel is a message of buttons members press to take a role, for example their game or region. The **Free** plan allows 3 role panels, a paid plan 25.
+A message of buttons members press to take a role, for example their game or region. Free allows 3 panels, a paid plan 25.
 
 ## How it works
 
 - Pressing a button gives the role; pressing it again takes it away.
-- A panel lets members take **any number** of its roles or **only one** (taking one drops the others).
-- Up to 20 roles a panel.
-- Roles with a moderation or admin permission (kick, ban, manage roles, mention everyone and so on) are never offered, so a button can't hand out power.
-- Alagos needs **Manage Roles**, and its role must sit above the roles it gives. In Server Settings → Roles, drag the Alagos role up.
-- **For the welcome flow only?** Leave **Post in** empty. The panel is never posted; its buttons only appear as a step of the 👋 welcome flow. Give it a channel later under **Edit** to post it too. Empty the channel again and the post comes down.
+- A panel lets members take **any number** of its roles or **only one**.
+- Up to 20 roles a panel. Roles with moderation or admin permissions can't be used.
+- Alagos needs **Manage Roles**, with its role above the roles it gives (Server Settings → Roles, drag the Alagos role up).
+- For the welcome flow only? Leave **Post in** empty.
 
 ## How to create one
 
-On the **Panels** tab of `/guild-settings show`, open **🎭 Role panels**.
-
-1. **➕ New panel**: a title, a line under it, the channel, and whether members may take any number of its roles or only one.
-2. **➕ Add a role**: pick it, and add a button label and emoji if you like.
-3. **📤 Post it.** Later changes redraw the posted panel by themselves.
+1. Run `/guild-settings show`, open the **Panels** tab, then **🎭 Role panels**.
+2. Press **➕ New panel**: a title, a line under it, the channel, and any number or only one.
+3. Press **➕ Add a role** for each role.
+4. Press **📤 Post it**.
 
 ## What you'll see and where to get help
 
-See also [**The welcome flow**](/guides/welcome-flow/), [**Automatic roles**](/guides/automatic-roles/) and [**Custom panels**](/guides/custom-panels/).
+Later changes update the posted panel by themselves. See also [**The welcome flow**](/guides/welcome-flow/), [**Automatic roles**](/guides/automatic-roles/) and [**Custom panels**](/guides/custom-panels/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

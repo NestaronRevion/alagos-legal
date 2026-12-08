@@ -20,50 +20,37 @@ description: "The reports: attendance, past events, who has gone quiet and what 
 {% raw %}
 ## What it does
 
-The reports show who's been turning up, what past events looked like, who has gone quiet, and what's scheduled. Free looks back 30 days; Premium sees all history and can export.
+Shows who's been turning up, what past events looked like, who has gone quiet, and what's scheduled.
 
 ## How it works
 
-- It needs **Open the reports**, which officers have.
-- Reports open **only for the person who pressed**, so several officers can read different ones at once.
-- A panel posted with the old `/reports` command still works, but the command is gone. Use the officer panel.
-- Attendance reports count only events whose attendance was saved. So an event that never records attendance doesn't make everyone look absent.
-- **Free** looks back 30 days. The longer periods and **📄 Export CSV (Premium)** are marked, so you can see what Premium adds. **Premium** sees all history and can **📄 Export CSV**.
-- **📜 Past events** reads Alagos's records, not the channel, so it works after the event's messages are removed (see [**After an event ends**](/guides/after-an-event/)).
+- You need **Open the reports** (officers by default).
+- Reports open only for you.
+- Free looks back 30 days. Premium sees all history and can **📄 Export CSV**.
+- Attendance reports count only events whose attendance was saved.
 
 ## How to use it
 
-1. Press **📊 Reports** on the officer panel. Set the panel up on the **Panels** tab of `/guild-settings show`.
-2. Pick a report. Every report has **◀ Back** to the panel.
+1. Press **📊 Reports** on the officer panel.
+2. Pick a report.
 
 ### Attendance
 
-**📊 Attendance** shows who's been turning up, three ways:
-
-- **By member**: each player's attendances, their share of the events held, and their most-attended event types. **Fewest first** reverses the list.
-- **By event type**: how many events of each type were held, the average turnout, and the best and lowest.
-- **Week by week**: attendances each week as a bar, to show the trend.
-
-Pick a period (7, 30 or 90 days, or all history) and one event type or all of them. Premium can export any of the three.
+**📊 Attendance**, by member, by event type, or week by week. Pick a period and an event type.
 
 ### Past events
 
-**📜 Past events** lists ended events, newest first, with how many signed up and how many attended.
-
-1. Pick a period and an event type.
-2. Press **Open an event…**.
-3. See its sign-ups as they were (each answer, and on a role-slot event who was in a slot or on the bench), who attended, and who recorded it and when.
-
-Premium can **📄 Export CSV** of an event.
+1. **📜 Past events**: pick a period and an event type.
+2. Press **Open an event…** to see its sign-ups, who attended, and who recorded it.
 
 ### Everyday reports
 
-- **💤 Who's gone quiet**: active players (not on leave), grouped by time since their last confirmed attendance: never, 60+ days, 30–59 days and 14–29 days. Each shows the date and days since. Players seen in the last 14 days are just counted.
-- **📅 What's scheduled**: the next 7 days of events, and the health of each repeating event. It flags anything that didn't post or is missing its reminders. **🔧 Re-arm** fixes those. Needs **Manage events**.
+- **💤 Who's gone quiet**: active players by time since they last attended.
+- **📅 What's scheduled**: the next 7 days of events. **🔧 Re-arm** fixes any that didn't post or lost their reminders (needs **Manage events**).
 
 ## What you'll see and where to get help
 
-Each report opens privately for you. In a server playing DC Dark Legion, the panel also has Gotham, Krypton Rush, train and Guardian reports. See [**DC Dark Legion reports**](/guides/dcdl-reports/).
+In a server playing DC Dark Legion, the panel also has Gotham, Krypton Rush, train and Guardian reports. See [**DC Dark Legion reports**](/guides/dcdl-reports/).
 
 Attendance comes from [**Recording attendance**](/guides/recording-attendance/).
 

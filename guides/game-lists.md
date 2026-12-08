@@ -20,14 +20,13 @@ description: "See and add to the choices Alagos offers for a game, such as class
 {% raw %}
 ## What it does
 
-For games with lists, such as classes or raids, **📚 Game lists** shows the choices Alagos offers for that game, and lets you add what's missing, such as a class from a new patch.
+See a game's choices, such as classes or raids, and add what's missing, such as a class from a new patch.
 
 ## How it works
 
-- An addition is for your server only, at once.
+- Additions are for your server only.
 - Up to 10 additions per game on the Free plan.
 - Renaming or hiding a built-in entry needs a paid plan.
-- An entry a character already has is retired rather than deleted.
 
 ## How to add an entry
 

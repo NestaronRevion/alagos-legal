@@ -20,41 +20,35 @@ description: "Going on leave, your previous leagues and referral, and your main 
 {% raw %}
 ## What it does
 
-From `/my-profile` you can go on leave, list your previous leagues and who referred you, and look after your characters: your main and your alts.
+From `/my-profile` you can go on leave, list your previous leagues and who referred you, and look after your main and alts.
 
 ## How it works
 
-- While you're on leave, the league's rotations and team lists leave you out. You keep your usual place for when you're back.
-- Officers use your previous leagues and referral to know the league's history.
-- If you've claimed more than one character, `/my-profile` asks which one to open.
-- Whether you can **add** characters yourself depends on the game and your server:
-  - Members add their own, alts too.
-  - Members add them, but an officer approves each new one. You're told when they decide.
-  - Officers add them all. DC Dark Legion starts this way.
-- You can remove an alt. To remove your main, make another one your main first.
+- While you're on leave, rotations and team lists leave you out. You keep your place for when you're back.
+- Whether you can add characters yourself depends on your server and game. In DC Dark Legion, officers add them.
+- To remove your main, make another character your main first.
 
 ## How to use it
 
 ### Going on leave
 
 1. Run `/my-profile` and press **Change** beside **On leave**.
-2. Press **Set on leave**. Or pick how many days you'll be away (3, 7, 14, 30 or 60), which also sets you on leave.
+2. Press **Set on leave**, or pick how many days you'll be away.
 3. Press **Clear leave** when you return.
 
 ### Previous leagues and who referred you
 
-1. Press **Edit** beside these.
-2. List leagues you played in before (separated by commas) and pick the player who brought you in.
+Press **Edit** beside these, list your old leagues (separated by commas) and pick who brought you in.
 
-### Your characters: main and alts
+### Your characters
 
-1. Open your game's tab and press **👤 My characters**: your main and your alts in that game.
-2. Pick one to see it, **✏️ Edit** the ones that are yours to change, or **⭐ Make my main**.
-3. If members can add their own and you're not on the roster yet, the **Core** tab offers **➕ Add my character**. Your first one puts you on the roster and becomes your main.
+1. Open your game's tab and press **👤 My characters**.
+2. Pick one, then **✏️ Edit** or **⭐ Make my main**.
+3. Not on the roster yet? The **Core** tab may offer **➕ Add my character**.
 
 ## What you'll see and where to get help
 
-Your leave shows on the **Core** tab, and your characters under **👤 My characters**. Notifications and the rest of your profile: see [**Your profile and notifications**](/guides/my-profile/).
+Your leave shows on the **Core** tab. See also [**Your profile and notifications**](/guides/my-profile/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

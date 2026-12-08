@@ -33,7 +33,7 @@ Renames what Alagos calls your group ("League" for DC Dark Legion, "Guild" with 
 
 ## What you'll see and where to get help
 
-Alagos's screens use your name for the group. See [**Setting up Alagos**](/guides/setting-up/) for the rest of the Overview tab.
+Alagos's screens use your name for the group.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}
