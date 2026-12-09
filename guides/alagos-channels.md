@@ -33,7 +33,7 @@ Alagos makes its channels for you, in an **Alagos** category, with the right per
 
 With two or more games on, each game can have its own events channel.
 
-Alagos needs the **Manage Channels** permission. If it's missing, the button shows a **Give Alagos the permission** link.
+Alagos needs the **Manage Channels** permission. If it's missing, the button shows an **Approve in Discord** link: press it, then **Authorize** on Discord's page.
 
 ## How to set it up
 

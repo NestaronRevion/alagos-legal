@@ -25,7 +25,7 @@ Event times you type and read use your server's timezone. Set it once.
 ## How it works
 
 - A new server starts on New York's.
-- After a daylight-saving change, a repeating event may show an hour earlier or later. Edit its time if that matters.
+- Repeating events keep their local time when the clocks change. DC Dark Legion events keep the game's UTC time.
 
 ## How to set it
 

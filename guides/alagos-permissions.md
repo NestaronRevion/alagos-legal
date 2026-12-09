@@ -36,7 +36,12 @@ What each permission Alagos asks for is used for. Alagos is never an administrat
 
 ## How to give them
 
-Added Alagos before some of these were asked for? Run `/guild-settings show` and press **🔑 Give Alagos its permissions** on the setup checklist.
+If Alagos is missing any of them, the setup checklist lists them (run `/guild-settings show`).
+
+1. Press **🔑 Approve in Discord** under the list. Discord opens its own page for your server, with the missing permissions ticked.
+2. Press **Authorize**. Discord adds them to Alagos's role.
+
+You need to be a server admin. You can also add them yourself: **Server Settings → Roles →** Alagos's role.
 
 ## What you'll see and where to get help
 
