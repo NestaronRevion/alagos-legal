@@ -20,51 +20,28 @@ description: "Track City Hall in a Gotham match, correct the times and read the 
 {% raw %}
 ## What it does
 
-Counts how long each side has held City Hall in an Ultimate or Battle for Gotham match, so you can see who's ahead and by how much. **Premium**.
+Counts how long each side has held City Hall in an Ultimate or Battle for Gotham match, so you see who's ahead and by how much. **Premium**.
 
 ## How it works
 
 - You need **Operate the battle tracker** (officers by default).
-- One match runs at a time. Press **⏹ MATCH END** when you're done, or the next panel won't post.
-- The first side to hold City Hall for 40:00 in total wins. The clock stops there.
-- **The Nexus (Battle for Gotham):** opens at 20:00. A damaged Nexus slows its league's City Hall time: **75%**, **50%**, or **stopped** when destroyed. The game shows the speed when you hold City Hall or click the Nexus.
+- One match at a time: press **⏹ MATCH END** when you're done, or the next panel won't post.
+- The first side to 40:00 of City Hall time wins. The clock stops there.
+- **The Nexus (Battle for Gotham):** opens at 20:00. A damaged Nexus slows its league's City Hall time to **75%**, **50%**, or **stopped**.
 
 ## How to use it
 
-### Getting a panel
-
-- **Automatically**: set **Battle Tracker** (and **Battle Call-outs**) in `/guild-settings show` → **DC Dark Legion** → **✏️ Edit channels**. The panel posts when a Gotham event starts, and the clock starts when staging ends.
-- **By hand**: run `/battle-tracker panel`. Mark it **test** for a practice run.
-
-`/battle-tracker opponent` sets the opponent's name.
-
-### During the match
-
-- **🟢 WE TOOK CH** / **🔴 THEY TOOK CH**: who took City Hall.
-- **⏱ MISSED**: a hold you didn't see clearly.
-- **↶ UNDO**: takes back the last press.
-- **▶ MATCH START**: starts the clock if it didn't start itself.
-- **⏹ MATCH END**: closes the match.
-
-### Nexus speed
-
-From 20:00, press the speed the game shows (**100% / 75% / 50% / 0%**) for **🟢** your Nexus and **🔴** the rival's, every time it changes, healing included.
-
-### Correcting the times
-
-1. Press **✏️ CORRECT**.
-2. Type both totals as the game shows them. Leave one blank to keep it.
-3. Say who holds City Hall now.
+1. **Get a panel.** Set **Battle Tracker** and **Battle Call-outs** in `/guild-settings show` → **DC Dark Legion** → **✏️ Edit channels**, and it posts when a Gotham event starts. Or run `/battle-tracker panel` (mark it **test** to practise).
+2. **During the match**, press **🟢 WE TOOK CH** or **🔴 THEY TOOK CH** at each capture. **⏱ MISSED** for one you didn't see, **↶ UNDO** to take back a press, **▶ MATCH START** if the clock didn't start.
+3. **From 20:00**, press each Nexus's speed (**100% / 75% / 50% / 0%**) every time the game shows it change.
+4. **Times wrong?** Press **✏️ CORRECT** and type both totals as the game shows them.
+5. Press **⏹ MATCH END**.
 
 ## What you'll see and where to get help
 
-- The panel shows who holds City Hall, both totals, the gap, and what each side still needs.
-- **🔮 The forecast** appears once a side has 20:00 of hold time.
-- The call-outs channel gets a short line for each capture, **ON FORM, THEY WON'T CATCH US**, **They can't win**, and when a Nexus goes down or comes back. The cycle detail is posted there when the match ends.
-- **📊 SUMMARY** (only you see it): totals, cycles, average gain per cycle, average holds, best and worst cycle.
-- **📋 CYCLE DETAIL**: every cycle with running totals and the gap.
-
-See [**DC Dark Legion setup**](/guides/dcdl-setup/) for the channels.
+- The panel: who holds City Hall, both totals, the gap, and **🔮 the forecast** once a side has 20:00.
+- The call-outs channel: each capture, **They can't win**, and the cycle detail when the match ends.
+- **📊 SUMMARY** and **📋 CYCLE DETAIL**: totals, gain per cycle, best and worst cycle.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

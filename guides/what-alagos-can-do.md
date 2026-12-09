@@ -20,44 +20,24 @@ description: "Everything Alagos does, by area, and what is free and what is Prem
 {% raw %}
 ## What it does
 
-Alagos runs your community's week in one bot: events and sign-ups, who really came, the roster, loot, fair rotations and reports. Every server starts on **Free**. **Premium** saves your officers time.
+Alagos runs your community's week in one bot. Every server starts on **Free**. **Premium** saves your officers time.
 
 ## How it works
 
-**Events and sign-ups**
+- **Events:** sign-up buttons, reminders, repeating events, **templates**, **role slots** with a bench, a **temporary role** for those signed up, **scheduled announcements**.
+- **Attendance:** officers tick who really came. Reports: last 30 days on Free, all history and CSV on Premium.
+- **Roster:** leave, notes, mains and alts. Members **claim** their character or add their own.
+- **Loot:** **soft reserve**, **loot council** and **wishlists** free; **DKP**, **Zero-Sum DKP** and **EPGP** on Premium.
+- **Your server:** member and officer **panels**, **role panels**, **automatic roles**, a **welcome flow**, DM notices, anonymous feedback, permissions by role.
 
-- Events with sign-up buttons, reminders, repeating events, your own event types and **templates**.
-- [**Role slots**](/guides/role-slots/) (Tank / Healer / DPS, or your own) with a bench.
-- A **temporary role** for those signed up.
-- [**Scheduled announcements**](/guides/announcements/).
+## Games
 
-**Attendance and reports**
+Switch on a module for each game: 2 at once on Free, 5 on Premium.
 
-- **Confirmed attendance**: officers tick who really came.
-- Attendance reports. Free: last 30 days. Premium: all history, CSV export, weekly summary.
-
-**The roster and characters**
-
-- A roster with leave, notes, mains and alts. Members **claim** their character or add their own.
-
-**Loot**
-
-- Free: **soft reserve**, **loot council** and **wishlists**.
-- Premium: **DKP**, **Zero-Sum DKP** and **EPGP**.
-
-**Your server**
-
-- [**Member and officer panels**](/guides/panels/), **role panels**, **automatic roles** and a **welcome flow**.
-- DM notices, anonymous feedback, permissions by role, and an audit trail.
-
-**Games**
-
-- Switch on a module for each game. Free: 2 games at once. Premium: 5.
-- **DC Dark Legion**: train and Guardian rotations, teams, Gotham and Krypton Rush seasons with Red Boxes, and the battle tracker.
-
-- **World of Warcraft** (Mists of Pandaria Classic, Midnight and WoW: Forever), **Star Wars: The Old Republic**, **Guild Wars 2** and **Final Fantasy XIV**: characters, sign-ups by spec, raid templates and loot.
-- **Sim Racing**: championships, grids, results, standings and stewards.
-- **Competitive/PvP (FPS & Esports)**: scrims, leagues, playoffs and in-house games.
+- **DC Dark Legion:** train and Guardian rotations, teams, Gotham and Krypton Rush seasons, the battle tracker.
+- **World of Warcraft**, **Star Wars: The Old Republic**, **Guild Wars 2**, **Final Fantasy XIV:** characters, sign-ups by spec, raid templates, loot.
+- **Sim Racing:** championships, grids, results, standings, stewards.
+- **Competitive/PvP (FPS & Esports):** scrims, leagues, playoffs, in-house games.
 
 ## How to get started
 
@@ -66,11 +46,9 @@ Alagos runs your community's week in one bot: events and sign-ups, who really ca
 
 ## What you'll see and where to get help
 
-Alagos DMs you to start setup. [**Plans and limits**](/guides/plans/) lists what each plan includes.
+[**Plans and limits**](/guides/plans/) lists what each plan includes. Questions? Ask on the Alagos support server.
 
 Alagos is not affiliated with or endorsed by the makers of the games it supports.
-
-Questions? Ask on the Alagos support server.
 {% endraw %}
 
 </div>
