@@ -26,17 +26,19 @@ An event is a post members sign up for: a raid, a match, a meeting. You build it
 
 - You need **Manage events** (officers by default).
 - Times are in your server's timezone. Add `UTC` after the time to give it in UTC.
-- The editor has four tabs:
+- The editor has five tabs:
   - **Core Info**: title, description, event type and banner.
   - **Schedule**: channel, date and time, length, and whether it repeats.
   - **Signups**: the answer buttons, limits, when sign-ups close, and attendance.
   - **Notifications**: a reminder, a role to ping, and a temporary role.
+  - **✅ Review**: everything you set, to check before posting. ✏️ marks what isn't saved yet.
 
 ## How to create one
 
 1. Run `/event-create` with a **title**, a **date** (`YYYY-MM-DD`) and a **time** (`HH:MM`, 24-hour).
-2. Make your changes on the editor's tabs.
-3. Press **💾 Save**, or **📢 Post to channel** to post it.
+2. Make your changes on each tab. **Next ▶** takes you to the next one.
+3. On **✅ Review**, check everything. **👁️ Preview** shows you the post as members will see it.
+4. Press **📢 Post to channel** to post it, or **💾 Save** to keep it for later.
 
 ### Sign-up options
 
