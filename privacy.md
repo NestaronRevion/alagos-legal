@@ -3,7 +3,7 @@ title: Privacy Policy
 ---
 # Alagos Privacy Policy
 
-**Effective:** December 6, 2026
+**Effective:** December 15, 2026
 
 Alagos is a Discord bot that helps gaming leagues, guilds and alliances run their events, attendance, rosters and rotations. It is run by Jason Lagasse, Indiana, United States ("we", "us").
 
@@ -81,6 +81,8 @@ A **league's records** (its roster, characters, events, sign-ups, attendance, ro
 
 **Free trials.** If your server has a free trial of Premium, we keep the server's Discord ID, when the trial started and ends, and how it was given: when Alagos first joined the server, from a code, or by us. If it came from a code, we also keep the Discord ID of the person who entered it. Codes themselves are stored only as a one-way fingerprint. Each server can have one free trial, so the record that a server had one is kept even after the server's other data is deleted; it holds nothing about its members.
 
+**Game requests.** If you ask for a game to be added (**📝 Request a game**), Alagos keeps the game's name, what you wrote about it, any answer you give to our question, your Discord ID, the server you asked from, and when. We use them to decide, and to send you a direct message with the decision and when the game is live. The game's name, how many servers asked for it and our decision (with its reason) are posted on the Alagos support server. Who asked, the server's name and what you wrote are never shown there.
+
 **If you email us**, we keep your email and what you write, to answer you.
 
 ## 4. Why, and the legal basis
@@ -141,6 +143,7 @@ Banners are stored on our server and attached to event posts in Discord. Once po
 | An application to join a group | 180 days after the officers decide; 365 days if they keep it on file ("bench"); deleted sooner with your data or the server's |
 | Your notification choices (kinds, quiet hours, pause) | Until you change them, or your data or the server's is removed |
 | Messages queued for you, sent or not | 30 days |
+| A request for a game | 90 days after the game goes live, is not approved, or is pointed at a game Alagos already has; while it is waiting, wait-listed or approved, until then. Deleted sooner with your data or the server's. The public post keeps only the game's name, the count and the decision |
 | Unfinished attendance panels | 7 days |
 | Support-server verification codes | 24 hours |
 | Your support-server verification link | Until you ask us to remove it |
@@ -188,6 +191,7 @@ Discord requires its users to be at least 13, or older in some countries. Alagos
 When this policy changes, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- December 15, 2026: game requests: what Alagos keeps when you ask for a game to be added, what is posted publicly (the game's name, the count and the decision, never who asked), and how long requests are kept.
 - December 6, 2026: a free trial when Alagos first joins a server (the same trial record as before).
 - December 5, 2026 (a second update that day): joining and leaving: when a member with a claimed character leaves, the date is recorded on their claim and the officers are told; greetings for people who join; suggesting which roster name is whose by comparing names.
 - December 5, 2026: the "Server Members" access (used to check who may set Alagos up from a DM, never stored); the View Audit Log permission (to find who added Alagos, so setup goes to them by DM); the private #alagos-setup channel.

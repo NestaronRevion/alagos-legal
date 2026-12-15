@@ -24,13 +24,15 @@ Adds Gotham and Krypton Rush seasons and Red Boxes, the train and Guardian rotat
 
 ## How it works
 
-- Switching it off hides everything it added. Nothing is deleted, but it can't come back on for 7 days. Switched off by mistake? Switch it back on within 10 minutes.
+- Switching it off hides everything it added. Nothing is deleted, and you can switch it back on any time.
 - Officers set each player's power and rank in `/roster`.
 - Seasons start themselves: saving attendance on a Battle for Gotham opens a new Gotham season.
 
 ## How to set it up
 
 ### Switch it on
+
+Pick **DC Dark Legion** in setup's **Your game** step. Or:
 
 1. Run `/guild-settings modules`.
 2. Press **Switch on**.

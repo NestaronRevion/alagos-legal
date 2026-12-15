@@ -32,7 +32,7 @@ Alagos runs your community's week in one bot. Every server starts on **Free**. *
 
 ## Games
 
-Switch on a module for each game: 2 at once on Free, 5 on Premium.
+Every game is free to use, on any plan. A game switches on when you pick it in setup or make its first event. Don't see yours? Press **📝 Request a game**.
 
 - **DC Dark Legion:** train and Guardian rotations, teams, Gotham and Krypton Rush seasons, the battle tracker.
 - **World of Warcraft**, **Star Wars: The Old Republic**, **Guild Wars 2**, **Final Fantasy XIV:** characters, sign-ups by spec, raid templates, loot.

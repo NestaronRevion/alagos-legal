@@ -36,6 +36,8 @@ A template is a ready-made event. Start from one and fill in only the title, dat
 
 To use one, press **New event** on the officer panel and pick it. `/event-create` takes a **template** too.
 
+**New event** lists every game Alagos has. Picking one you don't use yet switches it on when the event is made. With one game, its templates come first; pick **Another game…** for a different one.
+
 ## What you'll see and where to get help
 
 The editor opens with the template's settings, ready to adjust and post. See [**Creating an event**](/guides/running-events/).
