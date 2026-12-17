@@ -3,7 +3,7 @@ title: Privacy Policy
 ---
 # Alagos Privacy Policy
 
-**Effective:** December 15, 2026
+**Effective:** December 17, 2026
 
 Alagos is a Discord bot that helps gaming leagues, guilds and alliances run their events, attendance, rosters and rotations. It is run by Jason Lagasse, Indiana, United States ("we", "us").
 
@@ -60,6 +60,8 @@ A **league's records** (its roster, characters, events, sign-ups, attendance, ro
 - **Claims:** the link between your Discord account and your in-game character, once an officer approves it, or once you add your own character where your server allows it. Requests to add a character are kept with who asked and which officer decided.
 - **Permissions:** which Discord roles may do what in Alagos.
 - **Event banners:** images officers upload for event posts.
+- **Alagos's look in your server:** a picture, banner or bio an admin gives Alagos for that server. The images are passed straight to Discord and **not kept by Alagos**; we keep only that a custom look is set, the bio, and the lines the server wrote for Alagos to say.
+- **Welcome answer notices:** when the officers asked to be told about an answer in the welcome flow, the time they were last told about each person's answer (so they are told at most once a day).
 
 **Anonymous feedback.** Feedback sent with `/feedback` is stored **without any record of who sent it**: no Discord ID, no name, and no code standing in for either. Alagos keeps the text, its category, and the hour it was sent. Officers' replies are kept with the replying officer's Discord ID. Whatever you write in the message is kept as you wrote it, so leave out details that would identify you if you want to stay anonymous.
 
@@ -191,6 +193,7 @@ Discord requires its users to be at least 13, or older in some countries. Alagos
 When this policy changes, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- December 17, 2026: Alagos's look in a server (the images go to Discord and are not kept; the bio and the server's own lines are), and welcome answer notices to the officers.
 - December 15, 2026: game requests: what Alagos keeps when you ask for a game to be added, what is posted publicly (the game's name, the count and the decision, never who asked), and how long requests are kept.
 - December 6, 2026: a free trial when Alagos first joins a server (the same trial record as before).
 - December 5, 2026 (a second update that day): joining and leaving: when a member with a claimed character leaves, the date is recorded on their claim and the officers are told; greetings for people who join; suggesting which roster name is whose by comparing names.

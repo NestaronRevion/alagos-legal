@@ -27,11 +27,13 @@ Ask newcomers questions in the welcome flow. An answer can give a role, show a m
 - A question is answered by picking an answer, picking or typing one under **✏️ Other…**, or typing (up to 500 characters).
 - Don't ask for anything personal, such as an email address or a real name.
 - Removing a question deletes its answers.
+- **🔔 Tell the officers**: pick which answers post a notice in the Officer Log (else the Audit Log), such as a Yes to "Are you an R4 or R5?". At most once a day per person.
 
 ## How to use it
 
 1. In the **👋 Welcome flow** setup, choose **➕ Add a step**, add a question and choose how it's answered.
-2. Press **📋 Answers** to read the answers.
+2. To be told about an answer, open the question, press **🔔 Tell the officers** and tick the answers.
+3. Press **📋 Answers** to read the answers.
 
 ## What you'll see and where to get help
 

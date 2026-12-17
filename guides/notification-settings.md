@@ -41,7 +41,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/members-joining-leaving/"><span>◀ Before</span>Members joining and leaving</a><a class="next" href="/guides/group-name/"><span>Next ▶</span>What your group is called</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/look-and-voice/"><span>◀ Before</span>Alagos's look and voice</a><a class="next" href="/guides/group-name/"><span>Next ▶</span>What your group is called</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

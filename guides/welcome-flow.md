@@ -31,7 +31,7 @@ The steps:
 3. **Your character**: claim or add their character.
 4. **The finish**.
 
-Premium adds questions (see [**Welcome questions and answers**](/guides/welcome-questions/)), up to five role-pick steps, your own wording and links on the finish.
+Premium adds questions (see [**Welcome questions and answers**](/guides/welcome-questions/)), up to five role-pick steps, your own wording and links on the finish. How Alagos talks here is set in [**Alagos's look and voice**](/guides/look-and-voice/).
 
 ## How to set it up
 
