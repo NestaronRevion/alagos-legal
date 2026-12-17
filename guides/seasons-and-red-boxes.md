@@ -48,7 +48,7 @@ Tracks Gotham and Krypton Rush seasons and who's eligible for a Red Box from **c
 ### A box given by mistake
 
 1. Open the season's report (**📊 Reports** → **Gotham season** or **AKR season**).
-2. Press **↶ Remove an award** and pick it (last 7 days only).
+2. Press **↩️ Remove an award** and pick it (last 7 days only).
 3. Type why, then **Submit**.
 
 ### Repairing seasons
