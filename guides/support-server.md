@@ -20,7 +20,7 @@ description: "Verify your server on the Alagos support server to get help, repor
 {% raw %}
 ## What it does
 
-The Alagos support server is where you report bugs, request features and ask for help. Verify your server there with a token from `/tier view`.
+The Alagos support server is where you report bugs, request features and ask for help. Verify your server there with a token from `/help`.
 
 ## How it works
 
@@ -28,7 +28,7 @@ The Alagos support server is where you report bugs, request features and ask for
 
 ## How to verify
 
-1. On `/tier view`, press **🎫 Get support server token**.
+1. Run `/help` and press **🎫 Get support token**. You need **Manage settings & permissions**.
 2. Join the Alagos support server and press **Verify your server** on its pinned message.
 3. Paste the token.
 

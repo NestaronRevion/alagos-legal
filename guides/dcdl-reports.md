@@ -35,7 +35,7 @@ Reports on Gotham and Krypton Rush seasons, Red Boxes, and the train and Guardia
 ## What you'll see and where to get help
 
 - **🏙️ Gotham season**: who came to the Battle for Gotham and the Ultimates, and who holds a box.
-- **⚡ AKR season**: how often each player came. Officers award AKR boxes here (see [**Seasons and Red Boxes**](/guides/seasons-and-red-boxes/)).
+- **⚡ AKR season**: how often each player came. Officers press **Manage this season** to award boxes (see [**Seasons and Red Boxes**](/guides/seasons-and-red-boxes/)).
 - **🎁 Red Box history**: every player's boxes, newest first.
 - **🚂 Train pool by seat**, **🎟️ Not on the train yet**, **🕐 Last train ride**: who's eligible, who's waiting a turn, and when each last rode.
 - **🛡️ Guardian pool**, **🏙️ No Guardian post yet**, **🕐 Last Guardian post**: the same for Guardian.

@@ -35,7 +35,7 @@ An event is a post members sign up for: a raid, a match, a meeting. You build it
 
 ## How to create one
 
-1. Run `/event-create` with a **title**, a **date** (`YYYY-MM-DD`) and a **time** (`HH:MM`, 24-hour).
+1. Press **➕ New event** on the officer panel, or run `/event-create`. Give a **title**, a **date** (`YYYY-MM-DD`) and a **time** (`HH:MM`, 24-hour).
 2. Make your changes on each tab. **Next ▶** takes you to the next one.
 3. On **✅ Review**, check everything. **👁️ Preview** shows you the post as members will see it.
 4. Press **📢 Post to channel** to post it, or **💾 Save** to keep it for later.
@@ -53,7 +53,7 @@ On the **Signups** tab:
 
 ### Editing
 
-Run `/event-list` and pick an event, or press **✏️ Edit Event** under its post. Saving updates the post.
+On the officer panel, open **📅 Event management** → **🗓️ Upcoming events** and pick an event. Or press **✏️ Edit Event** under its post. Saving updates the post.
 
 ## What you'll see and where to get help
 

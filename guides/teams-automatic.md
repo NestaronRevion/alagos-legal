@@ -20,11 +20,11 @@ description: "On Premium, build the standing teams for you and set how they're b
 {% raw %}
 ## What it does
 
-On **Premium**, `/teams setup` builds the Gotham teams for you, and `/teams composition` sets how they're built.
+On **Premium**, **⚙️ Build teams** builds the Gotham teams for you, and **📐 Composition rules** sets how they're built. Both are on the teams screen (**🏙️ Gotham** → **👥 Teams**).
 
 ## How it works
 
-- `/teams setup` previews teams from your active roster. Nothing changes until you confirm.
+- **Build teams** previews teams from your active roster. Nothing changes until you confirm.
 - Running it again rebuilds **everyone**, except pinned players.
 - Ultimate and Battle for Gotham have separate rules. Changing them needs **Manage settings & permissions**.
 - **City Hall** (default 30): **Top power**, **Power range** or **Spread across power**.
@@ -36,12 +36,12 @@ On **Premium**, `/teams setup` builds the Gotham teams for you, and `/teams comp
 
 ### Building the teams
 
-1. Run `/teams setup`.
+1. On the teams screen, press **⚙️ Build teams**.
 2. Press **✅ Create these assignments**.
 
 ### Team rules
 
-1. Run `/teams composition`.
+1. On the teams screen, press **📐 Composition rules**.
 2. Change City Hall, the cannon teams and the team sizes.
 3. To change which cannons a team covers, press **Edit** and write one line a team, like `A: 1, 2 | South Side | a note`.
 

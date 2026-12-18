@@ -34,7 +34,7 @@ Has Alagos remove an event's messages from the channel after it ends. Off by def
 
 ## How to set it up
 
-1. Open `/guild-settings show` → **Channels** → **🧹 After an event ends**.
+1. Open `/guild-settings show` → **Events** → **🧹 After an event ends**.
 2. Pick what to remove and when.
 3. To clear the whole channel, confirm by typing the channel's name.
 
@@ -42,7 +42,7 @@ Has Alagos remove an event's messages from the channel after it ends. Off by def
 
 ## What you'll see and where to get help
 
-The screen shows what's waiting and why. Sign-ups and attendance stay in Alagos: see **📜 Past events** in [**Reports**](/guides/reports/).
+The screen shows what's waiting and why. Sign-ups and attendance stay in Alagos: see **📜 Past events** in **📅 Event management**.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

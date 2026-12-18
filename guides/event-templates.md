@@ -30,7 +30,7 @@ A template is a ready-made event. Start from one and fill in only the title, dat
 
 ## How to create one
 
-1. Open `/guild-settings show` → **Features & limits** → **📋 Event templates**.
+1. Open `/guild-settings show` → **Events** → **📋 Event templates**.
 2. Press **➕ New template**.
 3. Fill in **Name & type**, **Timing**, **Sign-ups** and **Extras**.
 

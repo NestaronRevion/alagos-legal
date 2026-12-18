@@ -29,7 +29,7 @@ Adds your own event types beside the built-in ones: 5 on the Free plan, 25 on pa
 
 ## How to set it up
 
-1. Run `/guild-settings show` and open the **Features & limits** tab.
+1. Run `/guild-settings show` and open the **Events** tab.
 2. Press **🏷️ Event types** and add yours.
 
 ## What you'll see and where to get help

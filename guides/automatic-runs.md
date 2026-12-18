@@ -20,7 +20,7 @@ description: "On Premium, schedule the train and Guardian rotation to run by the
 {% raw %}
 ## What it does
 
-On **Premium**, the train and Guardian rotation run by themselves. On **Free**, run them with `/train-run` and `/guardian-run`, or **Run train** and **Run Guardian** on the officer panel.
+On **Premium**, the train and Guardian rotation run by themselves. On **Free**, press **Run now** under **🚂 Train** or **🛡️ Guardian** on the officer panel.
 
 ## How it works
 
@@ -30,14 +30,14 @@ On **Premium**, the train and Guardian rotation run by themselves. On **Free**, 
 
 ## How to set it up
 
-1. Run `/schedule` and press **➕ New schedule**.
+1. On the officer panel, open **🚂 Train** or **🛡️ Guardian**, then **📅 Scheduled runs**, and press **➕ New schedule**.
 2. Choose **Train** or **Guardian**, and how often.
 3. **Set time** (your server's time) and, for weekly, **Set day**.
 4. Press **Confirm**.
 
 ## What you'll see and where to get help
 
-`/schedule` lists your runs. Pick one to change its time or switch it off. What a run posts: [**The train and Guardian**](/guides/train-and-guardian/).
+**📅 Scheduled runs** lists your runs. Pick one to change its time or switch it off. What a run posts: [**The train and Guardian**](/guides/train-and-guardian/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

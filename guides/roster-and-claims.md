@@ -33,9 +33,10 @@ The roster is your list of players. Attendance, reports, claims and rotations al
 
 ### The roster manager
 
-1. Run `/roster` in an officers' channel.
+1. Press **👥 Roster** on the officer panel, or run `/roster` in an officers' channel.
 2. Page with **⏮ First**, **◀ Prev**, **Next ▶** and **Last ⏭**. **Inactive** and **On leave** show or hide those players.
 3. Pick a player to open the **player editor**.
+4. **🪪 Character claims** opens the claims waiting for an answer.
 
 ### Adding a player
 
@@ -51,7 +52,7 @@ The **Core** tab has the name, active, on leave, previous leagues and referrer. 
 
 ### When a member leaves the server
 
-In **Guild Settings → Features & limits → 👥 Members**, choose: tell the officers (default), **Set them inactive automatically and tell the officers** (Premium), or do nothing.
+In **Guild Settings → Members → 👥 Joining and leaving**, choose: tell the officers (default), **Set them inactive automatically and tell the officers** (Premium), or do nothing.
 
 ## What you'll see and where to get help
 

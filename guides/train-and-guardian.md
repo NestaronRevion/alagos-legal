@@ -36,19 +36,19 @@ Free: run them by hand. Premium: they can run on a schedule (see [**Automatic tr
 
 ### The train
 
-1. Run `/train-run`. You get a preview only you see.
+1. On the officer panel, open **🚂 Train** and press **▶️ Run now**. You get a preview only you see.
 2. **Reroll** any seat, or **Reset assigned players** for a fresh pick.
 3. Press **Finish and post**. Nothing is saved before this.
 4. Set the seats in the game.
 5. Press **Assigned in game ✅** on the post.
 
-Use `force` to replace a day that already has a train. **Edit train** changes a posted run.
+Running it again on the same day replaces that train (it asks first). **Edit train** changes a posted run.
 
-**Cancelling:** **Cancel run** on the post, or `/train-cancel`. Not possible once the train departs (four hours after **Assigned in game**). `/train-reset-epoch` starts a new cycle.
+**Cancelling:** **Cancel run** on the post, or **🚂 Train** → **Cancel a run**. Not possible once the train departs (four hours after **Assigned in game**). **🔄 Start a new cycle** lets everyone be picked again.
 
 ### Guardian
 
-1. Run `/guardian-run` (`force` replaces that day's run).
+1. On the officer panel, open **🛡️ Guardian** and press **▶️ Run now**.
 2. Press each city's button on the post once it's **assigned in-game**.
 
 **Edit rotation** lets you reroll a post, **Reset assigned people**, then **Finish and post**.
@@ -56,7 +56,7 @@ Use `force` to replace a day that already has a train. **Edit train** changes a 
 ## What you'll see and where to get help
 
 - **Assigned in game ✅** DMs each rider their seat; marking a city assigned DMs its players their post.
-- **📊 Reports** on the officer panel shows who's waiting for a turn. See [**DC Dark Legion reports**](/guides/dcdl-reports/).
+- The reports under **🚂 Train** and **🛡️ Guardian** show who's waiting for a turn. See [**DC Dark Legion reports**](/guides/dcdl-reports/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

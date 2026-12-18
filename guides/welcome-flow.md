@@ -35,7 +35,7 @@ Premium adds questions (see [**Welcome questions and answers**](/guides/welcome-
 
 ## How to set it up
 
-1. On the **Panels** tab of `/guild-settings show`, open **👋 Welcome flow**.
+1. On the **Members** tab of `/guild-settings show`, open **👋 Welcome flow**.
 2. Press **Channel and intro** to choose the channel.
 3. Add steps from the **➕ Add a step** menu.
 4. Press **📤 Post it.**

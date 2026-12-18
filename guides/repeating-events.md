@@ -39,12 +39,10 @@ On the editor's **Schedule** tab, set **Recurrence** to **Weekly**, **Biweekly**
 
 ### Skipping a week
 
-Use `/event-skip`:
+1. Open the event in the editor and press **⏭️ Skip a week** on the **Schedule** tab.
+2. Pick the date. Picking a skipped date brings it back.
 
-- `next` skips the next one.
-- `date` skips a particular date.
-- `list` shows what's coming and what's skipped.
-- `undo` brings a skipped date back.
+**Another date…** skips one further ahead.
 
 ### Cancelling
 

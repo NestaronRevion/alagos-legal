@@ -37,9 +37,11 @@ Tracks Gotham and Krypton Rush seasons and who's eligible for a Red Box from **c
 1. On the Battle for Gotham post, press **🎁 Award BfG Box**.
 2. Pick the player from the eligible list.
 
+Not given on the day? Open the season under **🏙️ Gotham** on the officer panel and press **🎁 Give Red Box**.
+
 ### Krypton Rush (AKR)
 
-1. **📊 Reports** on the officer panel → **⚡ AKR season**, and pick the season.
+1. **⚡ Krypton Rush** on the officer panel, and pick the season.
 2. Press **🎁 Record AKR result, then award** and choose the tier and placement.
 3. Press **🎁 Award Red Boxes (N left)** and tick the players.
 
@@ -47,7 +49,7 @@ Tracks Gotham and Krypton Rush seasons and who's eligible for a Red Box from **c
 
 ### A box given by mistake
 
-1. Open the season's report (**📊 Reports** → **Gotham season** or **AKR season**).
+1. Open the season under **🏙️ Gotham** or **⚡ Krypton Rush**.
 2. Press **↩️ Remove an award** and pick it (last 7 days only).
 3. Type why, then **Submit**.
 
@@ -55,11 +57,9 @@ Tracks Gotham and Krypton Rush seasons and who's eligible for a Red Box from **c
 
 Usually nothing is needed. If something looks wrong:
 
-- `/gotham-season list`: each season's dates, events and boxes.
-- `/gotham-season link`: attaches a season's Battle for Gotham.
-- `/gotham-season create`: adds a season by hand.
-- `/gotham-season delete`: removes a season with no boxes given.
-- `/akr-season list` and `/akr-season set-start`: the AKR seasons, and when season 1 began.
+- **🏙️ Gotham** → **➕ New season**: adds a season by hand.
+- On a season, **🔗 Link its opener** attaches its Battle for Gotham, and **🗑️ Delete season** removes one with no boxes given.
+- **⚡ Krypton Rush** → **📅 Season start date**: when season 1 began.
 
 ## What you'll see and where to get help
 

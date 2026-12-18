@@ -31,12 +31,12 @@ A new server gets Premium free for 30 days. Premium is also sometimes sold for 3
 
 ## How to use them
 
-1. **A trial code:** press **🎟️ Redeem a code** on `/tier view`.
-2. **A Premium pass:** whoever bought it presses **🎟️ Apply my Premium pass** on `/tier view` in that server. They need to be able to change its settings.
+1. **A trial code:** press **🎟️ Redeem a code** on `/subscription`.
+2. **A Premium pass:** whoever bought it presses **🎟️ Apply my Premium pass** on `/subscription` in that server. They need to be able to change its settings.
 
 ## What you'll see and where to get help
 
-`/tier view` shows the date Premium runs until. See [**Plans and limits**](/guides/plans/).
+`/subscription` shows the date Premium runs until. See [**Plans and limits**](/guides/plans/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

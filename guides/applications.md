@@ -32,7 +32,7 @@ People apply to join through Alagos. Each application is posted for your officer
 
 ### Making a form
 
-1. `/guild-settings show` → **Panels** tab → **📝 Applications** → **➕ New form**.
+1. `/guild-settings show` → **Members** tab → **📝 Applications** → **➕ New form**.
 2. **✏️ Settings**: the name, the officer channel applications go to, and the wait before re-applying after a Deny.
 3. **❓ Questions**: one a line. End a line with **(optional)** if it can be left blank.
 4. Pick **the roles an approval gives** in the menu.

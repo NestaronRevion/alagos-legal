@@ -24,7 +24,7 @@ Every player keeps the same Gotham job each week: City Hall, a cannon team, or R
 
 ## How it works
 
-- Ultimate (UBG) and Battle for Gotham (BfG) teams are kept separately. `/teams` commands take `type:` (Ultimate by default).
+- Ultimate (UBG) and Battle for Gotham (BfG) teams are kept separately. **🔀** on the teams screen switches between them.
 - You need **Post team assignments** (officers by default).
 - **Free**: you set the teams by hand. Players with no job are listed under **🙋 Not on a team yet**.
 - **Premium**: the post also places newcomers where there's room.
@@ -33,7 +33,7 @@ Every player keeps the same Gotham job each week: City Hall, a cannon team, or R
 
 ### By hand
 
-1. Run `/teams show` and press **✏️ Assign players**.
+1. On the officer panel, open **🏙️ Gotham** → **👥 Teams** and press **✏️ Assign players**.
 2. Pick a job: **City Hall**, **Cannon Team A** to **F**, or **Reserves**.
 3. Open a range of names. Tick to put someone in the job, untick to take them off.
 
@@ -44,7 +44,7 @@ Every player keeps the same Gotham job each week: City Hall, a cannon team, or R
 
 ### Looking after the teams
 
-`/teams show` lists the teams, their power, who's pinned, and who's not on a team.
+The teams screen lists the teams, their power, who's pinned, and who's not on a team.
 
 - **🧹 Remove inactive players**: takes inactive players off their jobs.
 - **📌 Pin a player**: keeps them in their job through every rebuild.

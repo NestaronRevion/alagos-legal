@@ -50,7 +50,7 @@ In `/guild-settings show`, open the **DC Dark Legion** tab and press **✏️ Ed
 
 1. Create a Gotham event and set its type to **Gotham Events** in the editor.
 2. On its **Notifications** tab, set the **Team Post** time.
-3. Set the teams with `/teams show` → **✏️ Assign players**.
+3. Set the teams: **🏙️ Gotham** on the officer panel → **👥 Teams** → **✏️ Assign players**.
 
 ## What you'll see and where to get help
 

@@ -30,8 +30,8 @@ Choose what happens when people join and leave your server.
 
 ## How to set it up
 
-1. Run `/guild-settings show` and open the **Features & limits** tab.
-2. Press **👥 Members** and choose what happens on leaving and joining.
+1. Run `/guild-settings show` and open the **Members** tab.
+2. Press **👥 Joining and leaving** and choose what happens on leaving and joining.
 
 ## What you'll see and where to get help
 

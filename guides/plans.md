@@ -29,11 +29,11 @@ Your plan decides how much of Alagos your server can use. The **Free** plan allo
 
 ## How to check your plan
 
-1. Run `/tier view`.
+1. Run `/subscription`, or press **💳 Subscription** on the **Overview** tab of `/guild-settings show`.
 
 ## What you'll see and where to get help
 
-`/tier view` shows your plan and what you're using.
+It shows your plan, what you're using, and how to subscribe.
 
 See [**Free trial and Premium passes**](/guides/trials-and-passes/) and [**What Alagos can do**](/guides/what-alagos-can-do/).
 

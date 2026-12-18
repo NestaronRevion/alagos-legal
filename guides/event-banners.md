@@ -36,7 +36,7 @@ On the editor's **Core Info** tab, pick **By event type** (the default), **No ba
 
 ### Adding your own
 
-1. Open `/guild-settings show` → **Features & limits** → **🖼️ Banners**.
+1. Open `/guild-settings show` → **Events** → **🖼️ Banners**.
 2. Press **⬆️ Upload** (JPG, PNG, GIF or WEBP, up to 10 MB; wide 3:1 images look best), or **🔗 Add by link**.
 3. Pick one of yours to rename or delete it.
 

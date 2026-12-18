@@ -47,7 +47,7 @@ On the game's tab, press **👤 Who adds characters**: **Members add their own**
 2. Pick a template by name.
 3. Give the date and time.
 
-To change the size, edit the slots in the event editor (**Signups** → [**Role slots**](/guides/role-slots/)). Make your own templates in **📋 Event templates** on the **Features & limits** tab.
+To change the size, edit the slots in the event editor (**Signups** → [**Role slots**](/guides/role-slots/)). Make your own templates in **📋 Event templates** on the **Events** tab.
 
 ### Coming from Raid-Helper (free)
 

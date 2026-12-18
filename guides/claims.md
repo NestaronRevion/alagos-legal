@@ -34,7 +34,7 @@ A claim links a player on the roster to a Discord account. Members ask with `/cl
 
 On the request, press **✅ Approve**, **✖️ Deny** or **📝 Deny with reason**.
 
-`/claim-requests` lists the requests still waiting.
+**🪪 Character claims** on the roster lists the requests still waiting.
 
 ### The Claim tab
 

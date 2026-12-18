@@ -31,7 +31,7 @@ A player only gets credit for an event once an officer confirms they were there.
 
 ## How to record attendance
 
-1. Press **📋 Attendance** on the event's post or its start message, or run `/attendance-start`.
+1. Press **📋 Attendance** on the event's post or its start message. Or on the officer panel: **📅 Event management** → **✅ Record attendance**, and pick the event.
 2. Tick who came (below).
 3. Press **✅ Finish & Save**.
 

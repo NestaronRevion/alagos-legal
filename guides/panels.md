@@ -25,8 +25,12 @@ Two messages with buttons, so people press a button instead of typing commands.
 ## How it works
 
 - **Member panel**: **My profile**, **Claim my character**, **Send feedback** and **Help**. Put it where members can see it.
-- **Officer panel**: **New event**, **Events**, **Record attendance**, **Roster**, **Claim requests**, **Feedback**, [**Reports**](/guides/reports/), **Settings**, plus your game's buttons. Put it where only officers can see it.
-- Each button opens privately for whoever pressed it.
+- **Officer panel**: put it where only officers can see it.
+  - **Events**: **➕ New event**, **📅 Event management** (upcoming events, attendance, past events, templates) and **📢 Announcements**.
+  - **Member management**: **👥 Roster** (with the character claims) and **💬 Feedback**.
+  - Your game's buttons. DC Dark Legion: **🏙️ Gotham**, **⚡ Krypton Rush**, **🚂 Train** and **🛡️ Guardian**.
+  - **📊 Reports** and **⚙️ Settings**. **💰 Loot** and **🏆 Championships** appear once you use them.
+- Each button opens privately, and shows only what that person may use.
 
 ## How to set it up
 

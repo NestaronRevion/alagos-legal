@@ -46,7 +46,8 @@ Shows who's been turning up, what past events looked like, who has gone quiet, a
 ### Everyday reports
 
 - **💤 Who's gone quiet**: active players by time since they last attended.
-- **📅 What's scheduled**: the next 7 days of events. **🔧 Re-arm** fixes any that didn't post or lost their reminders (needs **Manage events**).
+- **📅 What's scheduled**: the next 7 days of events. **🔧 Fix** appears when some won't send their reminder or start post (needs **Manage events**).
+- **🔎 Audit trail**: who changed what (needs **View the audit log**).
 
 ## What you'll see and where to get help
 

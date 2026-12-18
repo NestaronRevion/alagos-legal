@@ -32,13 +32,13 @@ description: "Who has outgrown their job, and the Emergency Response Team."
 
 ### Drift
 
-1. Run `/teams drift`.
+1. On the teams screen (**🏙️ Gotham** → **👥 Teams**), press **📈 Drift**.
 2. Press a numbered button to swap that pair.
 3. Change the threshold and patience on the **DC Dark Legion** tab of `/guild-settings show` → **✏️ Edit numbers**.
 
 ### The ERT
 
-1. Run `/teams ert` to add or remove people.
+1. On the teams screen, press **🚨 ERT** to add or remove people.
 2. **↩ Let the bot pick again** hands it back (Premium).
 3. Set the sizes on the **DC Dark Legion** tab of `/guild-settings show`.
 

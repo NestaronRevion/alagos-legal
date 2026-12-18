@@ -31,7 +31,7 @@ Counts how long each side has held City Hall in an Ultimate or Battle for Gotham
 
 ## How to use it
 
-1. **Get a panel.** Set **Battle Tracker** and **Battle Call-outs** in `/guild-settings show` → **DC Dark Legion** → **✏️ Edit channels**, and it posts when a Gotham event starts. Or run `/battle-tracker panel` (mark it **test** to practise).
+1. **Get a panel.** Set **Battle Tracker** and **Battle Call-outs** in `/guild-settings show` → **DC Dark Legion** → **✏️ Edit channels**, and it posts when a Gotham event starts. Or press **🏙️ Gotham** → **⚔️ Battle tracker** on the officer panel (tick **Practice match** to practise).
 2. **During the match**, press **🟢 WE TOOK CH** or **🔴 THEY TOOK CH** at each capture. **⏱ MISSED** for one you didn't see, **↶ UNDO** to take back a press, **▶ MATCH START** if the clock didn't start.
 3. **From 20:00**, press each Nexus's speed (**100% / 75% / 50% / 0%**) every time the game shows it change.
 4. **Times wrong?** Press **✏️ CORRECT** and type both totals as the game shows them.
