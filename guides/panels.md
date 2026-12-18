@@ -39,6 +39,8 @@ Two messages with buttons, so people press a button instead of typing commands.
 
 ## What you'll see and where to get help
 
+![An officer panel](/guides/images/panel-officer.png)
+
 Want your own buttons? See [**Custom panels**](/guides/custom-panels/).
 
 Questions? Ask on the Alagos support server.
