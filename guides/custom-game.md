@@ -38,6 +38,8 @@ Sets up a game Alagos doesn't have, for your server only: members sign up by cla
 5. Pick from **Add a character detail…** for anything else you track. Choose who changes it and whether the roster shows it.
 6. Press **Make an event template**. It starts with your roles.
 
+![The Games screen](/guides/images/setup-games.png)
+
 To change it later: `/guild-settings show` → **Games** → your game → **🛠️ Set up your game**.
 
 ## What you'll see and where to get help

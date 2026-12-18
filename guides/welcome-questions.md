@@ -27,7 +27,7 @@ Ask newcomers questions in the welcome flow. An answer can give a role, show a m
 - A question is answered by picking an answer, picking or typing one under **✏️ Other…**, or typing (up to 500 characters).
 - Don't ask for anything personal, such as an email address or a real name.
 - Removing a question deletes its answers.
-- **🔔 Tell the officers**: pick which answers post a notice in the Officer Log (else the Audit Log), such as a Yes to "Are you an R4 or R5?". At most once a day per person.
+- **🔔 Tell the officers**: pick which answers post a notice in the Officer Log (else the Problems channel), such as a Yes to "Are you an R4 or R5?". At most once a day per person.
 
 ## How to use it
 

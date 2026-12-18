@@ -35,7 +35,7 @@ A few quick steps, and you can schedule events.
 3. **Timezone**: press **✅ Keep**, or pick yours.
 4. **Your game** (optional): pick the game your server is for, or **No game in particular**. Not listed? Press **📝 Request a game**, or set it up yourself with **🛠️ Custom game** (Premium). More than one game? Pick your main one; add others any time by picking the game on **New event**, or in `/guild-settings show` → **Games**.
 5. **Events channel**: pick where events are posted, or press **🪄 Make a channel for me**. Members must be able to see it.
-6. **Problems channel** (the Audit Log): pick a channel, or press **🪄 Make a channel for me**. Keep it to admins.
+6. **Problems channel**: pick a channel, or press **🪄 Make a channel for me**. Keep it to admins.
 
 That's it. Press **➕ New event** to make your first one.
 

@@ -37,7 +37,7 @@ Alagos needs the **Manage Channels** permission. If it's missing, the button sho
 
 ## How to set it up
 
-1. In /setup, press **🪄 Make a channel for me** on the events and Audit Log steps.
+1. In /setup, press **🪄 Make a channel for me** on the Events channel and Problems channel steps.
 2. For the rest, open **⚙️ More options** → the channels step, press **🪄 Make channels** and tick the ones you want.
 
 You can rename the channels or move the category.

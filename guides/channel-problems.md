@@ -25,7 +25,7 @@ When Alagos can't post in a channel, it tells you what's missing and how to fix 
 ## How it works
 
 - Alagos needs **View Channel**, **Send Messages**, **Embed Links**, **Attach Files** and **Read Message History** in every channel it posts in.
-- When a post is blocked, Alagos tries 3 times, then tells you once in your Audit Log (or Officer Log): which channel and what's missing.
+- When a post is blocked, Alagos tries 3 times, then tells you once in your Problems channel (or Officer Log): which channel and what's missing.
 - If it can't post in either log, it DMs the server owner.
 
 ## How to fix it

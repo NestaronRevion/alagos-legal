@@ -37,6 +37,8 @@ Two messages with buttons, so people press a button instead of typing commands.
 1. Open `/guild-settings show` → **Panels**.
 2. For each panel, pick the channel and tick the buttons you want.
 
+![The Panels screen](/guides/images/setup-panels-tab.png)
+
 ## What you'll see and where to get help
 
 ![An officer panel](/guides/images/panel-officer.png)
