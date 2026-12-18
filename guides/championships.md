@@ -34,7 +34,7 @@ Results after each round, incident reports, penalties and the standings. An admi
 
 ### Results after a round
 
-1. On the round's post, press **🏁 Results**, then the session.
+1. On the round's post, press **🏁 Enter results**, then the session.
 2. Type the finishing order, one car a line: a car number or driver's name, with a time after it if you have one ("12 1:02:33.4").
 3. Below that, list retirements, and anyone disqualified or who didn't start ("#7 dsq").
 4. Check the preview and press **Save results**.

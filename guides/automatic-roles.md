@@ -29,7 +29,7 @@ The rules you can add:
 - **On the roster**: a member whose character claim is approved.
 - **Plays a game**: a member with a character in that game.
 - **On leave** (Premium): while they're marked on leave.
-- **A game detail** (Premium): for example one role per DC Dark Legion rank. Add a rule for each value.
+- **A game detail** (Premium): for example one role per DC Dark Legion rank. Add one for each value.
 
 Good to know:
 
@@ -40,8 +40,8 @@ Good to know:
 
 ## How to set it up
 
-1. Run `/guild-settings show`, open the **Roles** tab, then **🤖 Automatic roles**.
-2. Press **➕ Add a rule** and choose who gets it and which role.
+1. Open `/guild-settings show` → **Roles** → **🤖 Automatic roles**.
+2. Press **➕ Add automatic role** and choose who gets it and which role.
 3. Check how many people it goes to, then confirm.
 
 ## What you'll see and where to get help

@@ -34,7 +34,7 @@ Tells Alagos which of your channels to use for events, logs, claims and feedback
 
 ## How to set them
 
-1. Run `/guild-settings show` and open the **Channels** tab.
+1. Open `/guild-settings show` → **Channels**.
 2. Press a button and pick a channel for each kind. Leave one empty to clear it.
 
 ## What you'll see and where to get help

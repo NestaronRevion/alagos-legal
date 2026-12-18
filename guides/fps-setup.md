@@ -33,22 +33,22 @@ For shooter and esports clans: Counter-Strike 2, Valorant, Overwatch 2, Marvel R
 
 ### Switch it on
 
-1. Run `/guild-settings modules` and press **Switch on** beside **Competitive/PvP (FPS & Esports)**.
-2. Add other games' maps, or a new season's, in **📚 Game lists** on the game's settings tab.
+1. Open `/guild-settings show` → **Games** and pick **Competitive/PvP (FPS & Esports)** in **➕ Add a game…**.
+2. Add other games' maps, or a new season's, in **📚 Game lists** on the game's settings (`/guild-settings show` → **Games**).
 
 ### Scrims and matches
 
 1. Press **New event** and pick a template.
-2. After it, press **🏁 Result** on its post and enter the opponent and the maps ("Mirage 13-9", your score first).
+2. After it, press **🏁 Enter result** on its post and enter the opponent and the maps ("Mirage 13-9", your score first).
 
 ### A league or cup
 
-1. On the **Features & limits** tab, press **🏆 Championships**, then **➕ New championship**.
+1. On the game's settings, press **🏆 Championships**, then **➕ New championship**.
 2. Give a name, the game, and **Matches**.
 3. **✏️ Settings**: best of 1, 3 or 5, and how long before a reported result counts by itself.
 4. **👥 Teams**: each team's name, tag and players, captain first.
-5. **🗓️ Fixtures**: make the fixture list, or add matches yourself.
-6. **⚖️ Disputes**: the channel for disputed results.
+5. **🗓️ Match schedule**: press **Make fixtures**, or add matches yourself.
+6. **⚖️ Dispute settings**: the channel for disputed results.
 7. **📌 Post the standings**.
 
 **🏆 Playoffs** adds a knockout bracket or makes a cup on its own.

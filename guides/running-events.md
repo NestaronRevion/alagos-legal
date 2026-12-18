@@ -27,9 +27,9 @@ An event is a post members sign up for: a raid, a match, a meeting. You build it
 - You need **Manage events** (officers by default).
 - Times are in your server's timezone. Add `UTC` after the time to give it in UTC.
 - The editor has five tabs:
-  - **Core Info**: title, description, event type and banner.
+  - **Details**: title, description, event type and banner.
   - **Schedule**: channel, date and time, length, and whether it repeats.
-  - **Signups**: the answer buttons, limits, when sign-ups close, and attendance.
+  - **Sign-ups**: the answer buttons, limits, when sign-ups close, and attendance.
   - **Notifications**: a reminder, a role to ping, and a temporary role.
   - **✅ Review**: everything you set, to check before posting. ✏️ marks what isn't saved yet.
 
@@ -38,14 +38,14 @@ An event is a post members sign up for: a raid, a match, a meeting. You build it
 1. Press **➕ New event** on the officer panel, or run `/event-create`. Give a **title**, a **date** (`YYYY-MM-DD`) and a **time** (`HH:MM`, 24-hour).
 2. Make your changes on each tab. **Next ▶** takes you to the next one.
 3. On **✅ Review**, check everything. **👁️ Preview** shows you the post as members will see it.
-4. Press **📢 Post to channel** to post it, or **💾 Save** to keep it for later.
+4. Press **📢 Post event** to post it, or **💾 Save** to keep it for later.
 
 ### Sign-up options
 
-On the **Signups** tab:
+On the **Sign-ups** tab:
 
 - **Max attendees**: a limit on Will Attend. Blank for none.
-- **Signups close**: stops new answers at a set time.
+- **Sign-ups close**: stops new answers at a set time.
 - **Response labels**: renames the buttons, one per line. `Subs:10` gives one its own limit.
 - **Multi-Response**: members can pick more than one answer.
 - **Signup role**: only one role can sign up.

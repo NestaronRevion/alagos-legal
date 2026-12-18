@@ -31,11 +31,11 @@ Give an event set roles, like a raid's tanks, healers and DPS. Each role has a n
 
 ## How to set it up
 
-1. In the event editor, on the **Signups** tab, press **Edit** beside **Role slots**.
+1. In the event editor, on the **Sign-ups** tab, press **Edit** beside **Role slots**.
 2. Type one role a line, like `🛡️ Tank: 2`, or use **Start from** to load a ready-made set.
 3. Leave it empty to switch role slots off.
 
-To move people, press **👥 Roles** on the post. You can move someone into a role, onto the bench, or back to sign-up order.
+To move people, press **👥 Move players** on the post. You can move someone into a role, onto the bench, or back to sign-up order.
 
 ## What you'll see and where to get help
 

@@ -27,11 +27,11 @@ A player only gets credit for an event once an officer confirms they were there.
 - You need the **Record attendance** permission. Officers have it by default.
 - Players who signed up as Will Attend start out ticked.
 - Nothing is saved until **✅ Finish & Save**. Anyone unticked loses credit for that event.
-- You can change attendance for 7 days after an event. Change this with **Attendance Edit Window** on the **Features & limits** tab of `/guild-settings show`.
+- You can change attendance for 7 days after an event. Change this with **✏️ Threads & attendance** in `/guild-settings show` → **Events**.
 
 ## How to record attendance
 
-1. Press **📋 Attendance** on the event's post or its start message. Or on the officer panel: **📅 Event management** → **✅ Record attendance**, and pick the event.
+1. Press **📋 Record attendance** on the event's post or its start message. Or on the officer panel: **📅 Event management** → **✅ Record attendance**, and pick the event.
 2. Tick who came (below).
 3. Press **✅ Finish & Save**.
 

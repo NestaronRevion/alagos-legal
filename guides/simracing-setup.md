@@ -30,14 +30,14 @@ Championships for any sim: a grid with reserves, results, standings that update 
 
 ## How to set it up
 
-1. Run `/guild-settings modules` and press **Switch on** beside **Sim Racing**.
-2. **Features & limits** tab → **🏆 Championships** → **➕ New championship**. Give a name, the sim, and the round format.
+1. Open `/guild-settings show` → **Games** and pick **Sim Racing** in **➕ Add a game…**.
+2. On the game's settings, **🏆 Championships** → **➕ New championship**. Give a name, the sim, and the round format.
 3. **🏎️ Classes & teams**: classes such as "GT3: 20", and your teams.
 4. **🧮 Points**: pick the table.
 5. **👥 Entries**: each driver's number, team, class, and full-time, reserve or guest.
 6. **🗓️ Rounds**: make your events first (templates are ready), then add them.
 7. **✏️ Settings**: set it to **Running** when the season starts.
-8. **⚖️ Stewarding**: the stewards' channel, a decisions channel (optional), and the report window.
+8. **⚖️ Steward settings**: the stewards' channel, a decisions channel (optional), and the report window.
 9. Give stewards the **Steward championships** permission.
 10. Press **📌 Post the standings** in a channel drivers can see.
 

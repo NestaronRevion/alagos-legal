@@ -20,7 +20,7 @@ description: "On Premium, build the standing teams for you and set how they're b
 {% raw %}
 ## What it does
 
-On **Premium**, **⚙️ Build teams** builds the Gotham teams for you, and **📐 Composition rules** sets how they're built. Both are on the teams screen (**🏙️ Gotham** → **👥 Teams**).
+On **Premium**, **⚙️ Build teams** builds the Gotham teams for you, and **📐 Team rules** sets how they're built. Both are on the teams screen (**🏙️ Gotham** → **👥 Teams**).
 
 ## How it works
 
@@ -37,11 +37,11 @@ On **Premium**, **⚙️ Build teams** builds the Gotham teams for you, and **�
 ### Building the teams
 
 1. On the teams screen, press **⚙️ Build teams**.
-2. Press **✅ Create these assignments**.
+2. Press **✅ Save these teams**.
 
 ### Team rules
 
-1. On the teams screen, press **📐 Composition rules**.
+1. On the teams screen, press **📐 Team rules**.
 2. Change City Hall, the cannon teams and the team sizes.
 3. To change which cannons a team covers, press **Edit** and write one line a team, like `A: 1, 2 | South Side | a note`.
 

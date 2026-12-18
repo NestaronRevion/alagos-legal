@@ -33,8 +33,8 @@ From `/my-profile` you can go on leave, list your previous leagues and who refer
 ### Going on leave
 
 1. Run `/my-profile` and press **Change** beside **On leave**.
-2. Press **Set on leave**, or pick how many days you'll be away.
-3. Press **Clear leave** when you return.
+2. Press **I'm away**, or pick how many days you'll be away.
+3. Press **I'm back** when you return.
 
 ### Previous leagues and who referred you
 
@@ -44,11 +44,11 @@ Press **Edit** beside these, list your old leagues (separated by commas) and pic
 
 1. Open your game's tab and press **👤 My characters**.
 2. Pick one, then **✏️ Edit** or **⭐ Make my main**.
-3. Not on the roster yet? The **Core** tab may offer **➕ Add my character**.
+3. Not on the roster yet? The **About me** tab may offer **➕ Add my character**.
 
 ## What you'll see and where to get help
 
-Your leave shows on the **Core** tab. See also [**Your profile and notifications**](/guides/my-profile/).
+Your leave shows on the **About me** tab. See also [**Your profile and notifications**](/guides/my-profile/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

@@ -32,13 +32,13 @@ Alagos posts a message for you, once or on a repeat: a daily reset, a weekly rem
 
 ## How to create one
 
-1. Open **📢 Announcements** from `/guild-settings show` → **Features & limits**.
+1. Open **📢 Announcements** on the officer panel.
 2. Press **➕ New announcement**: the title (optional), the text, the channel, and a role to ping (optional). You can also have it delete the previous copy, or open a thread under each post.
-3. Press **🕒 Set when** and pick the first day, the time and the repeat.
+3. Press **🕒 Schedule** and pick the first day, the time and the repeat.
 
 ### Looking after them
 
-Open one to change its **✏️ Message** or **🕒 When**, **⏸ Pause / ▶ Resume** it, **📤 Send now**, or **🗑️ Delete** it.
+Open one to change its **✏️ Message** or **🕒 Schedule**, **⏸ Pause / ▶ Resume** it, **📤 Send now**, or **🗑️ Delete** it.
 
 ## What you'll see and where to get help
 

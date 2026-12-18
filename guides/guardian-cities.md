@@ -27,7 +27,7 @@ Guardian cities are the cities your league defends. Eligibility sets who the tra
 - Up to 25 cities. Each is either:
   - **Static**: one fixed city guardian; the rotation fills its other posts.
   - **Rotation**: a named group takes turns at all four posts.
-- **Retire** a city you no longer use. It keeps its history.
+- **Archive** a city you no longer use. It keeps its history.
 - Eligibility presets (free):
   - **Standard** (default): the last 7 days.
   - **Relaxed**: 14 days, and one attendance is enough to be Conductor.
@@ -39,13 +39,13 @@ Guardian cities are the cities your league defends. Eligibility sets who the tra
 
 ### Cities
 
-1. On the **DC Dark Legion** tab of `/guild-settings show`, press **🏙️ Guardian cities**.
+1. On the officer panel, open **🛡️ Guardian** and press **🏙️ Cities**.
 2. Press **➕ Add city** and give its name and city guardian.
 3. For a rotating city, press **Switch to rotation**, then **➕ Add members**.
 
 ### Who the rotations may pick
 
-1. On the same tab, press **🚂 Train eligibility** or **🛡️ Guardian eligibility**.
+1. On the officer panel, open **🚂 Train** or **🛡️ Guardian** and press **👥 Who can be picked**.
 2. Pick a preset, or press **✏️ Customise**.
 
 ## What you'll see and where to get help

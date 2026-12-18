@@ -29,8 +29,8 @@ Posts last week's attendance for officers on the day you choose. Needs a Communi
 
 ## How to set it up
 
-1. Run `/guild-settings show` and open the **Features & limits** tab.
-2. Press **📬 Weekly summary** and choose the day and channel.
+1. Open `/guild-settings show` → **Events**.
+2. Press **📬 Weekly attendance** and choose the day and channel.
 
 ## What you'll see and where to get help
 

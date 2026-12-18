@@ -32,7 +32,7 @@ A template is a ready-made event. Start from one and fill in only the title, dat
 
 1. Open `/guild-settings show` → **Events** → **📋 Event templates**.
 2. Press **➕ New template**.
-3. Fill in **Name & type**, **Timing**, **Sign-ups** and **Extras**.
+3. Fill in **Name & type**, **Schedule details**, **Sign-ups** and **Banner & roles**.
 
 To use one, press **New event** on the officer panel and pick it. `/event-create` takes a **template** too.
 

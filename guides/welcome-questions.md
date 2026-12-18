@@ -33,11 +33,11 @@ Ask newcomers questions in the welcome flow. An answer can give a role, show a m
 
 1. In the **👋 Welcome flow** setup, choose **➕ Add a step**, add a question and choose how it's answered.
 2. To be told about an answer, open the question, press **🔔 Tell the officers** and tick the answers.
-3. Press **📋 Answers** to read the answers.
+3. Press **📋 See answers** to read the answers.
 
 ## What you'll see and where to get help
 
-**📋 Answers** shows who answered what, newest first, with **📄 Export CSV**. See [**The welcome flow**](/guides/welcome-flow/).
+**📋 See answers** shows who answered what, newest first, with **📄 Export CSV**. See [**The welcome flow**](/guides/welcome-flow/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

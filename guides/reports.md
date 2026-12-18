@@ -26,7 +26,7 @@ Shows who's been turning up, what past events looked like, who has gone quiet, a
 
 - You need **Open the reports** (officers by default).
 - Reports open only for you.
-- Free looks back 30 days. Premium sees all history and can **📄 Export CSV**.
+- Free looks back 30 days. Premium sees all history and can **📄 Export**.
 - Attendance reports count only events whose attendance was saved.
 
 ## How to use it
@@ -46,8 +46,8 @@ Shows who's been turning up, what past events looked like, who has gone quiet, a
 ### Everyday reports
 
 - **💤 Who's gone quiet**: active players by time since they last attended.
-- **📅 What's scheduled**: the next 7 days of events. **🔧 Fix** appears when some won't send their reminder or start post (needs **Manage events**).
-- **🔎 Audit trail**: who changed what (needs **View the audit log**).
+- **📅 What's scheduled**: the next 7 days of events. **🔧 Fix missing reminders** appears when some won't send their reminder or start post (needs **Manage events**).
+- **🔎 Change history**: who changed what. **🔍 Filter** narrows it (needs **View the audit log**).
 
 ## What you'll see and where to get help
 

@@ -31,10 +31,10 @@ Each game chooses who adds characters: members themselves, members with an offic
 
 ## How to set it up
 
-1. Run `/guild-settings show` and open the game's tab.
+1. Open `/guild-settings show` → **Games** → the game.
 2. Press **👤 Who adds characters** and pick one.
 
-To change a player's characters yourself: open the player in `/roster`, go to the **Claim** tab, and press **👤 Characters**.
+To change a player's characters yourself: open the player in `/roster`, go to the **Discord link** tab, and press **👤 Characters**.
 
 ## What you'll see and where to get help
 

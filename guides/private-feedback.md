@@ -28,7 +28,7 @@ Chooses the one leader who receives anonymous feedback marked **Leader only**.
 
 ## How to set it up
 
-1. Run `/guild-settings show`. On the **Overview** tab, press **🔒 Private feedback**.
+1. Open `/guild-settings show` → **Feedback** → **🔒 Leader-only feedback**.
 2. Pick the leader.
 
 ## What you'll see and where to get help

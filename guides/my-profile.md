@@ -24,7 +24,7 @@ description: "Your profile, the messages Alagos sends you, and your loot points.
 
 ## How it works
 
-- **Core** tab: your attendance over the last 30 days, leave, previous leagues and referral.
+- **About me** tab: your attendance over the last 30 days, leave, previous leagues and referral.
 - **A tab for your game**, if your server plays one Alagos supports.
 - **Notifications** tab: which messages Alagos DMs you. All start **on**: event reminders, event moved or cancelled, off the bench, claim decisions, problems fixed, and (DC Dark Legion) train seat and Guardian post.
 - Not claimed your character yet? You can still set notifications. The rest needs [**Claiming your character**](/guides/claiming/) first.
@@ -33,16 +33,16 @@ description: "Your profile, the messages Alagos sends you, and your loot points.
 ## How to use it
 
 1. Run `/my-profile`, or press **My profile** on the member panel.
-2. On **Notifications**, press **✏️ Choose notices** to pick what you get.
+2. On **Notifications**, press **✏️ Choose notifications** to pick what you get.
 3. **🌙 Quiet hours**: press **Change** and give two times, such as 22:00 and 08:00.
 4. **⏸️ Pause all** stops every message until you press **▶ Resume**.
 5. Your DMs must be open: right-click the server icon → **Privacy Settings** → turn on **Direct Messages**.
 
-Each message has **Stop these** to switch that kind off.
+Each message has a button to stop that kind, such as **Stop event reminder DMs**.
 
 ## What you'll see and where to get help
 
-- **Loot points**: the **Core** tab shows your balance in each pool. **History** shows every line and the items you got.
+- **Loot points**: the **About me** tab shows your balance in each pool. **Loot history** shows every line and the items you got.
 - **DC Dark Legion** tab: your power and rank, **Train seats** and **Events and Krypton Rush times**.
 
 Going on leave and your alts: see [**Leave and your characters**](/guides/leave-and-characters/).

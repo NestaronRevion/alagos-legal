@@ -30,7 +30,7 @@ Add your driver, enter a championship, sign up for rounds, and report incidents.
 ## How to race
 
 1. **Add your driver**: **My profile** → **Sim Racing** tab. Give your name as it shows in the sim, your nationality and car number, and your Steam id, iRacing customer id, or EA, PSN or Xbox name. Your results are matched by these.
-2. **Enter**: press **📝 Enter** on the standings post and ask for a number, team and class. An officer approves it. Entries closed? Ask an officer.
+2. **Enter**: press **📝 Enter championship** on the standings post and ask for a number, team and class. An officer approves it. Entries closed? Ask an officer.
 3. **Sign up for a round**: press your class's button on the round's post. Can't make it? Press **Won't attend** so a reserve gets your seat.
 4. **Report an incident**: press **🚩 Report an incident** on the round's post. Give the session, the cars or drivers, when and what happened, and a video link if you have one.
 

@@ -39,7 +39,7 @@ A role given to everyone signed up for an event and taken away afterwards. Use i
 
 ## What you'll see and where to get help
 
-Templates can carry it too, under **Extras**. See [**Role slots**](/guides/role-slots/) and [**Event templates**](/guides/event-templates/).
+Templates can carry it too, under **Banner & roles**. See [**Role slots**](/guides/role-slots/) and [**Event templates**](/guides/event-templates/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

@@ -37,7 +37,7 @@ Nobody can bid more than they have. In DKP the winner pays; in EPGP the item's G
 
 ### Putting an item up
 
-1. Press **🎁 Put up an item** on the pool's screen.
+1. Press **🎁 Post an item** on the pool's screen.
 2. Give the item's name, price, the event, and the channel (blank: the event's channel).
 
 ### Awarding
@@ -50,7 +50,7 @@ Nobody can bid more than they have. In DKP the winner pays; in EPGP the item's G
 ### Tokens
 
 1. Tick **It's a token** when you put it up.
-2. After the award, the winner or an officer presses **✏️ Piece taken** and types the piece.
+2. After the award, the winner or an officer presses **✏️ Token/gear exchange** and types the piece.
 
 ## What you'll see and where to get help
 

@@ -33,7 +33,7 @@ Free keeps 5 of your own event types and 3 of your own event templates. If you h
 
 1. Press **📌 Choose what to keep** on the notice in your log channel, or on **🏷️ Event types** or **📋 Event templates** in `/guild-settings show` → **Events**.
 2. Pick your event types and templates from the menus.
-3. Press **💾 Save**, check the list, then press **Keep these**.
+3. Press **💾 Save**, check the list, then press **Yes, keep these**.
 
 You can choose before Premium ends, from the notice 3 days before. You can change that choice until Premium ends.
 

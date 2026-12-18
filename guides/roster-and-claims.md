@@ -44,11 +44,11 @@ Press **Add** and type the in-game name exactly as the game shows it.
 
 ### The player editor
 
-The **Core** tab has the name, active, on leave, previous leagues and referrer. Your game adds its own tab (power and rank, or class and spec).
+The **Details** tab has the name, active, on leave, previous leagues and referrer. Your game adds its own tab (power and rank, or class and spec).
 
 1. **Active** and **On leave** save at once.
 2. For anything else, press **Review changes**.
-3. Press **Confirm save**.
+3. Press **Save changes**.
 
 ### When a member leaves the server
 

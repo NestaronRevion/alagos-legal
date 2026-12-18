@@ -27,14 +27,14 @@ Event posts show the time in your own timezone and who has signed up. You answer
 - Some events allow more than one answer ("Multiple responses allowed"). Each button turns that answer on or off.
 - **Events with roles** (Tank, Healer, DPS): you're in, or on that role's **bench**. You move up when someone drops out, and Alagos DMs you.
 - If you can't sign up, Alagos tells you why.
-- **✏️ Edit Event**, **📝 Edit Template** and **📋 Attendance** are for officers.
+- **✏️ Edit event**, **📝 Edit the series** and **📋 Record attendance** are for officers.
 - **Repeating events**: each week is a new post. Sign up again each time.
 
 ## How to sign up
 
 1. Press a button under the event: usually ✅ **Will Attend**, 🔶 **Tentative** or ⛔ **Won't Attend**.
 2. Changed your mind? Press a different one.
-3. **🔔 Notices** on the confirmation turns off reminders for this event only. For every event, use `/my-profile`.
+3. **🔔 Reminders** on the confirmation turns off reminders for this event only. For every event, use `/my-profile`.
 
 ### Events with roles
 

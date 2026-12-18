@@ -28,7 +28,7 @@ Renames what Alagos calls your group ("League" for DC Dark Legion, "Guild" with 
 
 ## How to set it up
 
-1. Run `/guild-settings show`. On the **Overview** tab, press **✏️ What kind of group**.
+1. Open `/guild-settings show` → **Server setup** → **✏️ Group type**.
 2. Type the name.
 
 ## What you'll see and where to get help

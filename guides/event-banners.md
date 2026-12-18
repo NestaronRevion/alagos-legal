@@ -32,12 +32,12 @@ The banner is the picture at the top of an event's post. Built-in banners are fr
 
 ### Picking a banner
 
-On the editor's **Core Info** tab, pick **By event type** (the default), **No banner**, a built-in, or one of your own. Templates have the same choice under **Extras**.
+On the editor's **Details** tab, pick **By event type** (the default), **No banner**, a built-in, or one of your own. Templates have the same choice under **Banner & roles**.
 
 ### Adding your own
 
 1. Open `/guild-settings show` → **Events** → **🖼️ Banners**.
-2. Press **⬆️ Upload** (JPG, PNG, GIF or WEBP, up to 10 MB; wide 3:1 images look best), or **🔗 Add by link**.
+2. Press **⬆️ Upload banner** (JPG, PNG, GIF or WEBP, up to 10 MB; wide 3:1 images look best), or **🔗 Add by link**.
 3. Pick one of yours to rename or delete it.
 
 ## What you'll see and where to get help

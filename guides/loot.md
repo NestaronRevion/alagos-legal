@@ -37,7 +37,7 @@ Alagos keeps your loot in **pools**. Each pool uses one system. Points systems a
 
 ## How to set it up
 
-1. Run `/guild-settings show` → **Features & limits** → **💰 Loot pools**.
+1. Open `/guild-settings show` → **💰 Loot pools**.
 2. Press **➕ New pool** and give a name and a system.
 
 ### Points for attendance

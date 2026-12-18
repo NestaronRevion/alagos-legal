@@ -30,7 +30,7 @@ Your own button panels, for a raid team, recruitment or your stewards. Free allo
 
 ## How to create one
 
-1. Run `/guild-settings show`, open the **Panels** tab, then **🧩 Custom panels**.
+1. Open `/guild-settings show` → **Panels** → **🧩 Custom panels**.
 2. Press **➕ New panel** and give it a name, a title and a short text.
 3. Press **➕ Add buttons**. Pick a button to move, rename or remove it.
 4. Press **🔒 Who may press it** to limit it to certain roles.

@@ -30,9 +30,9 @@ Raid and Fractals sign-ups by squad role and build, characters with their profes
 
 ## How to set it up
 
-1. Run `/guild-settings modules` and press **Switch on** beside **Guild Wars 2**.
+1. Open `/guild-settings show` → **Games** and pick **Guild Wars 2** in **➕ Add a game…**.
 2. Press **New event** and pick a template.
-3. Coming from Raid-Helper? Press **📥 Import from Raid-Helper** on the **Features & limits** tab.
+3. Coming from Raid-Helper? Open `/guild-settings show` → **Server setup** and press **📥 Import from Raid-Helper**.
 
 ## What you'll see and where to get help
 

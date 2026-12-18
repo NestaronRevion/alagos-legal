@@ -31,7 +31,7 @@ Two free ways to hand out loot without points. In a **loot council**, officers d
 
 ### Loot council
 
-1. Press **🎁 Put up an item** (see [**Loot posts and bidding**](/guides/loot-posts/)).
+1. Press **🎁 Post an item** (see [**Loot posts and bidding**](/guides/loot-posts/)).
 2. Members press **🙋 I want it** and choose what for.
 3. Award it and type the reason.
 

@@ -33,8 +33,8 @@ Change how Alagos looks and talks in your server only. Premium.
 
 ## How to set it up
 
-1. Run `/guild-settings show` and press **🎨 Alagos's look and voice** on the **Overview** tab.
-2. Press **🖼️ Change the look** to upload a picture or banner, or write a bio.
+1. Open `/guild-settings show` → **Server setup** → **🎨 Alagos's look and voice**.
+2. Press **🖼️ Picture, banner, bio** to upload a picture or banner, or write a bio.
 3. Pick a voice from the menu. For your own, pick **Your own lines**, then write them with the **✏️** buttons.
 
 To rename Alagos, right-click it in the member list and choose **Change Nickname**.

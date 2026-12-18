@@ -32,9 +32,9 @@ Before the raid, everyone reserves an item. When it drops, those who reserved it
 ## How to use it
 
 1. Set up a soft reserve pool (see [**Loot systems and points**](/guides/loot/)).
-2. Press **📝 Open reserves** on the pool's screen, and choose the event and a channel.
-3. Members press **📝 Reserve** and type the item.
-4. When an item drops, press **🎁 Put up an item** for that event.
+2. Press **📝 Start reserves** on the pool's screen, and choose the event and a channel.
+3. Members press **📝 Set reserve** and type the item.
+4. When an item drops, press **🎁 Post an item** for that event.
 5. Reservers press **🎲 Roll**, or you press **🎲 Roll for the reservers**.
 
 ## What you'll see and where to get help

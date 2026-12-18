@@ -34,7 +34,7 @@ Has Alagos remove an event's messages from the channel after it ends. Off by def
 
 ## How to set it up
 
-1. Open `/guild-settings show` → **Events** → **🧹 After an event ends**.
+1. Open `/guild-settings show` → **Events** → **🧹 Clean up old posts**.
 2. Pick what to remove and when.
 3. To clear the whole channel, confirm by typing the channel's name.
 

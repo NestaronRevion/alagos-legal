@@ -27,15 +27,15 @@ Running a league of teams week to week, once it's set up (see [**Competitive/PvP
 - Captains report results and the other team confirms. An officer's result counts at once.
 - A disputed result goes to your stewards' channel and doesn't count until settled.
 - Playoff matches never change the league table.
-- In-house **Balanced by rank** and **📈 Ladder** are Premium.
+- In-house **Balanced by rank** and **📈 Win-loss ladder** are Premium.
 
 ## How to run it
 
 ### Fixtures
 
-In the championship, **🗓️ Fixtures** shows one week at a time.
+In the championship, **🗓️ Match schedule** shows one week at a time.
 
-- **Make the fixture list** pairs every team with every other, a week apart.
+- **Make fixtures** pairs every team with every other, a week apart.
 - **Add a match** adds one by hand.
 
 ### Entering or fixing a result
@@ -46,12 +46,12 @@ In the championship, **🗓️ Fixtures** shows one week at a time.
 
 ### Settling a dispute
 
-On the card: **✏️ Set the result**, **✅ Keep the reported result**, or **⚖️ Give a penalty**.
+On the card: **✏️ Decide the score**, **✅ Keep the score**, or **⚖️ Give a penalty**.
 
 ### Playoffs
 
 1. **🏆 Playoffs** in the championship.
-2. **Seed from the table** or **Seed by hand**.
+2. **Use the standings** or **Choose the order**.
 3. Choose each round's length and whether there's a third-place match.
 
 ### Match times
@@ -66,16 +66,16 @@ Captains set the time with **🕒 Set match time** on the standings post. A team
 ### In-house games
 
 1. On the post, press **🎲 Make teams**: **Captains pick**, or **Balanced by rank** (Premium).
-2. After the game, **🏁 Result** records who won.
+2. After the game, **🏁 Enter result** records who won.
 
 ### Scrims
 
-**🏁 Result** on its post records the opponent and the maps, your score first.
+**🏁 Enter result** on its post records the opponent and the maps, your score first.
 
 ## What you'll see and where to get help
 
 - **📊 Our record** shows how the clan is doing.
-- **📈 Ladder** shows in-house wins and losses (Premium).
+- **📈 Win-loss ladder** shows in-house wins and losses (Premium).
 - See [**Playing in a league**](/guides/fps-league/) for what players see.
 
 Questions? Ask on the Alagos support server.

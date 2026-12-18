@@ -46,7 +46,7 @@ On the editor's **Schedule** tab, set **Recurrence** to **Weekly**, **Biweekly**
 
 ### Cancelling
 
-Press **🚫 Cancel event** in the editor, or run `/event-cancel`. The post is marked cancelled.
+Press **🚫 Cancel event** in the editor. Keep its post, marked cancelled, or delete the post too.
 
 **Cancelling the first event of a series ends the whole series.** To call off one week, skip it.
 

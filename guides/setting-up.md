@@ -33,7 +33,7 @@ A few quick steps, and you can schedule events.
 1. Open **alagos.gg/invite** and pick your server. Alagos DMs you a **🧙 Start setup** button.
 2. Press it, or run `/setup` in your server.
 3. **Timezone**: press **✅ Keep**, or pick yours.
-4. **Your game** (optional): pick the game your server is for, or **No game in particular**. Not listed? Press **📝 Request a game**, or set it up yourself with **🛠️ Custom game** (Premium). More than one game? Pick your main one; add others any time by picking the game on **New event**, or in `/guild-settings modules`.
+4. **Your game** (optional): pick the game your server is for, or **No game in particular**. Not listed? Press **📝 Request a game**, or set it up yourself with **🛠️ Custom game** (Premium). More than one game? Pick your main one; add others any time by picking the game on **New event**, or in `/guild-settings show` → **Games**.
 5. **Events channel**: pick where events are posted, or press **🪄 Make a channel for me**. Members must be able to see it.
 6. **Problems channel** (the Audit Log): pick a channel, or press **🪄 Make a channel for me**. Keep it to admins.
 
@@ -43,7 +43,7 @@ That's it. Press **➕ New event** to make your first one.
 
 ## Asking for a game
 
-1. Press **📝 Request a game** (in setup, on **New event**, or on `/guild-settings modules`).
+1. Press **📝 Request a game** (in setup, on **New event**, or in `/guild-settings show` → **Games**).
 2. Type the game and what you'd use Alagos for in it.
 3. Within 72 hours Alagos DMs you the decision: approved, not approved, wait-listed, or a question. Approved? You get another DM when it's live.
 
@@ -51,7 +51,7 @@ The game's name and the decision are shown on the Alagos support server. Nothing
 
 ## What you'll see and where to get help
 
-`/guild-settings show` → **Overview** shows what's done and says **Setup complete** when all three are set.
+`/guild-settings show` shows what's still to do at the top. Nothing there? You're done.
 
 Next: [**Creating an event**](/guides/running-events/). Playing DC Dark Legion? See [**DC Dark Legion setup**](/guides/dcdl-setup/).
 

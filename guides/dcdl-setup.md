@@ -34,12 +34,12 @@ Adds Gotham and Krypton Rush seasons and Red Boxes, the train and Guardian rotat
 
 Pick **DC Dark Legion** in setup's **Your game** step. Or:
 
-1. Run `/guild-settings modules`.
-2. Press **Switch on**.
+1. Open `/guild-settings show` → **Games**.
+2. Pick **DC Dark Legion** in **➕ Add a game…**.
 
 ### Its channels
 
-In `/guild-settings show`, open the **DC Dark Legion** tab and press **✏️ Edit channels**:
+In `/guild-settings show` → **Games** → **DC Dark Legion**, press **✏️ Edit channels**:
 
 1. **Train Post**: the daily train.
 2. **Guardian Post**: the weekly Guardian rotation.

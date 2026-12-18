@@ -27,19 +27,19 @@ Raid sign-ups by class and spec, characters with their realm, the current raids 
 - Three versions: **WoW: Mists of Pandaria Classic**, **WoW: Midnight (retail)** and **WoW: Forever**. Switch on each one you play.
 - Members add their own characters with realm, class and specs. Officers can add or fix anyone's from the roster.
 - **Sign-ups:** members press a role button and Alagos picks their spec for it. The post shows it, like **Nestaron · Holy Paladin**.
-- Classes, specs, raids and tier tokens are in **📚 Game lists** on the game's tab.
+- Classes, specs, raids and tier tokens are in **📚 Classes and raids** in the game's settings.
 - Loot: Free has soft reserve, loot council and wishlists. Premium adds DKP, Zero-Sum DKP and EPGP.
 
 ## How to set it up
 
 ### Switch it on
 
-1. Run `/guild-settings modules` and press **Switch on** beside your version.
-2. Its tab appears in `/guild-settings show`.
+1. Open `/guild-settings show` → **Games** and pick your version in **➕ Add a game…**.
+2. Its settings are in `/guild-settings show` → **Games**.
 
 ### Who adds characters
 
-On the game's tab, press **👤 Who adds characters**: **Members add their own** (default), **Members ask, an officer approves**, or **Officers only**.
+In the game's settings, press **👤 Who adds characters**: **Members add their own** (default), **Members ask, an officer approves**, or **Officers only**.
 
 ### Raids from templates
 
@@ -47,11 +47,11 @@ On the game's tab, press **👤 Who adds characters**: **Members add their own**
 2. Pick a template by name.
 3. Give the date and time.
 
-To change the size, edit the slots in the event editor (**Signups** → [**Role slots**](/guides/role-slots/)). Make your own templates in **📋 Event templates** on the **Events** tab.
+To change the size, edit the slots in the event editor (**Signups** → [**Role slots**](/guides/role-slots/)). Make your own templates in **📋 Event templates** in `/guild-settings show` → **Events**.
 
 ### Coming from Raid-Helper (free)
 
-1. On the **Features & limits** tab, press **📥 Import from Raid-Helper**.
+1. Open `/guild-settings show` → **Server setup** and press **📥 Import from Raid-Helper**.
 2. Upload Raid-Helper's event export (CSV), or an event's JSON.
 3. Check the preview, then import.
 
@@ -59,11 +59,11 @@ If your Raid-Helper used another time zone, press **🕒 Change time zone**. For
 
 ### Loot
 
-Make a pool in **💰 Loot pools** on the **Features & limits** tab and pick your guild's system.
+Make a pool in **💰 Loot pools** in `/guild-settings show` and pick your guild's system.
 
 ## What you'll see and where to get help
 
-- The game's tab in `/guild-settings show`, and its templates under **New event**.
+- The game's settings in `/guild-settings show`, and its templates under **New event**.
 - See [**Loot systems and points**](/guides/loot/), [**Event templates**](/guides/event-templates/) and [**Role slots**](/guides/role-slots/). Members read [**Your WoW characters and raid sign-ups**](/guides/wow-characters/).
 
 Questions? Ask on the Alagos support server.

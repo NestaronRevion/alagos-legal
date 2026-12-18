@@ -30,8 +30,8 @@ See a game's choices, such as classes or raids, and add what's missing, such as 
 
 ## How to add an entry
 
-1. Run `/guild-settings show` and open your game's tab.
-2. Press **📚 Game lists**, then **➕ Add**.
+1. Open `/guild-settings show` → **Games** → your game.
+2. Press **📚 Classes and raids** (it's named after your game's own lists), then **➕ Add**.
 
 ## What you'll see and where to get help
 

@@ -36,12 +36,12 @@ Press **📌 Post board** on the pool's screen and pick a channel.
 
 ### Importing or exporting
 
-1. **📄 CSV → 📤 Export** gives everyone's balance as a file.
-2. **📥 Import** sets balances from a file. Check the preview, then press **Confirm**.
+1. **📄 Import / export → 📤 Export** gives everyone's balance as a file.
+2. **📥 Import** sets balances from a file. Check the preview, then press **Save import**.
 
 ## What you'll see and where to get help
 
-Officers see anyone's history with **📜 A player's lines** (or **A player's loot**) on the pool's screen. Balances are also in **💰 Loot** in the reports menu; see [**Reports**](/guides/reports/).
+Officers see anyone's history with **📜 A player's history** on the pool's screen. Balances are also in **💰 Loot** in the reports menu; see [**Reports**](/guides/reports/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

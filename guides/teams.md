@@ -56,7 +56,7 @@ The teams screen lists the teams, their power, who's pinned, and who's not on a 
 At the Team Post time the teams are posted in the event's channel, pinging its mention role.
 
 - **📋 Copy for in-game mail**: the teams as plain text (officers only).
-- **🔄 Rebuild**: redraws the post with the latest roster.
+- **🔄 Update teams**: redraws the post with the latest roster.
 
 More: [**Automatic teams and team rules**](/guides/teams-automatic/) and [**Drift and the ERT**](/guides/teams-drift-and-ert/).
 

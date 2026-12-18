@@ -25,11 +25,11 @@ Your plan decides how much of Alagos your server can use. The **Free** plan allo
 ## How it works
 
 - Weekly occurrences of a repeating event don't count.
-- Paid features are marked: a button reads, for example, **📄 CSV (Premium)**, and a choice reads **· requires a Premium subscription**.
+- Paid features are marked: a button reads, for example, **📄 Import / export (Premium)**, and a choice reads **· requires a Premium subscription**.
 
 ## How to check your plan
 
-1. Run `/subscription`, or press **💳 Subscription** on the **Overview** tab of `/guild-settings show`.
+1. Run `/subscription`, or press **💳 Subscription** in `/guild-settings show`.
 
 ## What you'll see and where to get help
 

@@ -29,8 +29,8 @@ Choose which DMs Alagos may send your members: event reminders, event changes, o
 
 ## How to set it up
 
-1. Run `/guild-settings show` and open the **Members** tab.
-2. Press **🔔 Notices** and untick any you don't want.
+1. Open `/guild-settings show` → **Members**.
+2. Press **🔔 Notifications** and untick any you don't want.
 
 ## What you'll see and where to get help
 

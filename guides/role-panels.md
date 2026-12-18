@@ -32,7 +32,7 @@ A message of buttons members press to take a role, for example their game or reg
 
 ## How to create one
 
-1. Run `/guild-settings show`, open the **Panels** tab, then **🎭 Role panels**.
+1. Open `/guild-settings show` → **Roles** → **🎭 Role panels**.
 2. Press **➕ New panel**: a title, a line under it, the channel, and any number or only one.
 3. Press **➕ Add a role** for each role.
 4. Press **📤 Post it**.

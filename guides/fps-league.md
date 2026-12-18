@@ -34,11 +34,11 @@ Enter your team, play your matches, and report and confirm the results.
 2. **Set the time**: the captain agrees a time with the other team and presses **🕒 Set match time**.
 3. **Check in**: from 30 minutes before, any player presses **🟢 Check in**.
 4. **Report**: after the match, the captain presses **📋 Report a result**. Type the maps with your score first ("Haven 13-9"), or the series score ("2-1"). If they didn't show, choose that.
-5. **Confirm**: the other team presses **✅ Confirm a result**, then **Confirm**, or **Dispute** with what's wrong and a link to a screenshot or clip.
+5. **Confirm**: the other team presses **✅ Confirm a result**, then **Confirm score**, or **Dispute score** with what's wrong and a link to a screenshot or clip.
 
 ## What you'll see and where to get help
 
-The standings post shows the table and the week's matches: ✅ played, 📨 waiting for the other team, ⚠️ disputed. **🗓️ Fixtures** shows every week. Dispute decisions come by direct message.
+The standings post shows the table and the week's matches: ✅ played, 📨 waiting for the other team, ⚠️ disputed. **🗓️ Match schedule** shows every week. Dispute decisions come by direct message.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

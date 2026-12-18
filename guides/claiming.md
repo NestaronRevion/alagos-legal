@@ -31,9 +31,9 @@ Links your Discord account to your character on the roster. After an officer app
 ## How to claim
 
 1. Run `/claim`.
-2. If Alagos asks **Is this you?**, pick your character and press **Request claim**.
+2. If Alagos asks **Is this you?**, pick your character and press **Claim**.
 3. Otherwise, press **Search** and type part of your in-game name.
-4. Pick yourself from the list, then press **Request claim**.
+4. Pick yourself from the list, then press **Claim**.
 
 Play more than one character? Claim each one.
 

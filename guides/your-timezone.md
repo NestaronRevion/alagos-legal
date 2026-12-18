@@ -29,13 +29,13 @@ Event times you type and read use your server's timezone. Set it once.
 
 ## How to set it
 
-1. Run `/guild-settings show`. On the **Overview** tab, press **🕒 Timezone**.
+1. Open `/guild-settings show` → **Server setup** → **🕒 Timezone**.
 2. Pick your region, then your timezone.
 3. Not listed? Press **Other…** and type its name, for example `America/Chicago`.
 
 ## What you'll see and where to get help
 
-The **Overview** tab marks the timezone as confirmed. See [**Setting up Alagos**](/guides/setting-up/).
+The note beside the timezone then goes away. See [**Setting up Alagos**](/guides/setting-up/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

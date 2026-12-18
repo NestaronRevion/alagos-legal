@@ -32,13 +32,13 @@ Each **bundle** is a set of jobs, held by the roles you pick:
 
 ## How to set it up
 
-1. Run `/guild-settings permissions`.
+1. Open `/guild-settings show` → **Roles** → **🛡️ Permissions**.
 2. Under **Officer**, pick your officers' Discord role. Do the same for the other bundles if you want them.
 
 ### Optional
 
 - **Rename titles**: use your own names, for example "R4" for Officer.
-- **Advanced: single actions** (Premium): give one job to another role, for example letting a Recruiter role **Manage the roster**.
+- **Advanced permissions** (Premium): give one job to another role, for example letting a Recruiter role **Manage the roster**.
 - **By game or group** (Community plan, shown once you have two): make someone **Game Manager** for one game or **Group Leader** for one group.
 
 ## What you'll see and where to get help

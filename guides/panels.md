@@ -34,7 +34,7 @@ Two messages with buttons, so people press a button instead of typing commands.
 
 ## How to set it up
 
-1. Run `/guild-settings show` and open the **Panels** tab.
+1. Open `/guild-settings show` → **Panels**.
 2. For each panel, pick the channel and tick the buttons you want.
 
 ## What you'll see and where to get help
