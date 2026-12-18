@@ -37,6 +37,8 @@ Tells Alagos which of your channels to use for events, logs, claims and feedback
 1. Open `/guild-settings show` → **Channels**.
 2. Press a button and pick a channel for each kind. Leave one empty to clear it.
 
+![The Channels screen](/guides/images/setup-channels.png)
+
 ## What you'll see and where to get help
 
 If Alagos can't post in a channel you pick, it tells you when you save; see [**When Alagos can't post**](/guides/channel-problems/). To have Alagos make channels for you, see [**Alagos's own channels**](/guides/alagos-channels/).

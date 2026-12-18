@@ -53,6 +53,8 @@ The game's name and the decision are shown on the Alagos support server. Nothing
 
 `/guild-settings show` shows what's still to do at the top. Nothing there? You're done.
 
+![Guild Settings with setup finished](/guides/images/setup-checklist.png)
+
 Next: [**Creating an event**](/guides/running-events/). Playing DC Dark Legion? See [**DC Dark Legion setup**](/guides/dcdl-setup/).
 
 Questions? Ask on the Alagos support server.

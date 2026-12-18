@@ -54,6 +54,8 @@ In `/guild-settings show` → **Games** → **DC Dark Legion**, press **✏️ E
 
 ## What you'll see and where to get help
 
+![DC Dark Legion's settings](/guides/images/dcdl-settings-tab.png)
+
 The train, Guardian and tracker post in the channels you set; the team assignments post at the Team Post time.
 
 Next: [**Guardian cities and eligibility**](/guides/guardian-cities/), [**Automatic train and Guardian runs**](/guides/automatic-runs/), [**Team assignments**](/guides/teams/) and [**Automatic teams and team rules**](/guides/teams-automatic/).
