@@ -24,7 +24,7 @@ description: "Who has outgrown their job, and the Emergency Response Team."
 
 ## How it works
 
-- A swap is suggested once a player outranks **Drift Threshold** City Hall members (default 3) for **Drift Patience** weeks (default 3).
+- A swap is suggested once a player outranks 3 City Hall members for 3 weeks. You can change both numbers.
 - Drift needs a Team Post time on your Gotham events, and City Hall picked by **Top power**.
 - On Premium the bot picks the ERT (8 from Cannons, 4 from City Hall by default). On Free, or once you edit it, you pick it yourself.
 
@@ -34,7 +34,7 @@ description: "Who has outgrown their job, and the Emergency Response Team."
 
 1. On the teams screen (**🏙️ Gotham** → **👥 Teams**), press **📈 Suggested swaps**.
 2. Press a numbered button to swap that pair.
-3. Change the threshold and patience in `/guild-settings show` → **Games** → **DC Dark Legion** → **✏️ Team settings**.
+3. Change when a swap is suggested in `/guild-settings show` → **Games** → **DC Dark Legion** → **✏️ Team settings**.
 
 ### The ERT
 
