@@ -25,6 +25,7 @@ Adds your own event types beside the built-in ones: 5 on the Free plan, 25 on pa
 ## How it works
 
 - A type an event has used can be retired but not deleted.
+- On Free, a retired type can be restored for 10 minutes.
 
 ## How to set it up
 
@@ -40,7 +41,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/group-name/"><span>◀ Before</span>What your group is called</a><a class="next" href="/guides/weekly-summary/"><span>Next ▶</span>The weekly summary</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/group-name/"><span>◀ Before</span>What your group is called</a><a class="next" href="/guides/custom-game/"><span>Next ▶</span>Custom game</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

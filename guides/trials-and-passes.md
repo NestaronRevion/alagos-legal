@@ -26,7 +26,7 @@ A new server gets Premium free for 30 days. Premium is also sometimes sold for 3
 
 - One free trial per server.
 - You're told before a trial or pass ends.
-- When it ends, the server goes back to Free. Nothing is deleted.
+- When it ends, the server goes back to Free. Nothing is deleted; see [**What you keep on Free**](/guides/what-you-keep/).
 - A second pass on the same server starts when the first ends.
 
 ## How to use them

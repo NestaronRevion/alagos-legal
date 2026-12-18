@@ -3,7 +3,7 @@ title: Privacy Policy
 ---
 # Alagos Privacy Policy
 
-**Effective:** December 17, 2026
+**Effective:** December 18, 2026
 
 Alagos is a Discord bot that helps gaming leagues, guilds and alliances run their events, attendance, rosters and rotations. It is run by Jason Lagasse, Indiana, United States ("we", "us").
 
@@ -51,7 +51,7 @@ A **league's records** (its roster, characters, events, sign-ups, attendance, ro
 **Entered by your league's officers, or by you.**
 
 - **The roster:** in-game names, whether a player is active or on leave, previous leagues, and who referred them. When a player is renamed, the old name is kept in a **name history**, so past records can still be understood.
-- **Characters and groups:** a player's character in each game the league plays, and which of the league's groups it belongs to.
+- **Characters and groups:** a player's character in each game the league plays, and which of the league's groups it belongs to. If a server sets up a game of its own, the character details are the ones that server chose to ask for.
 - **Game details**, where the league uses a game module: for DC Dark Legion, for example, power, rank, preferred train seats, and the events and times a player prefers; for Sim Racing, a driver's nationality, preferred car number, and the IDs their results are matched by (Steam ID, iRacing customer ID, or an EA, PSN or Xbox name), if they give them.
 - **Championships:** entries (driver, car number, team, class), results of each session, standings, and penalties with the stewards' reasons. In a league of teams: each team's name, tag, captain and players, each match's result, and who reported and confirmed it.
 - **Competitive games:** a player's character for each game, with their roles, rank and in-game ID (such as a Riot ID or Steam name) if they give it, and the clan's scrim and match results against other clans (the opponent's name, the maps and scores). For in-house games: the two teams, who captained them, and who won, which make up the in-house ladder. For matches: the agreed time and when each team checked in.
@@ -193,6 +193,7 @@ Discord requires its users to be at least 13, or older in some countries. Alagos
 When this policy changes, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- December 18, 2026: a server's own game: its character details are chosen by that server.
 - December 17, 2026: Alagos's look in a server (the images go to Discord and are not kept; the bio and the server's own lines are), and welcome answer notices to the officers.
 - December 15, 2026: game requests: what Alagos keeps when you ask for a game to be added, what is posted publicly (the game's name, the count and the decision, never who asked), and how long requests are kept.
 - December 6, 2026: a free trial when Alagos first joins a server (the same trial record as before).

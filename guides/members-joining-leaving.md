@@ -42,7 +42,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/support-server/"><span>◀ Before</span>The support server</a><a class="next" href="/guides/look-and-voice/"><span>Next ▶</span>Alagos's look and voice</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/what-you-keep/"><span>◀ Before</span>What you keep on Free</a><a class="next" href="/guides/look-and-voice/"><span>Next ▶</span>Alagos's look and voice</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

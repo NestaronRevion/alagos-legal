@@ -41,7 +41,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/event-types/"><span>◀ Before</span>Your own event types</a><a class="next" href="/guides/private-feedback/"><span>Next ▶</span>Private feedback</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/custom-game/"><span>◀ Before</span>Custom game</a><a class="next" href="/guides/private-feedback/"><span>Next ▶</span>Private feedback</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>
