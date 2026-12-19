@@ -34,7 +34,7 @@ The roster is your list of players. Attendance, reports, claims and rotations al
 ### The roster manager
 
 1. Press **👥 Roster** on the officer panel, or run `/roster` in an officers' channel.
-2. Page with **⏮ First**, **◀ Prev**, **Next ▶** and **Last ⏭**. **Inactive** and **On leave** show or hide those players.
+2. Page with **⏮ First**, **◀ Previous**, **Next ▶** and **Last ⏭**. **Show inactive** and **Show on leave** list only those players; press **Hide** to go back.
 3. Pick a player to open the **player editor**.
 4. **🪪 Character claims** opens the claims waiting for an answer.
 
