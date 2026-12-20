@@ -55,7 +55,7 @@ The game's name and the decision are shown on the Alagos support server. Nothing
 
 ![Guild Settings with setup finished](/guides/images/setup-checklist.png)
 
-Next: [**Creating an event**](/guides/running-events/). Playing DC Dark Legion? See [**DC Dark Legion setup**](/guides/dcdl-setup/).
+Next: [**Creating an event**](/guides/running-events/). Playing DC Dark Legion? See [**Your first week with DC Dark Legion**](/guides/dcdl-first-week/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

@@ -27,7 +27,8 @@ Free: run them by hand. Premium: they can run on a schedule (see [**Automatic tr
 ## How it works
 
 - You need **Run the train** or **Run Guardian rotation** (officers by default).
-- Eligible: active players not on leave, with **confirmed attendance** at recent events. Record attendance to keep it fair.
+- Eligible: active players not on leave, with **confirmed attendance** at recent events.
+- **New server?** Save attendance for at least one event first, or there's nobody to pick. On **Standard**, a Conductor needs two.
 - **Conductor:** the strongest players take turns. **Carriages:** everyone else, by their seat preference in `/my-profile`.
 - **Guardian:** each city gets a Banker, an Architect and a Researcher alongside its city guardian.
 - Which events count, and rotating cities, are set in [**Guardian cities and eligibility**](/guides/guardian-cities/).
@@ -38,20 +39,20 @@ Free: run them by hand. Premium: they can run on a schedule (see [**Automatic tr
 
 1. On the officer panel, open **🚂 Train** and press **▶️ Run assignments**. You get a preview only you see.
 2. **Reroll** any seat, or **Reset assignments** for a fresh pick.
-3. Press **Finish and post**. Nothing is saved before this.
+3. Press **Post train**. Nothing is saved before this.
 4. Set the seats in the game.
 5. Press **Assigned in game ✅** on the post.
 
 Running it again on the same day replaces that train (it asks first). **Edit train** changes a posted run.
 
-**Cancelling:** **Cancel assignments** on the post, or **🚂 Train** → **Cancel a run**. Not possible once the train departs (four hours after **Assigned in game**). **🔄 Start a new cycle** lets everyone be picked again.
+**Cancelling:** **Cancel assignments** on the post, or **🚂 Train** → **Cancel assignments**. Not possible once the train departs (four hours after **Assigned in game**). **🔄 Start a new cycle** lets everyone be picked again.
 
 ### Guardian
 
 1. On the officer panel, open **🛡️ Guardian** and press **▶️ Run assignments**.
 2. Press each city's button on the post once it's **assigned in-game**.
 
-**Edit Guardians** lets you reroll a post, **Reset assigned people**, then **Finish and post**.
+**Edit Guardians** lets you reroll a post; press **Post Guardians** when you're done. **Reset assignments** replaces everyone with new picks.
 
 ## What you'll see and where to get help
 

@@ -39,7 +39,6 @@ Each **bundle** is a set of jobs, held by the roles you pick:
 
 - **Rename titles**: use your own names, for example "R4" for Officer.
 - **Advanced permissions** (Premium): give one job to another role, for example letting a Recruiter role **Manage the roster**.
-- **By game or group** (Community plan, shown once you have two): make someone **Game Manager** for one game or **Group Leader** for one group.
 
 ## What you'll see and where to get help
 

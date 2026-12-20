@@ -20,7 +20,7 @@ description: "Bulk power for DC Dark Legion, and exporting or importing the rost
 {% raw %}
 ## What it does
 
-Update many players at once: bulk power for DC Dark Legion, or the whole roster as a CSV file (premium plans).
+Update many players at once: bulk power for DC Dark Legion, or the whole roster as a CSV file (Premium).
 
 ## How it works
 
@@ -31,14 +31,16 @@ Update many players at once: bulk power for DC Dark Legion, or the whole roster 
 
 ### Bulk power (DC Dark Legion)
 
-1. Press **Edit these players**. Each player's current power is filled in.
-2. Change what's changed.
-3. Press **Done**.
+1. Press **👥 Roster** on the officer panel, then **Update power**.
+2. Press **Edit these players**. Each player's current power is filled in.
+3. Type the new numbers and submit. **Next ▶** shows more players.
+4. Press **Done**.
 
-### CSV files (premium plans)
+### CSV files (Premium)
 
-1. Press **📄 Import / export**, then **📤 Export roster**. Use it as your template.
-2. Press **📥 Import a file** and check the **preview** before confirming.
+1. Press **👥 Roster** on the officer panel, then **📄 Import / export**.
+2. Press **📤 Export roster**. Use it as your template.
+3. Press **📥 Import a file** and check the **preview** before confirming.
 
 ## What you'll see and where to get help
 

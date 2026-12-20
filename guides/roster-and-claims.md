@@ -40,7 +40,7 @@ The roster is your list of players. Attendance, reports, claims and rotations al
 
 ### Adding a player
 
-Press **Add** and type the in-game name exactly as the game shows it.
+Press **Add player** and type the in-game name exactly as the game shows it.
 
 ### The player editor
 

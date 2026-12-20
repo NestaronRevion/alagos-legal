@@ -25,7 +25,7 @@ Adds Gotham and Krypton Rush seasons and Red Boxes, the train and Guardian rotat
 ## How it works
 
 - Switching it off hides everything it added. Nothing is deleted, and you can switch it back on any time.
-- Officers set each player's power and rank in `/roster`.
+- To add your players, see [**Your first week with DC Dark Legion**](/guides/dcdl-first-week/).
 - Seasons start themselves: saving attendance on a Battle for Gotham opens a new Gotham season.
 
 ## How to set it up
@@ -48,7 +48,7 @@ In `/guild-settings show` → **Games** → **DC Dark Legion**, press **✏️ E
 
 ### Gotham and team posts
 
-1. Create a Gotham event and set its type to **Gotham Events** in the editor.
+1. Create an event. On **Details**, pick **🏙️ Gotham Events**, then which battle it is.
 2. On its **Notifications** tab, set the **Team Post** time.
 3. Set the teams: **🏙️ Gotham** on the officer panel → **👥 Teams** → **✏️ Assign players**.
 
@@ -65,7 +65,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><span></span><a class="next" href="/guides/guardian-cities/"><span>Next ▶</span>Guardian cities and eligibility</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/dcdl-first-week/"><span>◀ Before</span>Your first week with DC Dark Legion</a><a class="next" href="/guides/guardian-cities/"><span>Next ▶</span>Guardian cities and eligibility</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

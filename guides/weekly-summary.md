@@ -20,7 +20,7 @@ description: "Last week's attendance, posted for officers on the day you choose.
 {% raw %}
 ## What it does
 
-Posts last week's attendance for officers on the day you choose. Needs a Community subscription.
+Posts last week's attendance for officers on the day you choose. Needs a Premium subscription.
 
 ## How it works
 

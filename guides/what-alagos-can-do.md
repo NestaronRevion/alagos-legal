@@ -25,7 +25,7 @@ Alagos runs your community's week in one bot. Every server starts on **Free**. *
 ## How it works
 
 - **Events:** sign-up buttons, reminders, repeating events, **templates**, **role slots** with a bench, a **temporary role** for those signed up, **scheduled announcements**.
-- **Attendance:** officers tick who really came. Reports: last 30 days on Free, all history and CSV on Premium.
+- **Attendance:** officers tick who really came. Reports: last 30 days on Free, all history, CSV and a **weekly summary** on Premium.
 - **Roster:** leave, notes, mains and alts. Members **claim** their character or add their own.
 - **Loot:** **soft reserve**, **loot council** and **wishlists** free; **DKP**, **Zero-Sum DKP** and **EPGP** on Premium.
 - **Your server:** member and officer **panels**, **role panels**, **automatic roles**, a **welcome flow**, DM notices, anonymous feedback, permissions by role.

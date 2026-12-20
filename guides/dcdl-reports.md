@@ -24,7 +24,7 @@ Reports on Gotham and Krypton Rush seasons, Red Boxes, and the train and Guardia
 
 ## How it works
 
-- Season and Red Box reports are open to everyone.
+- Season and Red Box reports need **Open the reports** (officers by default).
 - The rotation reports need **See rotation reports** (seniors and officers by default).
 
 ## How to use it

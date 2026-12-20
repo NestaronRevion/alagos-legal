@@ -53,7 +53,7 @@ On the **Sign-ups** tab:
 
 ### Editing
 
-On the officer panel, open **📅 Event management** → **🗓️ Upcoming events** and pick an event. Or press **✏️ Edit Event** under its post. Saving updates the post.
+On the officer panel, open **📅 Event management** → **🗓️ Upcoming events** and pick an event. Or press **✏️ Edit event** under its post. Saving updates the post.
 
 ## What you'll see and where to get help
 

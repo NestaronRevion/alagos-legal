@@ -24,7 +24,8 @@ What each permission Alagos asks for is used for. Alagos is never an administrat
 
 ## How it works
 
-- **View Channels, Send Messages, Embed Links, Read Message History**: posting and updating its posts.
+- **View Channels, Send Messages, Embed Links**: posting and updating its posts.
+- **Read Message History**: finding its own posts so it can update them. Discord doesn't show Alagos what your members write.
 - **Attach Files**: event banners.
 - **Create Public Threads, Send Messages in Threads, Manage Threads**: a thread on each event.
 - **Manage Roles**: role panels and event roles. Alagos's role must be above the roles it gives.
@@ -36,7 +37,7 @@ What each permission Alagos asks for is used for. Alagos is never an administrat
 
 ## How to give them
 
-If Alagos is missing any of them, the setup checklist lists them (run `/guild-settings show`).
+Run `/setup` and open the last screen. If Alagos is missing any, they're listed there.
 
 1. Press **🔑 Approve in Discord** under the list. Discord opens its own page for your server, with the missing permissions ticked.
 2. Press **Authorize**. Discord adds them to Alagos's role.
