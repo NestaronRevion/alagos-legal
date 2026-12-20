@@ -48,7 +48,7 @@ Then set power: **👥 Roster** → **Update power** does many players at once. 
 ### 3. Run your first train
 
 1. Open **🚂 Train** on the officer panel, press **👥 Who can be picked** and choose **Relaxed**. One attendance is then enough to be Conductor.
-2. Go back, press **▶️ Run assignments** and check the preview.
+2. Go back, press **▶️ Pick today's train** and check the preview.
 3. Press **Post train**. After a week or two of events, you can switch back to **Standard**.
 
 ## What you'll see and where to get help

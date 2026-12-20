@@ -27,7 +27,7 @@ On **Premium**, **⚙️ Build teams** builds the Gotham teams for you, and **�
 - **Build teams** previews teams from your active roster. Nothing changes until you confirm.
 - Running it again rebuilds **everyone**, except pinned players.
 - Ultimate and Battle for Gotham have separate rules. Changing them needs **Manage settings & permissions**.
-- **City Hall** (default 30): **Top power**, **Power range** or **Spread across power**.
+- **City Hall** (default 30): **Top power**, **Most consistent** (the most Gotham events attended), **Power range** or **Spread across power**.
 - **Cannon teams** (1 to 6, default 3): **Balanced** or **Tiered** (Team A strongest).
 - **Team sizes**: for example `25, 25, 20` (`any` for no limit). Extra players go to **Reserves**.
 - Saving a rule moves nobody.

@@ -3,7 +3,7 @@ title: Privacy Policy
 ---
 # Alagos Privacy Policy
 
-**Effective:** December 18, 2026
+**Effective:** December 20, 2026
 
 Alagos is a Discord bot that helps gaming leagues, guilds and alliances run their events, attendance, rosters and rotations. It is run by Jason Lagasse, Indiana, United States ("we", "us").
 
@@ -23,7 +23,7 @@ This policy explains what Alagos keeps about you, why, who can see it, how long 
 
 - **Members** of a Discord server that uses Alagos: signing up for events, being recorded as attending, claiming a character, using `/my-profile` or `/feedback`.
 - **Server owners, administrators and officers** who add Alagos to a server, set it up and run it.
-- **People who use the Alagos support server**: verifying a league, reporting a bug, asking for help.
+- **People who use the Alagos support server, or ask us for help from inside Alagos**: reporting a bug, asking for help, requesting a feature.
 - **Servers on a paid plan**, and whoever bought it (section 5, "Paying for a plan").
 
 Alagos runs on Discord. Your Discord account, and everything you do on Discord, is covered by Discord's own privacy policy. We are not part of Discord and are not endorsed by it.
@@ -32,7 +32,7 @@ Alagos runs on Discord. Your Discord account, and everything you do on Discord, 
 
 A **league's records** (its roster, characters, events, sign-ups, attendance, rotations, teams, seasons, awards, settings and permissions) are the league's. The league's officers decide what is recorded and who can change it, and Alagos keeps it for them. If you want something changed or removed in **one** league's records, its officers are usually the quickest people to ask. You can also come to us directly (section 9).
 
-**Our own records** are about running the service: the link between your Discord account and the league you verified on the support server, messages you send us, the bot's logs and backups. For those, we decide what is kept, and you ask us.
+**Our own records** are about running the service: the requests and messages you send us, the bot's logs and backups. For those, we decide what is kept, and you ask us.
 
 ## 3. What Alagos keeps
 
@@ -77,7 +77,9 @@ A **league's records** (its roster, characters, events, sign-ups, attendance, ro
 
 **A record of changes.** Alagos logs changes made through it (who changed a player's details or recorded attendance, and when), so officers can see what happened and mistakes can be traced and put right.
 
-**The support server.** If you verify a league there, Alagos keeps the link between your Discord account and that league, to give you the right role. Verification codes are stored only as a one-way fingerprint and expire after 24 hours. Bug reports, feature requests and support questions are posts in Discord's own forums.
+**Help requests.** If you get help or report a bug from inside Alagos, Alagos keeps what you wrote, your Discord ID, the server you sent it from, our replies and your answers, so we can answer you by direct message. What you write, and any screenshot, is posted on the Alagos support server, where others can read it. Your name and your server's name are not shown there.
+
+**The support server.** If you are a member of the Alagos support server, Alagos checks which of the servers that use it you are also in, and whether any of them has a paid plan, to give you the Free or Premium role there. It does not store which servers you are in. Bug reports, feature requests and support questions are posts in Discord's own forums.
 
 **Beta codes.** If your server joined the Alagos beta with a code, we keep which server used it, the Discord ID of the person who entered it, and when. Codes themselves are stored only as a one-way fingerprint.
 
@@ -94,7 +96,7 @@ A **league's records** (its roster, characters, events, sign-ups, attendance, ro
 | Running the features a league has set up: events, sign-ups, attendance, rosters, rotations, reports | Legitimate interests: the league's interest in running itself with the bot it chose, and ours in providing it |
 | Keeping a record of who changed what, to settle disputes and correct mistakes | Legitimate interests (accountability) |
 | Anonymous feedback | Legitimate interests, designed so that the sender cannot be identified |
-| Verifying leagues and answering support requests | Legitimate interests, and steps you ask us to take |
+| Answering support requests, and giving the right role on the support server | Legitimate interests, and steps you ask us to take |
 | Keeping the service running, secure and backed up; logs for fixing problems | Legitimate interests |
 | Removing data on request, and keeping the records the law requires | Legal obligation |
 | Paid plans: knowing which server is subscribed, and recording any payment made to us outside Discord | Performing our contract with you |
@@ -147,8 +149,7 @@ Banners are stored on our server and attached to event posts in Discord. Once po
 | Messages queued for you, sent or not | 30 days |
 | A request for a game | 90 days after the game goes live, is not approved, or is pointed at a game Alagos already has; while it is waiting, wait-listed or approved, until then. Deleted sooner with your data or the server's. The public post keeps only the game's name, the count and the decision |
 | Unfinished attendance panels | 7 days |
-| Support-server verification codes | 24 hours |
-| Your support-server verification link | Until you ask us to remove it |
+| A help request or bug report sent from inside Alagos, with its replies | 90 days after it is closed. Deleted sooner with your data. The post on the support server stays, without your name, until we or Discord remove it; ask us and we will delete it |
 | The bot's logs | 30 days |
 | Emails you send us | Up to 24 months after we answer them |
 | **Everything for a server that removes Alagos** | 90 days, then deleted automatically (in case the bot was removed by mistake). If the bot is added back within 90 days, nothing is lost |
@@ -160,7 +161,7 @@ Depending on where you live, you may have the right to see what we hold about yo
 
 **See or correct it.** Much of it is visible in `/my-profile` and on your league's posts, and your league's officers can correct roster details. You can also email us for a copy of what Alagos holds about you.
 
-**Remove your own data.** Email privacy@alagos.gg or ask on the support server. We remove your Discord account from the records of **every** server that uses Alagos: your character links, sign-ups and verification links are deleted, and your ID is replaced with "removed" everywhere you took an action. We aim to do this within 30 days. Before acting, we may ask you to confirm through Discord that the account is yours, so that nobody can have someone else's data deleted.
+**Remove your own data.** Email privacy@alagos.gg or ask on the support server. We remove your Discord account from the records of **every** server that uses Alagos: your character links, sign-ups and help requests are deleted, and your ID is replaced with "removed" everywhere you took an action. We aim to do this within 30 days. Before acting, we may ask you to confirm through Discord that the account is yours, so that nobody can have someone else's data deleted.
 
 What a removal does not cover:
 - your in-game character's attendance and history belong to the league that recorded them; ask its officers if you want them removed from its roster;
@@ -178,7 +179,7 @@ Alagos runs in Discord and sets no cookies. These policy pages set none either, 
 
 - The database is not reachable from the internet: only Alagos itself, on the same machine, and we can reach it.
 - Backups that leave our network are encrypted before they leave.
-- Verification codes are stored only as fingerprints.
+- Trial codes are stored only as fingerprints.
 - Anonymous feedback is built so that its sender cannot be identified, even by us.
 - We keep the software up to date and watch for errors.
 
@@ -193,6 +194,7 @@ Discord requires its users to be at least 13, or older in some countries. Alagos
 When this policy changes, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- December 20, 2026: help requests and bug reports sent from inside Alagos: what is kept, what is posted on the support server (never your name or server), and for how long; support server roles are now given by checking which servers you share with Alagos (not stored), so verification codes and links are gone.
 - December 18, 2026: a server's own game: its character details are chosen by that server.
 - December 17, 2026: Alagos's look in a server (the images go to Discord and are not kept; the bio and the server's own lines are), and welcome answer notices to the officers.
 - December 15, 2026: game requests: what Alagos keeps when you ask for a game to be added, what is posted publicly (the game's name, the count and the decision, never who asked), and how long requests are kept.

@@ -37,14 +37,14 @@ Free: run them by hand. Premium: they can run on a schedule (see [**Automatic tr
 
 ### The train
 
-1. On the officer panel, open **🚂 Train** and press **▶️ Run assignments**. You get a preview only you see.
+1. On the officer panel, open **🚂 Train** and press **▶️ Pick today's train**. You get a preview only you see.
 2. Change any seat:
    - **Reroll** picks someone else.
    - **✏️ Choose a player** puts in who you want. It counts as their turn.
    - **🎲 Fill open seats** fills empty carriages from your active players. It never picks the Conductor.
 3. Press **Post train**. Nothing is saved before this.
 4. Set the seats in the game.
-5. Press **Assigned in game ✅** on the post.
+5. Press **Assigned in game ✅** on the post. Each rider gets a DM.
 
 Running it again on the same day replaces that train (it asks first). **Edit train** changes a posted run.
 
@@ -52,16 +52,16 @@ Running it again on the same day replaces that train (it asks first). **Edit tra
 
 ### Guardian
 
-1. On the officer panel, open **🛡️ Guardian** and press **▶️ Run assignments**.
-2. Press each city's button on the post once it's **assigned in-game**.
+1. On the officer panel, open **🛡️ Guardian** and press **▶️ Pick and post Guardians**.
+2. Press each city's button on the post once it's **assigned in-game**. Its players get a DM.
 
-**Edit Guardians** lets you reroll a post, press **✏️ Choose a player**, or fill empty ones with **🎲 Fill open posts**. Press **Post Guardians** when you're done. **Reset assignments** replaces everyone with new picks.
+**Edit Guardians** lets you reroll a post, press **✏️ Choose a player**, **🎲 Fill open posts**, or **Pick everyone again**. A city already assigned in the game is locked until you press **🔓 Undo assigned**; its players are told why. Press **Post Guardians** to save, or **Cancel** to keep the original Guardians.
 
 ## What you'll see and where to get help
 
+- **Saved, but not posted?** Fix what the message names, then press **Try posting again**.
 - **Attendance not saved?** The train preview names the event, with a button to record it.
-- **Assigned in game ✅** DMs each rider their seat; marking a city assigned DMs its players their post.
-- The reports under **🚂 Train** and **🛡️ Guardian** show who's waiting for a turn. See [**DC Dark Legion reports**](/guides/dcdl-reports/).
+- Who's waiting for a turn: see [**DC Dark Legion reports**](/guides/dcdl-reports/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

@@ -43,7 +43,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/plans/"><span>◀ Before</span>Plans and limits</a><a class="next" href="/guides/support-server/"><span>Next ▶</span>The support server</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/plans/"><span>◀ Before</span>Plans and limits</a><a class="next" href="/guides/support-server/"><span>Next ▶</span>Getting help</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

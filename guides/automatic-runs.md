@@ -20,7 +20,7 @@ description: "On Premium, schedule the train and Guardian rotation to run by the
 {% raw %}
 ## What it does
 
-On **Premium**, the train and Guardian rotation run by themselves. On **Free**, press **Run assignments** under **🚂 Train** or **🛡️ Guardian** on the officer panel.
+On **Premium**, the train and Guardian rotation run by themselves. On **Free**, press **Pick today's train** under **🚂 Train**, or **Pick and post Guardians** under **🛡️ Guardian**, on the officer panel.
 
 ## How it works
 
