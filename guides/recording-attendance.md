@@ -39,7 +39,7 @@ A player only gets credit for an event once an officer confirms they were there.
 
 **Name ranges.** Buttons like `A–Ch · 12/41` open checkboxes for part of the alphabet. Tick or untick, then submit.
 
-**🔍 Find by name.** Type several names, separated by commas or new lines. Exact names are ticked; close matches come back as buttons.
+**🔍 Find by name.** Type several names, separated by commas or new lines. Exact names are ticked; close matches come back as buttons. If two players share a name, pick the one who was there.
 
 **Shortcuts:**
 

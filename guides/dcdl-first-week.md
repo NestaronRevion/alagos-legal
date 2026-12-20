@@ -33,7 +33,8 @@ Takes you through what Alagos needs before it can run your train, Guardian and t
 
 - **Import a file** (Premium, and included in the free trial). See [**Updating many players**](/guides/bulk-updates/).
 - **Let members add themselves.** Open `/guild-settings show` → **Games** → **DC Dark Legion**, press **👤 Who adds characters** and pick **Members ask, an officer approves**. Members add theirs in `/my-profile`.
-- **One at a time.** Press **👥 Roster** on the officer panel, then **Add player**.
+- **Paste a list.** Press **👥 Roster** on the officer panel, then **Add several players**, and paste the in-game names, one a line.
+- **One at a time.** On the roster, press **Add player**.
 
 Then set power: **👥 Roster** → **Update power** does many players at once. To set a rank, pick the player.
 
@@ -55,7 +56,7 @@ Then set power: **👥 Roster** → **Update power** does many players at once. 
 The train posts in your Train Post channel. Next: [**Guardian cities and eligibility**](/guides/guardian-cities/) and [**Team assignments**](/guides/teams/).
 
 - **Nobody picked?** Check that attendance was saved, and that those players are active and not on leave.
-- **Empty carriages?** The 10 strongest players never ride in one, so you need about 15 players with attendance.
+- **Empty carriages?** Press **🎲 Fill open seats** on the preview.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

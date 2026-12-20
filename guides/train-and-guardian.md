@@ -28,7 +28,7 @@ Free: run them by hand. Premium: they can run on a schedule (see [**Automatic tr
 
 - You need **Run the train** or **Run Guardian rotation** (officers by default).
 - Eligible: active players not on leave, with **confirmed attendance** at recent events.
-- **New server?** Save attendance for at least one event first, or there's nobody to pick. On **Standard**, a Conductor needs two.
+- **New server, or a small league?** Seats nobody qualifies for stay empty. Fill them yourself (below).
 - **Conductor:** the strongest players take turns. **Carriages:** everyone else, by their seat preference in `/my-profile`.
 - **Guardian:** each city gets a Banker, an Architect and a Researcher alongside its city guardian.
 - Which events count, and rotating cities, are set in [**Guardian cities and eligibility**](/guides/guardian-cities/).
@@ -38,7 +38,10 @@ Free: run them by hand. Premium: they can run on a schedule (see [**Automatic tr
 ### The train
 
 1. On the officer panel, open **🚂 Train** and press **▶️ Run assignments**. You get a preview only you see.
-2. **Reroll** any seat, or **Reset assignments** for a fresh pick.
+2. Change any seat:
+   - **Reroll** picks someone else.
+   - **✏️ Choose a player** puts in who you want. It counts as their turn.
+   - **🎲 Fill open seats** fills empty carriages from your active players. It never picks the Conductor.
 3. Press **Post train**. Nothing is saved before this.
 4. Set the seats in the game.
 5. Press **Assigned in game ✅** on the post.
@@ -52,10 +55,11 @@ Running it again on the same day replaces that train (it asks first). **Edit tra
 1. On the officer panel, open **🛡️ Guardian** and press **▶️ Run assignments**.
 2. Press each city's button on the post once it's **assigned in-game**.
 
-**Edit Guardians** lets you reroll a post; press **Post Guardians** when you're done. **Reset assignments** replaces everyone with new picks.
+**Edit Guardians** lets you reroll a post, press **✏️ Choose a player**, or fill empty ones with **🎲 Fill open posts**. Press **Post Guardians** when you're done. **Reset assignments** replaces everyone with new picks.
 
 ## What you'll see and where to get help
 
+- **Attendance not saved?** The train preview names the event, with a button to record it.
 - **Assigned in game ✅** DMs each rider their seat; marking a city assigned DMs its players their post.
 - The reports under **🚂 Train** and **🛡️ Guardian** show who's waiting for a turn. See [**DC Dark Legion reports**](/guides/dcdl-reports/).
 
@@ -64,7 +68,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/automatic-runs/"><span>◀ Before</span>Automatic train and Guardian runs</a><a class="next" href="/guides/teams/"><span>Next ▶</span>Team assignments</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/automatic-runs/"><span>◀ Before</span>Automatic train and Guardian runs</a><a class="next" href="/guides/server-mergers/"><span>Next ▶</span>Server and league mergers</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

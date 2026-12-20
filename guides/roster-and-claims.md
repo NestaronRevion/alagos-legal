@@ -38,9 +38,12 @@ The roster is your list of players. Attendance, reports, claims and rotations al
 3. Pick a player to open the **player editor**.
 4. **🪪 Character claims** opens the claims waiting for an answer.
 
-### Adding a player
+### Adding players
 
-Press **Add player** and type the in-game name exactly as the game shows it.
+- **One:** press **Add player** and type the in-game name exactly as the game shows it.
+- **Several:** press **Add several players**, paste the names, one a line, and check the preview.
+
+**Is the name taken?** Alagos shows who has it and asks if it's the same person. If it is, they come back with their history. If not, give the new player a tag, such as **Mars 2**.
 
 ### The player editor
 

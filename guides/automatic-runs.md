@@ -26,7 +26,8 @@ On **Premium**, the train and Guardian rotation run by themselves. On **Free**, 
 
 - The train posts to the Train Post channel, Guardian to the Guardian Post channel.
 - A scheduled run is skipped if an officer already ran it by hand that day.
-- Players need confirmed attendance in the last week. If the first runs come out empty, record attendance for a week, or pick a broader preset (see [**Guardian cities and eligibility**](/guides/guardian-cities/)).
+- Players need confirmed attendance in the last week.
+- **If the train has empty seats it isn't posted.** Your Officer Log gets a notice, with buttons to record attendance or finish the train yourself.
 
 ## How to set it up
 
@@ -34,6 +35,7 @@ On **Premium**, the train and Guardian rotation run by themselves. On **Free**, 
 2. Choose **Train** or **Guardian**, and how often.
 3. **Set time** (your server's time) and, for weekly, **Set day**.
 4. Press **Save schedule**.
+5. Small league? Under **If carriages are empty**, pick **Fill them automatically**. A missing Conductor still waits for an officer.
 
 ## What you'll see and where to get help
 

@@ -26,6 +26,7 @@ Update many players at once: bulk power for DC Dark Legion, or the whole roster 
 
 - Only the columns in your file change. An empty cell changes nothing.
 - Players missing from the file are left alone.
+- A name that belongs to an inactive player, or to two players, changes only if you pick it on the preview.
 
 ## How to update players
 
@@ -46,7 +47,7 @@ Update many players at once: bulk power for DC Dark Legion, or the whole roster 
 
 The preview shows what will change, names it doesn't know (you choose which to add), and rows it couldn't read.
 
-See [**The roster and player editor**](/guides/roster-and-claims/) for single players.
+See [**The roster and player editor**](/guides/roster-and-claims/) to add players one by one, or from a pasted list (free).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}
