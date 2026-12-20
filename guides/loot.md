@@ -58,6 +58,10 @@ The pool's screen lists everyone's balance. **Archive** stops a pool and keeps i
 
 Next: [**Loot posts and bidding**](/guides/loot-posts/), [**Soft reserve**](/guides/soft-reserve/), [**Loot council and wishlists**](/guides/loot-council-and-wishlists/), and [**The points board and importing**](/guides/points-board/).
 
+## Troubleshooting
+
+- **Members got no points for an event.** Check its attendance was saved with **✅ Finish & Save**, and that **✏️ Points per event** gives points for that type of event.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

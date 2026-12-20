@@ -41,10 +41,13 @@ Play more than one character? Claim each one.
 
 Alagos DMs you the answer.
 
-- **Not in the list?** Ask an officer to add or fix your name, then search again.
-- **Someone else has claimed it?** Ask an officer to move the link.
-
 Next: [**Signing up for events**](/guides/signing-up/) and [**Your profile and notifications**](/guides/my-profile/).
+
+## Troubleshooting
+
+- **My character isn't in the search.** An officer has to add you to the roster first, or fix your name. Ask one, then search again.
+- **I asked for my character and heard nothing.** Ask an officer to open `/claim-requests`. Your request is waiting there.
+- **Someone else has claimed my character.** Ask an officer to move it to you.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

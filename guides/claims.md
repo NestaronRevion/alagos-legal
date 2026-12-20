@@ -54,6 +54,10 @@ The member is told by DM. If their DMs are closed, Alagos tells you.
 
 See [**The roster and player editor**](/guides/roster-and-claims/) and [**Members' own characters**](/guides/own-characters/). Members read [**Claiming your character**](/guides/claiming/).
 
+## Troubleshooting
+
+- **I never see claim requests.** Set a **Claim Requests** channel in `/guild-settings show` → **Channels**. Open requests are always in `/claim-requests`.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

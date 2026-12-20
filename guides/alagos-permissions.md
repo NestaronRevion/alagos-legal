@@ -48,6 +48,10 @@ You need to be a server admin. You can also add them yourself: **Server Settings
 
 A channel can still block Alagos. It tells you which permission is missing; see [**When Alagos can't post**](/guides/channel-problems/).
 
+## Troubleshooting
+
+- **A feature says Alagos is missing a permission.** Run `/setup`, open the last screen and press **🔑 Approve in Discord**. No button there? Alagos has everything it asks for, so check the channel's own permissions: see [**When Alagos can't post**](/guides/channel-problems/).
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

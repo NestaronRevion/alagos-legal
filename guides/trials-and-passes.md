@@ -38,6 +38,10 @@ A new server gets Premium free for 30 days. Premium is also sometimes sold for 3
 
 `/subscription` shows the date Premium runs until. See [**Plans and limits**](/guides/plans/).
 
+## Troubleshooting
+
+- **My trial code is refused.** A code works once and expires after 30 days, and each server gets one trial. Think it's a mistake? Press **🛟 Get help** in `/help`.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

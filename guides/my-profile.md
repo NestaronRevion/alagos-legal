@@ -47,6 +47,10 @@ Each message has a button to stop that kind, such as **Stop event reminder DMs**
 
 Going on leave and your alts: see [**Leave and your characters**](/guides/leave-and-characters/).
 
+## Troubleshooting
+
+- **I don't get messages from Alagos.** Right-click the server icon → **Privacy Settings** → turn on **Direct Messages**. Then check the **Notifications** tab: your choices, quiet hours and **Pause all**.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

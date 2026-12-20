@@ -48,6 +48,10 @@ Good to know:
 
 Alagos gives the role to everyone it fits and keeps it up to date. Removing a rule takes its role off. See also [**Role panels**](/guides/role-panels/) and [**Who can do what**](/guides/who-can-do-what/).
 
+## Troubleshooting
+
+- **Alagos doesn't give the role.** In **Server Settings → Roles**, drag the Alagos role above the role it should give, and check **Manage Roles** is on for Alagos. Then check the member has a claimed character.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

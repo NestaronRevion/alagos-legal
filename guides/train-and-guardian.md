@@ -63,6 +63,11 @@ Running it again on the same day replaces that train (it asks first). **Edit tra
 - **Attendance not saved?** The train preview names the event, with a button to record it.
 - Who's waiting for a turn: see [**DC Dark Legion reports**](/guides/dcdl-reports/).
 
+## Troubleshooting
+
+- **A player is never picked.** They need saved attendance at recent events and can't be on leave. **👥 Who can be picked** shows your rules. They may also have had their turn this cycle.
+- **It says today's run is already done.** Press **Pick new players** to replace it. To change one seat or post, use **Edit train** or **Edit Guardians** on the post instead.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

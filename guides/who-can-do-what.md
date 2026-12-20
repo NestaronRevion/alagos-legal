@@ -44,6 +44,10 @@ Each **bundle** is a set of jobs, held by the roles you pick:
 
 Roles you pick can use that bundle's buttons and commands at once. See also [**Automatic roles**](/guides/automatic-roles/) and [**Role panels**](/guides/role-panels/).
 
+## Troubleshooting
+
+- **An officer is told they don't have permission.** Their Discord role isn't set up in Alagos yet. Open `/guild-settings permissions` and add the role under **Officer**.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

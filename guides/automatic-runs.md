@@ -41,6 +41,10 @@ On **Premium**, the train and Guardian rotation run by themselves. On **Free**, 
 
 **📅 Run automatically** lists your runs. Pick one to change its time or switch it off. What a run posts: [**The train and Guardian**](/guides/train-and-guardian/).
 
+## Troubleshooting
+
+- **It didn't run by itself.** Automatic runs need Premium and a post channel Alagos can use. They're also skipped on a day someone already ran it by hand. The Officer Log says why.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

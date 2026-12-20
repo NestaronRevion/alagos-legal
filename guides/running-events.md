@@ -61,6 +61,12 @@ Members sign up from the post (see [**Signing up for events**](/guides/signing-u
 
 See [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/role-slots/), [**Repeating, skipping and cancelling**](/guides/repeating-events/) and [**Event banners**](/guides/event-banners/).
 
+## Troubleshooting
+
+- **I made an event, but it isn't in the channel.** It's saved but not posted. Open it from **🗓️ Upcoming events**, go to **✅ Review** and press **📢 Post event**.
+- **The event shows the wrong time.** Check the timezone in `/guild-settings show` → **Server setup**. Events you made before changing it keep their time, so edit those.
+- **Nobody was pinged.** Pick the role to ping on the event's **Notifications** tab.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

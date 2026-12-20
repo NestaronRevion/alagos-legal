@@ -52,6 +52,10 @@ Results after each round, incident reports, penalties and the standings. An admi
 - **📊 Standings** shows them privately; the standings post shows them to everyone.
 - See [**Racing in a championship**](/guides/simracing-drivers/) for what drivers see.
 
+## Troubleshooting
+
+- **Drivers can't report an incident.** Open the championship, press **⚖️ Steward settings** and pick a stewards' channel.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

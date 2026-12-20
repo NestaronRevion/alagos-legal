@@ -41,6 +41,11 @@ A message of buttons members press to take a role, for example their game or reg
 
 Later changes update the posted panel by themselves. See also [**The welcome flow**](/guides/welcome-flow/), [**Automatic roles**](/guides/automatic-roles/) and [**Custom panels**](/guides/custom-panels/).
 
+## Troubleshooting
+
+- **Alagos refuses my role.** Roles with moderation or admin permissions can't go on a panel. Pick another role.
+- **Pressing a button doesn't give the role.** In **Server Settings → Roles**, drag the Alagos role above it.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

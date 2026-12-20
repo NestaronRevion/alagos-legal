@@ -54,6 +54,12 @@ Press **🚫 Cancel event** in the editor. On one week it cancels only that week
 
 Each week appears as its own post. See [**Creating an event**](/guides/running-events/) and [**Event templates**](/guides/event-templates/).
 
+## Troubleshooting
+
+- **This week's event wasn't posted.** The reason is in your Officer Log or Problems channel. Fix it, then open the event from `/event-list` and press **📢 Post event** on the **✅ Review** tab.
+- **The event moved by an hour when the clocks changed.** Open its **Schedule** tab and set **When the clocks change…**
+- **I only want to miss one week.** Use **⏭️ Skip a week**. Cancelling the series ends every week after it.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

@@ -60,6 +60,10 @@ At the Team Post time the teams are posted in the event's channel, pinging its m
 
 More: [**Automatic teams and team rules**](/guides/teams-automatic/) and [**Drift and the ERT**](/guides/teams-drift-and-ert/).
 
+## Troubleshooting
+
+- **The team post didn't go out.** Check that teams are set (**✏️ Assign players**), and that the event has a channel and a **Team Post** time.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

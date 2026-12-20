@@ -47,6 +47,12 @@ Event posts show the time in your own timezone and who has signed up. You answer
 - If you said you'll attend, you get a reminder by DM.
 - Only people an officer confirms afterwards get credit. Signing up isn't attending.
 
+## Troubleshooting
+
+- **Discord says "This interaction failed".** Wait a few seconds and press the button again. If it keeps happening, tell an officer.
+- **It says I need a character.** Run `/my-profile`, open your game's tab, then **👤 My characters**, and add one. No button to add one? Ask an officer. Then sign up again.
+- **The sign-up buttons are gone or don't work.** Sign-ups have closed, or the event has started or was cancelled. Ask an officer.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

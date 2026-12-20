@@ -44,6 +44,11 @@ Counts how long each side has held City Hall in an Ultimate or Battle for Gotham
 - The call-outs channel: each capture, **They can't win**, and the cycle detail when the match ends.
 - **📊 SUMMARY** and **📋 CYCLE DETAIL**: totals, gain per cycle, best and worst cycle.
 
+## Troubleshooting
+
+- **The panel didn't appear.** An earlier match is still open. Press **⏹ MATCH END** on its panel, and the new one posts within a minute or two.
+- **We missed some captures.** Press **✏️ CORRECT** and type both sides' times from the game screen.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

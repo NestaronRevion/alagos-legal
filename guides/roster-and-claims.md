@@ -63,6 +63,10 @@ When a member with a claimed character leaves, the roster shows **🚪 left the 
 
 See [**Approving claims**](/guides/claims/), [**Members' own characters**](/guides/own-characters/) and [**Updating many players**](/guides/bulk-updates/).
 
+## Troubleshooting
+
+- **I can't find a player.** Press **Show inactive** or **Show on leave**. To bring back someone inactive, open them and press **Set active**.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

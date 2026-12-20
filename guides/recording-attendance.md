@@ -54,6 +54,11 @@ To fix it later, open the panel again, correct it and save.
 
 The saved list shows in [**Reports**](/guides/reports/) and counts towards rotations and Red Boxes.
 
+## Troubleshooting
+
+- **A player isn't in the list.** Only active players are listed. In `/roster`, press **Show inactive**, open the player and press **Set active**.
+- **People who signed up aren't ticked.** Alagos can match a sign-up only to a claimed character. Tick them by name this time, and ask them to run `/claim`.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

@@ -38,8 +38,6 @@ description: "Send a comment, question or complaint to the officers without your
 3. Write your message and send it.
 4. Write down your reference code.
 
-No DM? Allow direct messages from the server (right-click the server, **Privacy Settings**, **Direct Messages**), then try again.
-
 ### Getting a reply
 
 1. Choose **📬 Check for a reply** in the DM, or run `/feedback` again.
@@ -48,6 +46,11 @@ No DM? Allow direct messages from the server (right-click the server, **Privacy 
 ## What you'll see and where to get help
 
 The check shows whether it was delivered or dealt with, and any replies. Officers may also answer publicly under your code, without your message.
+
+## Troubleshooting
+
+- **I ran `/feedback` but got no message.** Right-click the server icon → **Privacy Settings** → turn on **Direct Messages**. Then run it again.
+- **I lost my code.** It can't be looked up, because Alagos doesn't know who sent what. Send your feedback again for a new code.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

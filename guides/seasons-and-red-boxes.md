@@ -67,6 +67,12 @@ Usually nothing is needed. If something looks wrong:
 - **📊 Reports** → **🎁 Red Box history**: everyone's boxes, most recent first.
 - See [**DC Dark Legion reports**](/guides/dcdl-reports/) and [**Recording attendance**](/guides/recording-attendance/).
 
+## Troubleshooting
+
+- **I can't give a Red Box.** Save the attendance first: press **📋 Record attendance** on the event, then **✅ Finish & Save**. Then press **🎁 Assign Red Box**.
+- **The season has already ended.** You can still give its boxes. Open it under **🏙️ Gotham** or **⚡ Krypton Rush** on the officer panel.
+- **I gave the box to the wrong person.** Open the season and press **↩️ Take back a box** within 7 days.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 

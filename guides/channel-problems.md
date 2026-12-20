@@ -38,6 +38,12 @@ When Alagos can't post in a channel, it tells you what's missing and how to fix 
 
 **🔍 Check channels** on the Channels tab checks every channel Alagos uses and shows what to fix. See [**Alagos's permissions**](/guides/alagos-permissions/).
 
+## Troubleshooting
+
+- **I gave Alagos the permissions, but it still can't post.** Look for a red ✗ beside the Alagos role on the channel, and check the channel's category too. If the channel is private, add the Alagos role to it. Then press **🔍 Check channels**.
+- **The event posted, but there's no discussion thread.** Allow **View Channel**, **Read Message History** and **Create Public Threads** for the Alagos role in that channel. Don't want threads? Turn them off in `/guild-settings show` → **Events** → **✏️ Threads & attendance**.
+- **The channel was deleted.** Pick a new one in `/guild-settings show` → **Channels**. An event keeps its own channel: change it on the event's **Schedule** tab.
+
 Questions? Ask on the Alagos support server.
 {% endraw %}
 
