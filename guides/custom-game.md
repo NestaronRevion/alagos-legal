@@ -24,7 +24,7 @@ Sets up a game Alagos doesn't have, for your server only: members sign up by cla
 
 ## How it works
 
-- Free. One per server.
+- Free: one game. Premium: three, each with its own roles, classes and details. Add one with **➕ Add another custom game** on your game's screen.
 - Up to 10 roles and 24 classes.
 - Up to 5 character details, such as Level or Element. Premium has 10.
 - Classes are optional. Without them, members pick a role when they sign up.
@@ -45,7 +45,7 @@ To change it later: `/guild-settings show` → **Games** → your game → **�
 
 ## What you'll see and where to get help
 
-Your game is listed on **New event**, and members add their characters in `/my-profile`. If Premium ends and you have more than 5 details, you choose which 5 to keep. The rest are paused, with every character's value kept.
+Your game is listed on **New event**, and members add their characters in `/my-profile`. If Premium ends, you keep one game and 5 of its details, chosen on **📌 What you keep** (until then, the game with the latest event). The rest are paused, with everything kept.
 
 See [**Event templates**](/guides/event-templates/), [**Members' own characters**](/guides/own-characters/) and [**What you keep on Free**](/guides/what-you-keep/).
 
