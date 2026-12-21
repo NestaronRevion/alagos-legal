@@ -46,7 +46,8 @@ Counts how long each side has held City Hall in an Ultimate or Battle for Gotham
 
 ## Troubleshooting
 
-- **The panel didn't appear.** An earlier match is still open. Press **⏹ MATCH END** on its panel, and the new one posts within a minute or two.
+- **The panel didn't appear.** An earlier match is still open. Press **⏹ MATCH END** on its panel, and the new one posts within a minute or two. A practice match, or a match started more than a day ago, is ended by Alagos itself.
+- **The officers were told the panel could not be posted.** The notice says why: usually Alagos is missing a permission in the tracker's channel, and the notice has the steps.
 - **We missed some captures.** Press **✏️ CORRECT** and type both sides' times from the game screen.
 
 Questions? Ask on the Alagos support server.
