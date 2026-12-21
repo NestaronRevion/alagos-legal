@@ -41,7 +41,7 @@ Counts how long each side has held City Hall in an Ultimate or Battle for Gotham
 ## What you'll see and where to get help
 
 - The panel: who holds City Hall, both totals, the gap, and **🔮 the forecast** once a side has 20:00.
-- The call-outs channel: each capture, **They can't win**, and the cycle detail when the match ends.
+- A thread for each battle, in the call-outs channel (under the panel when they share a channel): each capture, **They can't win**, and the cycle detail when the match ends. The thread is archived after the match, and you can still read it.
 - **📊 SUMMARY** and **📋 CYCLE DETAIL**: totals, gain per cycle, best and worst cycle.
 
 ## Troubleshooting
@@ -49,6 +49,7 @@ Counts how long each side has held City Hall in an Ultimate or Battle for Gotham
 - **The panel didn't appear.** An earlier match is still open. Press **⏹ MATCH END** on its panel, and the new one posts within a minute or two. A practice match, or a match started more than a day ago, is ended by Alagos itself.
 - **The officers were told the panel could not be posted.** The notice says why: usually Alagos is missing a permission in the tracker's channel, and the notice has the steps.
 - **We missed some captures.** Press **✏️ CORRECT** and type both sides' times from the game screen.
+- **The call-outs are in the channel, not a thread.** Alagos needs **Create Public Threads** and **Send Messages in Threads** in the call-outs channel. The admins are told which one is missing; once it's given, the next call-out goes in the battle's thread.
 
 Questions? Ask on the Alagos support server.
 {% endraw %}
