@@ -25,7 +25,8 @@ A repeating event posts itself every week (or two weeks, or every other day), ea
 ## How it works
 
 - Each week's post appears shortly before it's due: **Post each week's event** on the Notifications tab (an hour by default).
-- To move a series to another day, change its date.
+- The first event posts itself too. To put it up sooner, press **📢 Post event**.
+- To move a series to another day or time, open the series and edit **Next event** on the **Schedule** tab. Events already posted stay as they are.
 - **Different time on some days** moves the time on certain weekdays: `thu:-60` starts an hour earlier on Thursdays.
 - **When the clocks change**, a repeating event keeps its local time: 20:00 stays 20:00. DC Dark Legion events keep the game's UTC time instead. To change one series, use **When the clocks change…** on the Schedule tab.
 - Free allows 3 repeating events at a time.
@@ -46,9 +47,10 @@ On the editor's **Schedule** tab, set **Repeats** to **Every week**, **Every two
 
 ### Cancelling
 
-Press **🚫 Cancel event** in the editor. On one week it cancels only that week. On the series it ends the series. Keep the post, marked cancelled, or delete it too.
+- **One week:** open that week and press **🚫 Cancel event** on **✅ Review**. Keep the post, marked cancelled, or delete it too.
+- **The whole series:** open the series and press **🚫 Cancel series** at the bottom of **✅ Review**. Events already posted stay.
 
-**Cancelling the first event of a series ends the whole series.** To call off one week, skip it.
+**Cancelling the first event before it takes place also ends the whole series.** To call off one week, skip it.
 
 ## What you'll see and where to get help
 
@@ -58,6 +60,7 @@ Each week appears as its own post. See [**Creating an event**](/guides/running-e
 
 - **This week's event wasn't posted.** The reason is in your Officer Log or Problems channel. Fix it, then open the event from `/event-list` and press **📢 Post event** on the **✅ Review** tab.
 - **The event moved by an hour when the clocks changed.** Open its **Schedule** tab and set **When the clocks change…**
+- **There is no Post event button on my series.** It says **Already running** because Alagos posts each event by itself. The button opens the latest post.
 - **I only want to miss one week.** Use **⏭️ Skip a week**. Cancelling the series ends every week after it.
 
 Questions? Ask on the Alagos support server.
