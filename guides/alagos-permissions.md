@@ -37,7 +37,7 @@ What each permission Alagos asks for is used for. Alagos is never an administrat
 
 ## How to give them
 
-Run `/setup` and open the last screen. If Alagos is missing any, they're listed there.
+If Alagos is missing any, run `/setup` and press **Done**: the last screen lists them.
 
 1. Press **🔑 Approve in Discord** under the list. Discord opens its own page for your server, with the missing permissions ticked.
 2. Press **Authorize**. Discord adds them to Alagos's role.
@@ -50,7 +50,7 @@ A channel can still block Alagos. It tells you which permission is missing; see 
 
 ## Troubleshooting
 
-- **A feature says Alagos is missing a permission.** Run `/setup`, open the last screen and press **🔑 Approve in Discord**. No button there? Alagos has everything it asks for, so check the channel's own permissions: see [**When Alagos can't post**](/guides/channel-problems/).
+- **A feature says Alagos is missing a permission.** Run `/setup`, press **Done**, then press **🔑 Approve in Discord**. No button there? Alagos has everything it asks for, so check the channel's own permissions: see [**When Alagos can't post**](/guides/channel-problems/).
 
 Questions? Ask on the Alagos support server.
 {% endraw %}

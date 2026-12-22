@@ -25,7 +25,7 @@ Guardian cities are the cities your league defends. Eligibility sets who the tra
 ## How it works
 
 - Up to 25 cities. Each is either:
-  - **Static**: one fixed city guardian; the rotation fills its other posts.
+  - **One fixed guardian**: the same city guardian every week; the rotation fills its other posts.
   - **Rotation**: a named group takes turns at all four posts.
 - **Archive** a city you no longer use. It keeps its history.
 - Eligibility presets (free):
@@ -41,7 +41,7 @@ Guardian cities are the cities your league defends. Eligibility sets who the tra
 
 1. On the officer panel, open **🛡️ Guardian** and press **🏙️ Cities**.
 2. Press **➕ Add city** and give its name and city guardian.
-3. For a rotating city, press **Switch to rotation**, then **➕ Add members**.
+3. For a rotating city, press **Switch to rotation**, then **➕ Add members**. **Use one fixed guardian** switches it back.
 
 ### Who the rotations may pick
 

@@ -47,7 +47,7 @@ Shows who's been turning up, what past events looked like, who has gone quiet, a
 
 - **💤 Who's gone quiet**: active players by time since they last attended.
 - **📅 What's scheduled**: the next 7 days of events. **🔧 Fix missing reminders** appears when some won't send their reminder or start post (needs **Manage events**).
-- **🔎 Change history**: who changed what. **🔍 Filter** narrows it (needs **View the audit log**).
+- **🔎 Change history**: who changed what. **🔍 Filter** narrows it (needs **View the change history**).
 
 ## What you'll see and where to get help
 

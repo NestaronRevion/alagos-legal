@@ -24,9 +24,9 @@ A repeating event posts itself every week (or two weeks, or every other day), ea
 
 ## How it works
 
-- Each week's post appears shortly before it's due: **Post before** on the Notifications tab (an hour by default).
+- Each week's post appears shortly before it's due: **Post each week's event** on the Notifications tab (an hour by default).
 - To move a series to another day, change its date.
-- **Weekday time shift** moves the time on certain weekdays: `thu:-60` starts an hour earlier on Thursdays.
+- **Different time on some days** moves the time on certain weekdays: `thu:-60` starts an hour earlier on Thursdays.
 - **When the clocks change**, a repeating event keeps its local time: 20:00 stays 20:00. DC Dark Legion events keep the game's UTC time instead. To change one series, use **When the clocks change…** on the Schedule tab.
 - Free allows 3 repeating events at a time.
 - **📝 Edit the series** on a week's post changes every later week. Editing a single week changes only that week.
@@ -35,7 +35,7 @@ A repeating event posts itself every week (or two weeks, or every other day), ea
 
 ### Repeating
 
-On the editor's **Schedule** tab, set **Recurrence** to **Weekly**, **Biweekly** or **Every Other Day**.
+On the editor's **Schedule** tab, set **Repeats** to **Every week**, **Every two weeks** or **Every other day**.
 
 ### Skipping a week
 

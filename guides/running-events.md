@@ -47,8 +47,8 @@ On the **Sign-ups** tab:
 - **Max attendees**: a limit on Will Attend. Blank for none.
 - **Sign-ups close**: stops new answers at a set time.
 - **Response labels**: renames the buttons, one per line. `Subs:10` gives one its own limit.
-- **Multi-Response**: members can pick more than one answer.
-- **Signup role**: only one role can sign up.
+- **Members can pick several answers**: they can press more than one.
+- **Who can sign up**: everyone, or only one role.
 - **Record attendance**: adds an attendance step when it starts.
 
 ### Editing

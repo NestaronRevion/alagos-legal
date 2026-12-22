@@ -60,7 +60,7 @@ Next: [**Creating an event**](/guides/running-events/). Playing DC Dark Legion? 
 ## Troubleshooting
 
 - **Discord says "This command is outdated".** Reload Discord: **Ctrl+R** on a computer, or close and reopen the app on a phone. Then run the command again.
-- **Setup says a step is still left.** Run `/setup`, open the last screen and press the button beside that step.
+- **Setup says a step is still left.** Run `/setup`, press **Done** and press the button beside that step.
 - **I lost the setup message.** Run `/setup`. It carries on where you stopped.
 
 Questions? Ask on the Alagos support server.

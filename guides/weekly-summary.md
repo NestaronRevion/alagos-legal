@@ -24,7 +24,7 @@ Posts last week's attendance for officers on the day you choose. Needs a Premium
 
 ## How it works
 
-- Posted at 18:00 your time, in the channel you pick or the Officer Log.
+- Posted at 18:00, server timezone, in the channel you pick or the Officer Log.
 - Shows events held, attendance against the week before, the most active members, and how many have gone quiet.
 
 ## How to set it up
