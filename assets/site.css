@@ -59,11 +59,19 @@ p { margin: 0; }
   border-bottom: 1px solid rgba(242, 193, 78, 0.18); }
 .topnav .wrap { display: flex; align-items: center; gap: 20px; min-height: 60px; }
 .brand { font: 800 1.3rem/1 var(--display); color: var(--sky-ink); text-decoration: none; letter-spacing: 0.01em; }
-.navlinks { display: none; gap: 22px; margin-left: auto; }
+.navlinks { display: flex; gap: 22px; margin-left: auto; }
 .navlinks a { color: var(--sky-muted); text-decoration: none; font-weight: 600; }
 .navlinks a:hover { color: var(--bolt-bright); }
 .topnav .btn { margin-left: auto; }
-@media (min-width: 680px) { .navlinks { display: flex; } .topnav .btn { margin-left: 8px; } }
+@media (min-width: 680px) { .topnav .btn { margin-left: 8px; } }
+/* On a phone the links are a second row, which scrolls sideways if it has to. */
+@media (max-width: 679px) {
+  html { scroll-padding-top: 108px; }
+  .topnav .wrap { flex-wrap: wrap; row-gap: 0; }
+  .topnav .btn { margin-block: 11px; }
+  .navlinks { order: 3; width: 100%; margin: 0; gap: 14px; justify-content: space-between; overflow-x: auto; }
+  .navlinks a { padding: 6px 0 12px; font-size: 0.95rem; white-space: nowrap; }
+}
 
 /* Hero */
 .hero { position: relative; overflow: hidden; color: var(--sky-ink); background: var(--sky) url("/images/hero.jpg") 70% center / cover no-repeat; }
