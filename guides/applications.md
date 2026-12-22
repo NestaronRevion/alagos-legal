@@ -52,6 +52,10 @@ On each application's card:
 
 ## What you'll see and where to get help
 
+**A card is missing?** `/guild-settings show` → **Members** → **📝 Applications** → **🔄 Post missing cards**.
+
+**An applicant's choice is no longer offered?** Message them, press **❌ Deny**, and ask them to apply again.
+
 Once decided, the card shows who decided and its thread is locked. The applicant is told by DM.
 
 See [**The welcome flow**](/guides/welcome-flow/) and [**Who can do what**](/guides/who-can-do-what/).

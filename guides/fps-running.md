@@ -54,6 +54,8 @@ On the card: **✏️ Decide the score**, **✅ Keep the score**, or **⚖️ Gi
 2. **Use the standings** or **Choose the order**.
 3. Choose each round's length and whether there's a third-place match.
 
+**To begin again** after a result: **🏆 Playoffs** → **Start the bracket over**. It deletes the playoff results; the league table doesn't change.
+
 ### Match times
 
 Captains set the time with **🕒 Set match time** on the standings post. A team that didn't show: enter a forfeit.
