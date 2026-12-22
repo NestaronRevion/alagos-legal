@@ -44,7 +44,7 @@ Results after each round, incident reports, penalties and the standings. An admi
 1. On the report's card, press **⚖️ Give a penalty** or **✅ No further action**.
 2. Write the reason. Drivers read it.
 
-**➕ Another penalty** adds a second penalty to a decided report.
+**Another penalty** adds a second penalty to a decided report.
 
 ## What you'll see and where to get help
 

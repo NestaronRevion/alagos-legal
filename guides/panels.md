@@ -25,9 +25,9 @@ Two messages with buttons, so people press a button instead of typing commands.
 ## How it works
 
 - **Member panel**: **My profile**, **Claim my character**, **Send feedback** and **Help**. Put it where members can see it.
-- **Officer panel**: put it where only officers can see it.
-  - **Events**: **➕ New event**, **📅 Event management** (upcoming events, attendance, past events, templates) and **📢 Announcements**.
-  - **Member management**: **👥 Roster** (with the character claims) and **💬 Feedback**.
+- **Officer panel**: put it where only officers can see it. Alagos asks first if members can see the channel.
+  - **Events**: **🆕 New event**, **📅 Event management** (upcoming events, attendance, past events, templates) and **📢 Announcements**.
+  - **Member management**: **👥 Roster** (with the character claims) and **💬 Read feedback**.
   - Your game's buttons. DC Dark Legion: **🏙️ Gotham**, **⚡ Krypton Rush**, **🚂 Train** and **🛡️ Guardian**.
   - **📊 Reports** and **⚙️ Settings**. **💰 Loot** and **🏆 Championships** appear once you use them.
 - Each button opens privately, and shows only what that person may use.

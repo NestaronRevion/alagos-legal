@@ -50,7 +50,7 @@ Press **✏️ Points per event** and list each event's value, one a line, like 
 
 ### Adjusting points
 
-**➕ Adjust points** adds or takes points for one player. A reason is required.
+**Adjust points** adds or takes points for one player. A reason is required.
 
 ## What you'll see and where to get help
 

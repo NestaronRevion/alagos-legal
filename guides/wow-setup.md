@@ -39,7 +39,7 @@ Raid sign-ups by class and spec, characters with their realm, the current raids 
 
 ### Who adds characters
 
-In the game's settings, press **👤 Who adds characters**: **Members add their own** (default), **Members ask, an officer approves**, or **Officers only**.
+In the game's settings, press **Who adds characters**: **Members add their own** (default), **Members ask, an officer approves**, or **Officers only**.
 
 ### Raids from templates
 
@@ -47,7 +47,7 @@ In the game's settings, press **👤 Who adds characters**: **Members add their 
 2. Pick a template by name.
 3. Give the date and time.
 
-To change the size, edit the slots in the event editor (**Signups** → [**Role slots**](/guides/role-slots/)). Make your own templates in **📋 Event templates** in `/guild-settings show` → **Events**.
+To change the size, edit the slots in the event editor (**Sign-ups** → [**Role slots**](/guides/role-slots/)). Make your own templates in **📋 Event templates** in `/guild-settings show` → **Events**.
 
 ### Coming from Raid-Helper (free)
 

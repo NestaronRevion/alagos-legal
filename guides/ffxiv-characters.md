@@ -30,7 +30,7 @@ Add your character once. Alagos then signs you up with the right job for the rol
 ## How to sign up
 
 1. Open `/my-profile`, then the Final Fantasy XIV tab.
-2. Press **👤 My characters**, then **➕ Add my character**.
+2. Press **My characters**, then **➕ Add my character**.
 3. Give its **name** and **World**.
 4. Open the character and pick your **main job** and **second job**.
 5. Under **🎭 Jobs I play**, tick every job you play.

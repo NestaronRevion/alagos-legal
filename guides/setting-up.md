@@ -37,7 +37,7 @@ A few quick steps, and you can schedule events.
 5. **Events channel**: pick where events are posted, or press **🪄 Make a channel for me**. Members must be able to see it.
 6. **Problems channel**: pick a channel, or press **🪄 Make a channel for me**. Keep it to admins.
 
-That's it. Press **➕ New event** to make your first one.
+That's it. Press **🆕 New event** to make your first one.
 
 **⚙️ More options** sets up the rest when you want it: your game's settings, officer roles, more channels, panels. All of it is optional.
 

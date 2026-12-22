@@ -57,7 +57,7 @@ Not given on the day? Open the season under **🏙️ Gotham** on the officer pa
 
 Usually nothing is needed. If something looks wrong:
 
-- **🏙️ Gotham** → **➕ New season**: adds a season by hand.
+- **🏙️ Gotham** → **New season**: adds a season by hand.
 - On a season, **🔗 Set the first battle** picks the Battle for Gotham it starts with, and **🗑️ Delete season** removes one with no boxes given.
 - **⚡ Krypton Rush** → **📅 Season start date**: when season 1 began.
 

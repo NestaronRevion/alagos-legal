@@ -31,7 +31,7 @@ Operation sign-ups by Discipline, characters with their server, Operation templa
 ## How to set it up
 
 1. Open `/guild-settings show` → **Games** and pick **Star Wars: The Old Republic** in **➕ Add a game…**.
-2. To change who adds characters, press **👤 Who adds characters** in the game's settings.
+2. To change who adds characters, press **Who adds characters** in the game's settings.
 3. For an Operation, press **New event** and pick a template, such as **Children of Nul (8)**.
 4. Coming from Raid-Helper? Open `/guild-settings show` → **Server setup** and press **📥 Import from Raid-Helper**.
 

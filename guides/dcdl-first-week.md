@@ -32,7 +32,7 @@ Takes you through what Alagos needs before it can run your train, Guardian and t
 ### 1. Add your players
 
 - **Import a file** (Premium, and included in the free trial). See [**Updating many players**](/guides/bulk-updates/).
-- **Let members add themselves.** Open `/guild-settings show` → **Games** → **DC Dark Legion**, press **👤 Who adds characters** and pick **Members ask, an officer approves**. Members add theirs in `/my-profile`.
+- **Let members add themselves.** Open `/guild-settings show` → **Games** → **DC Dark Legion**, press **Who adds characters** and pick **Members ask, an officer approves**. Members add theirs in `/my-profile`.
 - **Paste a list.** Press **👥 Roster** on the officer panel, then **Add several players**, and paste the in-game names, one a line.
 - **One at a time.** On the roster, press **Add player**.
 
@@ -40,7 +40,7 @@ Then set power: **👥 Roster** → **Update power** does many players at once. 
 
 ### 2. Run one event
 
-1. Press **➕ New event** on the officer panel.
+1. Press **🆕 New event** on the officer panel.
 2. On the **Details** tab, pick **Guardian**, **Krypton Rush**, **Gotham Events** or **Forge Breach**. The train counts these.
 3. On **✅ Review**, press **📢 Post event**.
 4. When it starts, press **📋 Record attendance** on its post, tick who came, then press **✅ Finish & Save**.

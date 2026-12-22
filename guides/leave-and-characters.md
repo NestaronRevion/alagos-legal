@@ -32,9 +32,9 @@ From `/my-profile` you can go on leave, list your previous leagues and who refer
 
 ### Going on leave
 
-1. Run `/my-profile` and press **Change** beside **On leave**.
-2. Press **I'm away**, or pick how many days you'll be away.
-3. Press **I'm back** when you return.
+1. Run `/my-profile` and press **Set on leave**.
+2. Press **Set on leave** again, or pick how long you expect to be away.
+3. Press **End leave** when you're back. Leave doesn't end by itself.
 
 ### Previous leagues and who referred you
 
@@ -42,9 +42,9 @@ Press **Edit** beside these, list your old leagues (separated by commas) and pic
 
 ### Your characters
 
-1. Open your game's tab and press **👤 My characters**.
+1. Open your game's tab and press **Open** beside **My characters**.
 2. Pick one, then **✏️ Edit** or **⭐ Make my main**.
-3. Not on the roster yet? The **About me** tab may offer **➕ Add my character**.
+3. Not on the roster yet? The **About me** tab may offer **Add my character**.
 
 ## What you'll see and where to get help
 

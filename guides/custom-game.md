@@ -24,7 +24,7 @@ Sets up a game Alagos doesn't have, for your server only: members sign up by cla
 
 ## How it works
 
-- Free: one game. Premium: three, each with its own roles, classes and details. Add one with **➕ Add another custom game** on your game's screen.
+- Free: one game. Premium: three, each with its own roles, classes and details. Add one with **Add another custom game** on your game's screen.
 - Up to 10 roles and 24 classes.
 - Up to 5 character details, such as Level or Element. Premium has 10.
 - Classes are optional. Without them, members pick a role when they sign up.
