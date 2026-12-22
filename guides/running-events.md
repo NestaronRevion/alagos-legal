@@ -45,7 +45,7 @@ An event is a post members sign up for: a raid, a match, a meeting. You build it
 On the **Sign-ups** tab:
 
 - **Max attendees**: a limit on Will Attend. Blank for none.
-- **Sign-ups close**: stops new answers at a set time before the event. Leave it blank to close them when it starts.
+- **Sign-ups close**: stops new answers before the event. Type how long before, for example `2 hours`. Leave it blank to close them when it starts.
 - **Response labels**: renames the buttons, one per line. `Subs:10` gives one its own limit.
 - **Members can pick several answers**: they can press more than one.
 - **Who can sign up**: everyone, or only one role.

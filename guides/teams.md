@@ -40,7 +40,7 @@ Every player keeps the same Gotham job each week: City Hall, a cannon team, or R
 ### The weekly team post
 
 1. Open a Gotham event in the event editor.
-2. On the **Notifications** tab, set the **Team Post** time. It carries over to the next weeks.
+2. On the **Notifications** tab, set **Team Post** to how long before the event the teams go out, for example `1 day 6 hours`. It carries over to the next weeks.
 
 ### Looking after the teams
 
