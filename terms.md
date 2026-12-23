@@ -3,7 +3,7 @@ title: Terms of Service
 ---
 # Alagos Terms of Service
 
-**Effective:** December 24, 2026
+**Effective:** December 23, 2026
 
 These terms are an agreement between you and Jason Lagasse, Indiana, United States ("we", "us"), who run Alagos. They apply to anyone who adds Alagos to a Discord server or uses it. By doing either, you accept them. If you do not, do not add or use Alagos.
 
@@ -111,7 +111,7 @@ To the extent the law allows, we are not liable for indirect or consequential lo
 When these terms change, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. If you keep using Alagos after a change takes effect, you accept the new terms; if you do not accept them, remove Alagos. Every earlier version stays visible in this page's public history.
 
 **Changes**
-- December 24, 2026: the higher paid plan, never sold as Community, is now called Premium Pro; repeating events added to what a server keeps in use; the example of a free plan limit (section 7).
+- December 23, 2026: the higher paid plan, never sold as Community, is now called Premium Pro; repeating events added to what a server keeps in use; the example of a free plan limit (section 7).
 - December 22, 2026: Premium passes are sold all year, any member of a server can use one there as a gift, and a pass waits for a free trial or a monthly subscription to end (section 7).
 - December 21, 2026: the founder price is removed (section 7). It was never offered, so no server is affected.
 - December 20, 2026: custom game character details added to what a server keeps in use (section 7).
