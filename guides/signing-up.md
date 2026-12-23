@@ -26,6 +26,7 @@ Event posts show the time in your own timezone and who has signed up. You answer
 
 - Some events allow more than one answer ("Multiple responses allowed"). Each button turns that answer on or off.
 - **Events with roles** (Tank, Healer, DPS): you're in, or on that role's **bench**. You move up when someone drops out, and Alagos DMs you.
+- **Full events**: up to 10 more people go on the **waitlist**. You move up when someone drops out, and Alagos DMs you.
 - If you can't sign up, Alagos tells you why.
 - **✏️ Edit event**, **📝 Edit the series** and **📋 Record attendance** are for officers.
 - **Repeating events**: each week is a new post. Sign up again each time.
@@ -35,6 +36,13 @@ Event posts show the time in your own timezone and who has signed up. You answer
 1. Press a button under the event: usually ✅ **Will Attend**, 🔶 **Tentative** or ⛔ **Won't Attend**.
 2. Changed your mind? Press a different one.
 3. **🔔 Reminders** on the confirmation turns off reminders for this event only. For every event, use `/my-profile`.
+
+### Add it to your calendar
+
+1. Press **📅 Add to calendar** on the event post.
+2. For Google Calendar, press the button. For Apple Calendar, Outlook and others, open the file.
+
+Your calendar doesn't change by itself. If the event moves and you're signed up, Alagos DMs you the new time: press **📅 Update my calendar** there.
 
 ### Events with roles
 
@@ -49,6 +57,7 @@ Event posts show the time in your own timezone and who has signed up. You answer
 
 ## Troubleshooting
 
+- **I have the event twice in my calendar.** Some calendars add the updated file as a new entry. Delete the one with the old time.
 - **Discord says "This interaction failed".** Wait a few seconds and press the button again. If it keeps happening, tell an officer.
 - **It says I need a character.** Run `/my-profile`, open your game's tab, then **My characters**, and add one. No button to add one? Ask an officer. Then sign up again.
 - **The sign-up buttons are gone or don't work.** Sign-ups have closed, or the event has started or was cancelled. Ask an officer.

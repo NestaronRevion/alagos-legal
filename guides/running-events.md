@@ -20,13 +20,13 @@ description: "Creating an event, the editor's tabs, sign-up options and editing.
 {% raw %}
 ## What it does
 
-An event is a post members sign up for: a raid, a match, a meeting. You build it in a private editor, then post it.
+An event is a post members sign up for: a raid, a match, a meeting. You make it privately, then post it.
 
 ## How it works
 
 - You need **Manage events** (officers by default).
 - Times are in your server's timezone. Add `UTC` after the time to give it in UTC.
-- The editor has five tabs:
+- **✏️ More settings** opens the editor, with five tabs:
   - **Details**: title, description, event type and banner.
   - **Schedule**: channel, date and time, length, and whether it repeats.
   - **Sign-ups**: the answer buttons, limits, when sign-ups close, and attendance.
@@ -35,16 +35,18 @@ An event is a post members sign up for: a raid, a match, a meeting. You build it
 
 ## How to create one
 
-1. Press **🆕 New event** on the officer panel, or run `/event-create`. Give a **title**, a **date** (`YYYY-MM-DD`) and a **time** (`20:00` or `8:00 PM`).
-2. Make your changes on each tab. **Next ▶** takes you to the next one.
-3. On **✅ Review**, check everything. **👁️ Preview** shows you the post as members will see it.
-4. Press **📢 Post event** to post it, or **💾 Save** to keep it for later.
+1. Press **🆕 New event** on the officer panel. Give it a **title**, pick the **day**, and type a **time** (`8:00 PM` or `20:00`). You can add a description.
+2. **Ready to post** shows your event. Members can't see it yet.
+3. To add a limit, roles, a reminder or anything else, press **✏️ More settings**. **👁️ Preview** shows you the post as members will see it.
+4. Press **📢 Post event**.
+
+You can also run `/event-create`. Its day can be `Friday`, `tomorrow`, `Dec 26` or `2026-12-26`.
 
 ### Sign-up options
 
 On the **Sign-ups** tab:
 
-- **Max attendees**: a limit on Will Attend. Blank for none.
+- **Max attendees**: a limit on Will Attend. Blank for none. When it's full, up to 10 more people go on a **waitlist** and move up by themselves. Lower the limit and the last to sign up go on the waitlist.
 - **Sign-ups close**: stops new answers before the event. Type how long before, for example `2 hours`. Leave it blank to close them when it starts.
 - **Response labels** (Premium): renames the buttons, one per line. `Subs:10` gives one its own limit.
 - **Members can pick several answers**: they can press more than one.
@@ -63,7 +65,7 @@ See [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/ro
 
 ## Troubleshooting
 
-- **I made an event, but it isn't in the channel.** It's saved but not posted. Open it from **🗓️ Upcoming events**, go to **✅ Review** and press **📢 Post event**.
+- **I made an event, but it isn't in the channel.** It's saved but not posted, so members can't see it. Open it from **🗓️ Upcoming events**, go to **✅ Review** and press **📢 Post event**.
 - **The event shows the wrong time.** Check the timezone in `/guild-settings show` → **Server setup**. Events you made before changing it keep their time, so edit those.
 - **Nobody was pinged.** Pick the role to ping on the event's **Notifications** tab.
 

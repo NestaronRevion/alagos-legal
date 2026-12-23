@@ -26,7 +26,7 @@ description: "Your profile, the messages Alagos sends you, and your loot points.
 
 - **About me** tab: your attendance over the last 30 days, leave, previous leagues and referral.
 - **A tab for your game**, if your server plays one Alagos supports.
-- **Notifications** tab: which messages Alagos DMs you. All start **on**: event reminders, event moved or cancelled, off the bench, claim decisions, problems fixed, and (DC Dark Legion) train seat and Guardian post.
+- **Notifications** tab: which messages Alagos DMs you. All start **on**: event reminders, event moved or cancelled, off the bench or waitlist, claim decisions, problems fixed, and (DC Dark Legion) train seat and Guardian post.
 - Not claimed your character yet? You can still set notifications. The rest needs [**Claiming your character**](/guides/claiming/) first.
 - Officers keep your active status and game details such as power or rank. Ask one if something's wrong.
 

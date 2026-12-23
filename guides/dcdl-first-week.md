@@ -40,8 +40,8 @@ Then set power: **👥 Roster** → **Update power** does many players at once. 
 
 ### 2. Run one event
 
-1. Press **🆕 New event** on the officer panel.
-2. On the **Details** tab, pick **Guardian**, **Krypton Rush**, **Gotham Events** or **Forge Breach**. The train counts these.
+1. Press **🆕 New event** on the officer panel and fill in the form.
+2. Press **✏️ More settings**. On the **Details** tab, pick **Guardian**, **Krypton Rush**, **Gotham Events** or **Forge Breach**. The train counts these.
 3. On **✅ Review**, press **📢 Post event**.
 4. When it starts, press **📋 Record attendance** on its post, tick who came, then press **✅ Finish & Save**.
 
