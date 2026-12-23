@@ -26,7 +26,7 @@ A template is a ready-made event. Start from one and fill in only the title, dat
 
 - A template holds everything except the date, time and channel.
 - Your game may come with some built in.
-- The Free plan holds 3 of your own.
+- The Free plan holds 1 of your own. Premium has no limit.
 
 ## How to create one
 

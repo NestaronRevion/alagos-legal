@@ -28,7 +28,7 @@ Alagos posts a message for you, once or on a repeat: a daily reset, a weekly rem
 - Repeat once, daily, on chosen weekdays, every few days or weeks, or monthly.
 - Pick **UTC** for a game's daily reset; server time moves with daylight saving.
 - Only the role you choose is pinged.
-- Free: **5** at once. Premium: **50**.
+- Free: **1** at once. Premium: **50**.
 
 ## How to create one
 

@@ -30,7 +30,7 @@ An event is a post members sign up for: a raid, a match, a meeting. You build it
   - **Details**: title, description, event type and banner.
   - **Schedule**: channel, date and time, length, and whether it repeats.
   - **Sign-ups**: the answer buttons, limits, when sign-ups close, and attendance.
-  - **Notifications**: a reminder, a role to ping, and a temporary role.
+  - **Notifications**: a reminder, a role to ping, and a temporary role (Premium).
   - **✅ Review**: everything you set, to check before posting. ✏️ marks what isn't saved yet.
 
 ## How to create one
@@ -46,7 +46,7 @@ On the **Sign-ups** tab:
 
 - **Max attendees**: a limit on Will Attend. Blank for none.
 - **Sign-ups close**: stops new answers before the event. Type how long before, for example `2 hours`. Leave it blank to close them when it starts.
-- **Response labels**: renames the buttons, one per line. `Subs:10` gives one its own limit.
+- **Response labels** (Premium): renames the buttons, one per line. `Subs:10` gives one its own limit.
 - **Members can pick several answers**: they can press more than one.
 - **Who can sign up**: everyone, or only one role.
 - **Record attendance**: adds an attendance step when it starts.

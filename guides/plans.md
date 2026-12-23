@@ -20,12 +20,14 @@ description: "What the Free plan includes, and how paid features are marked."
 {% raw %}
 ## What it does
 
-Your plan decides how much of Alagos your server can use. The **Free** plan allows 5 upcoming one-off events and 3 repeating events at a time.
+Your plan decides how much of Alagos your server can use. **Free** has no limit on one-off events, and 1 repeating event. **Premium** ($4.99 a month) removes most limits and adds tools for officers. **Pro** ($9.99 a month) is Premium plus your own branding.
 
 ## How it works
 
-- Weekly occurrences of a repeating event don't count.
-- Paid features are marked: a button reads, for example, **📄 Import / export (Premium)**, and a choice reads **· requires a Premium subscription**.
+- **Premium adds:** unlimited repeating events and templates, your own answer buttons, a temporary role for those signed up, points loot, CSV files, all report history, and automatic runs in some games.
+- **Pro adds:** your own picture, banner, bio and voice for Alagos, event posts without the small Alagos line, permissions for one game or group, unlimited points loot pools, and help first.
+- If you had Premium before Pro began, you keep Alagos's look and voice until that trial, pass or subscription ends.
+- Paid features are marked: a button reads, for example, **📄 Import / export (Premium)**, and a choice reads **· requires a Premium subscription**. In the free trial they read **(Premium trial)**.
 
 ## How to check your plan
 

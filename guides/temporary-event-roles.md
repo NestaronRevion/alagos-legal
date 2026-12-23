@@ -20,7 +20,7 @@ description: "A role for everyone signed up, taken away after the event."
 {% raw %}
 ## What it does
 
-A role given to everyone signed up for an event and taken away afterwards. Use it to ping that night's group or open a channel just for them.
+**Premium.** A role given to everyone signed up for an event and taken away afterwards. Use it to ping that night's group or open a channel just for them.
 
 ## How it works
 
@@ -28,6 +28,7 @@ A role given to everyone signed up for an event and taken away afterwards. Use i
 - Anyone who withdraws loses it. Anyone who moves up off the bench gets it.
 - It comes off an hour after the event ends (change it under **Options**), or when the event is cancelled.
 - Nobody loses a role they already had.
+- If Premium ends, events already posted keep their role.
 - Alagos needs **Manage Roles**, with its own role above this one.
 
 ## How to set it up

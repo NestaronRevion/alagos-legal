@@ -20,7 +20,7 @@ description: "Your own button panels, for a raid team, recruitment or your stewa
 {% raw %}
 ## What it does
 
-Your own button panels, for a raid team, recruitment or your stewards. Free allows 2, Premium 15.
+Your own button panels, for a raid team, recruitment or your stewards. Free allows 1, Premium 15.
 
 ## How it works
 

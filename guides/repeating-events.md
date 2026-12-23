@@ -29,7 +29,8 @@ A repeating event posts itself every week (or two weeks, or every other day), ea
 - To move a series to another day or time, open the series and edit **Next event** on the **Schedule** tab. Events already posted stay as they are.
 - **Different time on some days** moves the time on certain weekdays: `thu:-60` starts an hour earlier on Thursdays.
 - **When the clocks change**, a repeating event keeps its local time: 20:00 stays 20:00. DC Dark Legion events keep the game's UTC time instead. To change one series, use **When the clocks change…** on the Schedule tab.
-- Free allows 3 repeating events at a time.
+- Free has 1 repeating event. Premium has no limit.
+- On Free, new weeks use the usual answer buttons and give no temporary role.
 - **📝 Edit the series** on a week's post changes every later week. Editing a single week changes only that week.
 
 ## How to use it
@@ -58,6 +59,7 @@ Each week appears as its own post. See [**Creating an event**](/guides/running-e
 
 ## Troubleshooting
 
+- **My repeating event says ⏸️ paused.** Free has 1 repeating event, and the others pause when Premium ends. Subscribe to start them again, or see [**What you keep on Free**](/guides/what-you-keep/) to choose which one runs.
 - **This week's event wasn't posted.** The reason is in your Officer Log or Problems channel. Fix it, then open the event from `/event-list` and press **📢 Post event** on the **✅ Review** tab.
 - **The event moved by an hour when the clocks changed.** Open its **Schedule** tab and set **When the clocks change…**
 - **There is no Post event button on my series.** It says **Already running** because Alagos posts each event by itself. The button opens the latest post.
