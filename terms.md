@@ -73,7 +73,7 @@ Alagos (its name, the bot, its code and its documentation) belongs to us. We giv
 
 Alagos has a free plan with limits, such as how many repeating events a server may have. We may change what the free plan includes. Where a change takes away something a free server already uses, we will announce it on the Alagos support server in advance where we reasonably can.
 
-**Paid plans.** Premium and Pro are monthly subscriptions for one Discord server, bought through Discord:
+**Paid plans.** Premium and Premium Pro are monthly subscriptions for one Discord server, bought through Discord:
 
 - **Who handles the payment:** Discord. Its own terms for purchases apply, and we never see your payment details.
 - **The price** is shown on the button before you buy.
@@ -111,7 +111,7 @@ To the extent the law allows, we are not liable for indirect or consequential lo
 When these terms change, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. If you keep using Alagos after a change takes effect, you accept the new terms; if you do not accept them, remove Alagos. Every earlier version stays visible in this page's public history.
 
 **Changes**
-- December 24, 2026: the higher paid plan, never sold as Community, is now called Pro; repeating events added to what a server keeps in use; the example of a free plan limit (section 7).
+- December 24, 2026: the higher paid plan, never sold as Community, is now called Premium Pro; repeating events added to what a server keeps in use; the example of a free plan limit (section 7).
 - December 22, 2026: Premium passes are sold all year, any member of a server can use one there as a gift, and a pass waits for a free trial or a monthly subscription to end (section 7).
 - December 21, 2026: the founder price is removed (section 7). It was never offered, so no server is affected.
 - December 20, 2026: custom game character details added to what a server keeps in use (section 7).

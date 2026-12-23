@@ -20,7 +20,7 @@ description: "Everything Alagos does, by area, and what is free and what is Prem
 {% raw %}
 ## What it does
 
-Alagos runs your community's week in one bot. Every server starts on **Free**. **Premium** saves your officers time, and **Pro** adds your own branding.
+Alagos runs your community's week in one bot. Every server starts on **Free**. **Premium** saves your officers time, and **Premium Pro** adds your own branding.
 
 ## How it works
 

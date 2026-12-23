@@ -20,7 +20,7 @@ description: "Give Alagos your own picture, banner, bio and lines in your server
 {% raw %}
 ## What it does
 
-Change how Alagos looks and talks in your server only. Part of **Pro**.
+Change how Alagos looks and talks in your server only. Part of **Premium Pro**.
 
 ## How it works
 
@@ -29,8 +29,8 @@ Change how Alagos looks and talks in your server only. Part of **Pro**.
 - **Your own lines** replace the wizard's on the welcome flow, setup, `/help` and empty screens. A line you leave blank stays the wizard's.
 - Errors, payments and anything officers read during an event always stay plain.
 - Alagos doesn't keep your images. If you go back to Alagos's own look, upload them again to use them later.
-- If you had Premium before Pro began, you keep this until that trial, pass or subscription ends.
-- If your server leaves Pro, Alagos's own look and your game's voice come back. Your lines are kept for when you return.
+- If you had Premium before Premium Pro began, you keep this until that trial, pass or subscription ends.
+- If your server leaves Premium Pro, Alagos's own look and your game's voice come back. Your lines are kept for when you return.
 
 ## How to set it up
 
