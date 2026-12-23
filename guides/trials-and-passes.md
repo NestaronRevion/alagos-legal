@@ -20,23 +20,27 @@ description: "Your 30-day free trial of Premium, trial codes, and one-time Premi
 {% raw %}
 ## What it does
 
-A new server gets Premium free for 30 days. Premium is also sometimes sold for 3, 6 or 12 months as a one-time pass that doesn't renew.
+A new server gets Premium free for 30 days. Premium can also be bought for 3, 6 or 12 months as a one-time pass that doesn't renew. Any member can buy one, for this server or as a gift for another.
 
 ## How it works
 
 - One free trial per server.
-- You're told before a trial or pass ends.
+- A pass used during the free trial starts when the trial ends.
+- A pass used while the server has a monthly plan waits, and starts by itself when that plan ends. Whoever pays for the monthly plan can cancel it in Discord, under User Settings → Subscriptions.
+- The officers are told before a trial or pass ends.
 - When it ends, the server goes back to Free. Nothing is deleted; see [**What you keep on Free**](/guides/what-you-keep/).
 - A second pass on the same server starts when the first ends.
 
 ## How to use them
 
 1. **A trial code:** press **🎟️ Redeem a code** on `/subscription`.
-2. **A Premium pass:** whoever bought it presses **🎟️ Apply my Premium pass** on `/subscription` in that server. They need to be able to change its settings.
+2. **Buy a Premium pass:** run `/subscription` and press the button for 3, 6 or 12 months.
+3. **Use it:** press **Use it now** on the message Alagos sends you, or **🎟️ Use my pass** on `/subscription` in the server it's for.
+4. Check the server's name, then choose **Use it now** or **Use it without my name**. A used pass can't be moved to another server.
 
 ## What you'll see and where to get help
 
-`/subscription` shows the date Premium runs until. See [**Plans and limits**](/guides/plans/).
+`/subscription` shows the date Premium runs until, and any pass you haven't used. See [**Plans and limits**](/guides/plans/).
 
 ## Troubleshooting
 

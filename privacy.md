@@ -3,7 +3,7 @@ title: Privacy Policy
 ---
 # Alagos Privacy Policy
 
-**Effective:** December 20, 2026
+**Effective:** December 22, 2026
 
 Alagos is a Discord bot that helps gaming leagues, guilds and alliances run their events, attendance, rosters and rotations. It is run by Jason Lagasse, Indiana, United States ("we", "us").
 
@@ -118,7 +118,7 @@ We do not sell personal information, do not use it for advertising, and do not u
 | GitHub | Hosts these policy pages | Visits to the pages | United States |
 | Venmo (PayPal) | Only if you pay us by Venmo | The payment, under PayPal's own privacy policy | United States |
 
-**Paying for a plan.** Subscriptions are bought through Discord, which handles the payment. Alagos receives from Discord which server is subscribed, to which plan, when it started and ends, and the Discord ID of the person who bought it, never any payment details. A **Premium pass** (a one-time purchase through Discord) is recorded with the Discord ID of the person who bought it and its length; once applied, also the server's Discord ID, who applied it and its dates. We may send the buyer one direct message saying how to apply it. If you pay us another way (for example by Venmo, part of PayPal), we keep a record of that payment: the name it came from, the amount, the server and the months it covers.
+**Paying for a plan.** Subscriptions are bought through Discord, which handles the payment. Alagos receives from Discord which server is subscribed, to which plan, when it started and ends, and the Discord ID of the person who bought it, never any payment details. A **Premium pass** (a one-time purchase through Discord) is recorded with the Discord ID of the person who bought it and its length; once applied, also the server's Discord ID, who used it, its dates and whether you chose to show the server your name. If you choose not to, the server's officers are not told who gave the pass; Alagos still keeps it in the purchase record. We may send the buyer one direct message saying how to apply it. If you pay us another way (for example by Venmo, part of PayPal), we keep a record of that payment: the name it came from, the amount, the server and the months it covers.
 
 We may share information if the law requires it, or to establish or defend a legal claim. If the service is ever transferred to someone else, this policy goes with the data, and we will announce the change before anything about it changes.
 
@@ -138,7 +138,7 @@ Banners are stored on our server and attached to event posts in Discord. Once po
 | Beta codes: which server used one, who entered it, when | Kept as a record of the beta; the person's ID is removed when they ask us to remove their data, and the server's link when the server's data is deleted |
 | Free trials: the server's Discord ID and the trial's dates | Kept, so each server has one free trial; holds no member data |
 | Trial codes: which server used one, who entered it, when | Kept as a record of the trial; the person's ID is removed when they ask us to remove their data |
-| Premium passes: who bought one, its length, the server it was applied to, who applied it, its dates | Kept as a payment record, even after the server's other data is deleted; the people's IDs are removed when they ask us to remove their data |
+| Premium passes: who bought one, its length, the server it was applied to, who used it, its dates, whether the server was shown who gave it | Kept as a payment record, even after the server's other data is deleted; the people's IDs are removed when they ask us to remove their data |
 | The record of changes (who changed what) | 24 months, then deleted automatically |
 | Anonymous feedback | 30 to 90 days (the server chooses) after officers mark it handled; until then, until it is handled |
 | A server's subscription (plan, dates, who bought it) | While the server uses Alagos; deleted with the server's data |
@@ -194,6 +194,7 @@ Discord requires its users to be at least 13, or older in some countries. Alagos
 When this policy changes, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- December 22, 2026: Premium passes as gifts: whether the server is shown who gave one.
 - December 20, 2026: help requests and bug reports sent from inside Alagos: what is kept, what is posted on the support server (never your name or server), and for how long; support server roles are now given by checking which servers you share with Alagos (not stored), so verification codes and links are gone.
 - December 18, 2026: a server's own game: its character details are chosen by that server.
 - December 17, 2026: Alagos's look in a server (the images go to Discord and are not kept; the bio and the server's own lines are), and welcome answer notices to the officers.

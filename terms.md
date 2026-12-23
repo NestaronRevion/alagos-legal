@@ -3,7 +3,7 @@ title: Terms of Service
 ---
 # Alagos Terms of Service
 
-**Effective:** December 21, 2026
+**Effective:** December 22, 2026
 
 These terms are an agreement between you and Jason Lagasse, Indiana, United States ("we", "us"), who run Alagos. They apply to anyone who adds Alagos to a Discord server or uses it. By doing either, you accept them. If you do not, do not add or use Alagos.
 
@@ -82,7 +82,7 @@ Alagos has a free plan with limits, such as how many events may be scheduled at 
 - **Refunds** are handled by Discord under its refund policy. A refunded subscription ends at once.
 - **Consumers in the EU and UK** have a right to cancel within 14 days under consumer law. Discord's checkout explains how it applies to your purchase.
 - **Price changes:** we announce a change on the Alagos support server at least 30 days before it applies to an existing subscription.
-- **Premium passes:** from time to time we sell Premium for a set time (for example 3, 6 or 12 months) as a **one-time purchase** through Discord. A pass **does not renew** and is not a subscription. It belongs to the person who buys it until they apply it to a Discord server where they may change Alagos's settings; once applied it stays with that server and cannot be moved or undone. A pass applied while another is running starts when that one ends. We remind the server a month before its pass ends and again 3 days before; when it ends, the server returns to its own plan and nothing is deleted. Refunds are handled by Discord under its refund policy; a refunded pass ends at once. A pass bought during a sale keeps its full length after the sale ends.
+- **Premium passes:** we sell Premium for a set time (for example 3, 6 or 12 months) as a **one-time purchase** through Discord. A pass **does not renew** and is not a subscription. It belongs to the person who buys it until they use it on a Discord server they are a member of, for example as a gift; once used it stays with that server and cannot be moved or undone. Its time is not used while the server is already covered: a pass used while another is running, or during a free trial, starts when that one ends, and a pass used while a monthly subscription is running waits and starts when that subscription ends. A pass does not cancel a monthly subscription; only the person who bought the subscription can, in Discord. We remind the server a month before its last pass ends and again 3 days before; when it ends, the server returns to its own plan and nothing is deleted. Refunds are handled by Discord under its refund policy; a refunded pass ends at once.
 - **Free trials:** a server Alagos joins for the first time gets a free trial of Premium (30 days unless the welcome message says otherwise). A free trial ends by itself on the date shown in `/subscription`. No payment details are taken and nothing is charged. Each server can have one; when it ends, the server returns to its own plan, and nothing is deleted.
 - **Paying another way:** if we agree to take payment another way (for example by Venmo), we confirm in writing which plan and which months it covers; refunds of such a payment are by agreement.
 
@@ -111,6 +111,7 @@ To the extent the law allows, we are not liable for indirect or consequential lo
 When these terms change, the date at the top changes, the change is listed below, and significant changes are announced on the Alagos support server before they take effect. If you keep using Alagos after a change takes effect, you accept the new terms; if you do not accept them, remove Alagos. Every earlier version stays visible in this page's public history.
 
 **Changes**
+- December 22, 2026: Premium passes are sold all year, any member of a server can use one there as a gift, and a pass waits for a free trial or a monthly subscription to end (section 7).
 - December 21, 2026: the founder price is removed (section 7). It was never offered, so no server is affected.
 - December 20, 2026: custom game character details added to what a server keeps in use (section 7).
 - December 18, 2026: what a server keeps in use when a paid plan ends (section 7); the command that shows a server's plan is now `/subscription`.
