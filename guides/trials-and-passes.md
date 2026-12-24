@@ -24,11 +24,11 @@ A new server gets Premium free for 30 days. Premium can also be bought for 3, 6 
 
 ## How it works
 
-- One free trial per server.
+- One free trial per server. Imports are free during it, so it's a good time to move your data in. See [**Switching to Alagos**](/guides/switching-to-alagos/).
 - A pass used during the free trial starts when the trial ends.
 - A pass used while the server has a monthly plan waits, and starts by itself when that plan ends. Whoever pays for the monthly plan can cancel it in Discord, under User Settings → Subscriptions.
 - The officers are told before a trial or pass ends.
-- When it ends, the server goes back to Free. Nothing is deleted; see [**What you keep on Free**](/guides/what-you-keep/).
+- When it ends, the server goes back to Free. Nothing is deleted; see [**What you keep on Free**](/guides/what-you-keep/). You can save a copy of your records on any plan.
 - A second pass on the same server starts when the first ends.
 
 ## How to use them

@@ -41,6 +41,8 @@ A player only gets credit for an event once an officer confirms they were there.
 
 **🔍 Find by name.** Type several names, separated by commas or new lines. Exact names are ticked; close matches come back as buttons. If two players share a name, pick the one who was there.
 
+**👥 Add the people who signed up** shows when someone who signed up isn't on your roster. Pick who to add, correct their names, and they're ticked for you.
+
 **Shortcuts:**
 
 - **📋 Tick all sign-ups**
@@ -52,7 +54,7 @@ To fix it later, open the panel again, correct it and save.
 
 ## What you'll see and where to get help
 
-The saved list shows in [**Reports**](/guides/reports/) and counts towards rotations and Red Boxes.
+The saved list shows in [**Reports**](/guides/reports/) and counts towards rotations and Red Boxes. Kept attendance somewhere else? See [**Importing past attendance**](/guides/importing-attendance/).
 
 ## Troubleshooting
 
@@ -64,7 +66,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/event-banners/"><span>◀ Before</span>Event banners</a><a class="next" href="/guides/roster-and-claims/"><span>Next ▶</span>The roster and player editor</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/event-banners/"><span>◀ Before</span>Event banners</a><a class="next" href="/guides/importing-attendance/"><span>Next ▶</span>Importing past attendance</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

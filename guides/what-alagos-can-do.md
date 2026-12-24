@@ -28,7 +28,8 @@ Alagos runs your community's week in one bot. Every server starts on **Free**. *
 - **Attendance:** officers tick who really came. Reports: last 30 days on Free, all history, CSV and a **weekly summary** on Premium.
 - **Roster:** leave, notes, mains and alts. Members **claim** their character or add their own.
 - **Loot:** **soft reserve**, **loot council** and **wishlists** free; **DKP**, **Zero-Sum DKP** and **EPGP** on Premium.
-- **Your server:** member and officer **panels**, **role panels**, **automatic roles**, a **welcome flow**, DM notices, anonymous feedback, permissions by role.
+- **Your data:** import players, characters, attendance and points on Premium. **Export everything** is free.
+- **Your server:** six free outfits for Alagos, member and officer **panels**, **role panels**, **automatic roles**, a **welcome flow**, DM notices, anonymous feedback, permissions by role.
 
 ## Games
 
@@ -53,7 +54,7 @@ Alagos is not affiliated with or endorsed by the makers of the games it supports
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/setting-up/"><span>◀ Before</span>Setting up Alagos</a><a class="next" href="/guides/your-timezone/"><span>Next ▶</span>Your timezone</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/switching-to-alagos/"><span>◀ Before</span>Switching to Alagos</a><a class="next" href="/guides/your-timezone/"><span>Next ▶</span>Your timezone</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

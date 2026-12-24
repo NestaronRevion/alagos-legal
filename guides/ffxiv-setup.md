@@ -33,7 +33,7 @@ Savage, Ultimate and Alliance sign-ups by job, characters with their World, stat
 
 1. Open `/guild-settings show` → **Games** and pick **Final Fantasy XIV** in **➕ Add a game…**.
 2. Press **New event** and pick a template.
-3. Coming from Raid-Helper? Open `/guild-settings show` → **Server setup** and press **📥 Import from Raid-Helper**.
+3. Coming from Raid-Helper? Open `/guild-settings show` → **Server setup** → **📥 Bring your data** and press **📅 Raid-Helper**.
 
 ## What you'll see and where to get help
 

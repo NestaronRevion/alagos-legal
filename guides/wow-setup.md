@@ -51,7 +51,7 @@ To change the size, edit the slots in the event editor (**Sign-ups** → [**Role
 
 ### Coming from Raid-Helper (free)
 
-1. Open `/guild-settings show` → **Server setup** and press **📥 Import from Raid-Helper**.
+1. Open `/guild-settings show` → **Server setup** → **📥 Bring your data** and press **📅 Raid-Helper**.
 2. Upload Raid-Helper's event export (CSV), or an event's JSON.
 3. Check the preview, then import.
 

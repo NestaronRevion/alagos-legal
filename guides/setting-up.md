@@ -39,6 +39,8 @@ A few quick steps, and you can schedule events.
 
 That's it. Press **🆕 New event** to make your first one: fill in the form, then press **📢 Post event**.
 
+After you post it, **🧭 Next steps** lists up to four things to do next: bring your members in, bring your history, set up your officers and welcome new members. It's also in `/guild-settings show` until you've done them all.
+
 **⚙️ More options** sets up the rest when you want it: your game's settings, officer roles, more channels, panels. All of it is optional.
 
 ## Asking for a game
@@ -55,7 +57,7 @@ The game's name and the decision are shown on the Alagos support server. Nothing
 
 ![Guild Settings with setup finished](/guides/images/setup-checklist.png)
 
-Next: [**Creating an event**](/guides/running-events/). Playing DC Dark Legion? See [**Your first week with DC Dark Legion**](/guides/dcdl-first-week/).
+Next: [**Creating an event**](/guides/running-events/). Moving from another bot or a spreadsheet? See [**Switching to Alagos**](/guides/switching-to-alagos/). Playing DC Dark Legion? See [**Your first week with DC Dark Legion**](/guides/dcdl-first-week/).
 
 ## Troubleshooting
 
@@ -68,7 +70,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><span></span><a class="next" href="/guides/what-alagos-can-do/"><span>Next ▶</span>What Alagos can do</a></nav>
+  <nav class="guide-nav"><span></span><a class="next" href="/guides/switching-to-alagos/"><span>Next ▶</span>Switching to Alagos</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

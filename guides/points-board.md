@@ -26,7 +26,8 @@ A post showing everyone's points, kept up to date. You can also export balances,
 
 - A points pool's board shows everyone's balance, highest first. Soft reserve, loot council and wishlist pools show the latest loot instead.
 - **📜 My points** (or **📜 My loot**) shows the presser their own history, privately.
-- An import needs a **name** column and a **points** column (**ep** and **gp** for EPGP). Names not on your roster are skipped.
+- An import needs each player's name and points (EP and GP for EPGP). The columns can have any names.
+- It sets the points of everyone in the file. A blank cell, or a player who isn't in the file, changes nothing.
 
 ## How to use it
 
@@ -37,7 +38,10 @@ Press **📌 Post board** on the pool's screen and pick a channel.
 ### Importing or exporting
 
 1. **📄 Import / export → 📤 Export** gives everyone's balance as a file.
-2. **📥 Import** sets balances from a file. Check the preview, then press **Save import**.
+2. **📥 Import** sets balances from a file. Match the columns if asked, and choose which new names to add to your roster.
+3. The preview shows each balance now and after. Press **Save import**.
+
+No file? **📄 Get a template** has your players in it.
 
 ## What you'll see and where to get help
 
