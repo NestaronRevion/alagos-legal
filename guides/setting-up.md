@@ -46,8 +46,9 @@ After you post it, **🧭 Next steps** lists up to four things to do next: bring
 ## Asking for a game
 
 1. Press **📝 Request a game** (in setup, on **New event**, or in `/guild-settings show` → **Games**).
-2. Type the game and what you'd use Alagos for in it.
-3. Within 72 hours Alagos DMs you the decision: approved, not approved, wait-listed, or a question. Approved? You get another DM when it's live.
+2. Type the game's name. What you'd use Alagos for is optional.
+3. You don't have to wait: pick **No game in particular**, or set it up with **🛠️ Custom game**.
+4. Within 72 hours Alagos DMs you the decision: approved, not approved, wait-listed, or a question. Approved? You get another DM when it's live.
 
 The game's name and the decision are shown on the Alagos support server. Nothing else you write is.
 
