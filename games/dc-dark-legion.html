@@ -191,7 +191,7 @@ description: "Alagos for DC Dark Legion leagues: fair Train and Guardian rotatio
         </ul>
         <p class="tierline"><span class="pill free">Free: teams set by hand, the team post</span><span class="pill prem">Premium: automatic teams</span></p>
       </div>
-      {% include shot.html src="/images/games/dcdl-teams.png" alt="The standing team assignments in Discord: City Hall, three cannon teams with the cannons each covers and their total power, the Emergency Response Team, and players holding a job but not playing, with buttons to assign players, pin a player and start over." caption="<strong>Your standing teams.</strong> Each team's size and power, how even the cannons are, and who holds a job but isn't playing." %}
+      {% include shot.html src="/images/games/dcdl-teams.png" alt="The Ultimate teams in Discord: City Hall, three cannon teams with the cannons each covers and their total power, the Emergency Response Team, and players holding a job but not playing, with buttons to assign players, pin a player and start over." caption="<strong>Your standing teams.</strong> Each team's size and power, how even the cannons are, and who holds a job but isn't playing." %}
     </div>
   </div>
 </section>
@@ -242,9 +242,9 @@ description: "Alagos for DC Dark Legion leagues: fair Train and Guardian rotatio
         </ul>
         <p class="tierline"><span class="pill prem">Premium</span></p>
       </div>
-      {% include shot.html src="/images/games/dcdl-tracker.png" alt="The battle tracker panel in Discord after a match: the final City Hall time for each side, and buttons for each capture, undo, correct, summary, match start and match end." caption="<strong>The tracker panel.</strong> One button per capture, plus Undo, Correct and a summary." %}
+      {% include shot.html src="/images/games/dcdl-tracker.png" alt="The battle tracker panel in Discord during a match: who holds City Hall, each side's time, how far ahead we are and what is left, with buttons for each capture, undo, correct, summary, opponent, match start and match end." caption="<strong>The tracker panel.</strong> One button per capture, plus Undo, Correct and a summary." %}
     </div>
-    {% include shot.html src="/images/games/dcdl-tracker-detail.png" alt="The tracker's cycle detail for a match: each cycle's hold for both sides, the net, running totals and the gap, with corrected cycles marked, and the match totals." caption="<strong>Every cycle, after the match.</strong> Each side's hold, the net and the running gap, with corrections marked where they were entered." %}
+    {% include shot.html src="/images/games/dcdl-tracker-detail.png" alt="The tracker's cycle detail for a match: each cycle's hold for both sides, the net, running totals and the gap, and the match totals." caption="<strong>Every cycle, after the match.</strong> Each side's hold, the net and the running gap." %}
   </div>
 </section>
 
@@ -302,3 +302,11 @@ description: "Alagos for DC Dark Legion leagues: fair Train and Guardian rotatio
     </div>
   </div>
 </section>
+
+<script>
+  // From alagos.gg/dcdl: this page's invite buttons use the invite that shows a server came from there.
+  document.addEventListener('DOMContentLoaded', function () {
+    if (new URLSearchParams(location.search).get('from') !== 'dcdl') return;
+    document.querySelectorAll('a[href="/invite"]').forEach(function (a) { a.href = '/invite-dcdl'; });
+  });
+</script>
