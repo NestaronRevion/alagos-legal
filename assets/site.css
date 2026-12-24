@@ -151,7 +151,9 @@ section > .wrap { display: grid; gap: 32px; }
 
 /* The comparison */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.gtable.compare { min-width: 640px; }
+.gtable.compare { min-width: 0; border-collapse: separate; border-spacing: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.gtable.compare th, .gtable.compare td { border-top: 0; border-left: 0; }
+.gtable.compare th a { color: inherit; }
 .gtable.compare tbody th[scope="row"] { white-space: normal; font-weight: 600; width: 40%; }
 .gtable.compare .group th { background: var(--bg); font-family: var(--display); font-size: 1.05rem; padding-top: 18px; }
 .gtable.compare .yes { color: var(--bolt); font-weight: 600; }
@@ -163,8 +165,22 @@ section > .wrap { display: grid; gap: 32px; }
   .gtable.compare th, .gtable.compare td { padding: 8px 6px; overflow-wrap: break-word; }
   .gtable.compare thead th:first-child { width: 34%; }
 }
+/* The plan names stay in view under the site's menu. A box that scrolls would hold them, so this one does not. */
+.table-wrap.whole { overflow: visible; }
+.gtable.compare thead th { position: sticky; top: 60px; z-index: 5; box-shadow: inset 0 -2px 0 var(--bolt); }
+@media (max-width: 679px) { .gtable.compare thead th { top: 98px; } }   /* the menu has two rows there */
 .table-wrap:focus-visible { outline: 2px solid var(--bolt); outline-offset: 3px; }
 .why code { font-size: 0.92em; background: var(--bolt-soft); color: var(--ink); border-radius: 4px; padding: 1px 6px; }
+
+.plan .small { font-size: 0.85rem; color: var(--muted); }
+.plan h3 .pill { font-size: 0.8rem; line-height: 1; padding: 4px 10px; margin-left: 4px; margin-block: -4px; vertical-align: 3px; }
+/* Outfits and the portrait */
+.outfits { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+.outfits li { display: grid; gap: 8px; justify-items: center; font-weight: 600; }
+.outfits img { display: block; width: 100%; border-radius: 50%; border: 2px solid var(--line); }
+@media (max-width: 679px) { .outfits { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.portrait { display: block; width: 100%; border-radius: 12px; border: 1px solid var(--line); }
+li .pill { font-size: 0.76rem; padding: 1px 9px; margin-left: 4px; vertical-align: 1px; }
 
 /* Games */
 .game { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 32px; align-items: start; }

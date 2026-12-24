@@ -34,8 +34,15 @@ description: "What Alagos does on Free, Premium and Premium Pro, side by side, w
         <img class="plan-pic" src="/images/plan-pro.webp" width="800" height="800" alt="Alagos in a gold crown and purple cape, holding a glowing golden crystal.">
         <h2>Premium Pro</h2>
         <p class="price">$9.99 <span>a month</span></p>
-        <p class="for">For communities that want Alagos to look like their own.</p>
-        <p class="how">The free trial is of Premium, so it doesn't include the Premium Pro extras.</p>
+        <p class="for">For communities that want Alagos to look like their own. Everything in Premium, and:</p>
+        <ul>
+          <li>Your own picture, banner, bio and voice for Alagos</li>
+          <li>Event posts without the small Alagos line</li>
+          <li>Permissions for each game</li>
+          <li>Your questions answered first</li>
+        </ul>
+        <p>Subscribe in your server with <code>/subscription</code>.</p>
+        <p class="small">The free trial is of Premium, so it doesn't include these.</p>
       </div>
     </div>
   </div>
@@ -47,7 +54,7 @@ description: "What Alagos does on Free, Premium and Premium Pro, side by side, w
       <span class="eyebrow">Side by side</span>
       <h2>What each plan has</h2>
     </div>
-    <div class="table-wrap" tabindex="0" role="region" aria-label="What each plan has">
+    <div class="table-wrap whole">
 <table class="gtable compare">
 <thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Premium</th><th scope="col">Premium Pro</th></tr></thead>
 <tbody>
@@ -63,13 +70,12 @@ description: "What Alagos does on Free, Premium and Premium Pro, side by side, w
 <tr><th scope="row">Your own answer buttons, like Starter and Sub</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row">A temporary role for everyone signed up</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row">Scheduled announcements</th><td>1</td><td>50</td><td>50</td></tr>
-<tr><th scope="row">Championships running at once</th><td>1</td><td>10</td><td>25</td></tr>
 </tbody>
 <tbody>
 <tr class="group"><th colspan="4" scope="rowgroup">Attendance and reports</th></tr>
 <tr><th scope="row">Confirmed attendance</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row">Attendance reports</th><td>Last 30 days</td><td>All history</td><td>All history</td></tr>
-<tr><th scope="row">Export a report as CSV</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Export any report as CSV</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row">Weekly summary for officers</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 </tbody>
 <tbody>
@@ -89,7 +95,12 @@ description: "What Alagos does on Free, Premium and Premium Pro, side by side, w
 <tr class="group"><th colspan="4" scope="rowgroup">Games</th></tr>
 <tr><th scope="row">Every supported game</th><td class="yes">Yes</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 <tr><th scope="row">Custom games</th><td>1, with 5 character details</td><td>3, with 10 details each</td><td>3, with 10 details each</td></tr>
-<tr><th scope="row">Automation in some games, such as rotations on a schedule</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row"><a href="/games/dc-dark-legion/">DC Dark Legion</a>: rotations on a schedule, automatic teams and the battle tracker</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Championships and leagues running at once</th><td>1</td><td>10</td><td>25</td></tr>
+<tr><th scope="row"><a href="/games/sim-racing/">Sim Racing</a> and <a href="/games/competitive/">Competitive</a>: your own points table</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Sim Racing: dropped rounds and bonus points</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Sim Racing: penalty points and race bans</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+<tr><th scope="row">Competitive: in-house teams balanced by rank, and the ladder</th><td class="no"><span aria-hidden="true">&mdash;</span><span class="sr">No</span></td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
 </tbody>
 <tbody>
 <tr class="group"><th colspan="4" scope="rowgroup">Your server</th></tr>
@@ -122,24 +133,26 @@ description: "What Alagos does on Free, Premium and Premium Pro, side by side, w
     <div class="section-head">
       <span class="eyebrow">Premium passes</span>
       <h2>Or pay once for Premium.</h2>
-      <p>A pass doesn't renew. Any member can buy one for their server, or give it as a gift. Used during the free trial, it starts when the trial ends.</p>
+      <p>A pass doesn't renew. Any member can buy one for their server, or give it as a gift. Used during the free trial, it starts when the trial ends. Prices are in US dollars; Discord shows the final price before you pay.</p>
     </div>
     <div class="plans">
       <div class="plan">
         <img class="pass-pic" src="/images/pass-3.webp" width="800" height="343" loading="lazy" alt="Alagos holding a purple crystal, beside a gold coin with the number 3.">
         <h3>3 months</h3>
         <p class="price">$12.99</p>
+        <p class="for">About 13% less than paying monthly.</p>
       </div>
       <div class="plan">
         <img class="pass-pic" src="/images/pass-6.webp" width="800" height="343" loading="lazy" alt="Alagos holding a purple crystal, beside a gold coin with the number 6.">
         <h3>6 months</h3>
         <p class="price">$22.99</p>
+        <p class="for">About 23% less than paying monthly.</p>
       </div>
-      <div class="plan">
+      <div class="plan premium">
         <img class="pass-pic" src="/images/pass-12.webp" width="800" height="343" loading="lazy" alt="Alagos holding a purple crystal, beside a gold coin with the number 12.">
-        <h3>12 months</h3>
+        <h3>12 months <span class="pill prem">Best value</span></h3>
         <p class="price">$39.99</p>
-        <p class="for">About the price of 8 months.</p>
+        <p class="for">About 33% less than paying monthly.</p>
       </div>
     </div>
   </div>

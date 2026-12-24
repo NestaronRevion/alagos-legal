@@ -24,7 +24,7 @@ Your plan decides how much of Alagos your server can use. **Free** has no limit 
 
 ## How it works
 
-- **Premium adds:** unlimited repeating events and templates, your own answer buttons, a temporary role for those signed up, points loot, CSV files, all report history, and automatic runs in some games.
+- **Premium adds:** unlimited repeating events and templates, your own answer buttons, a temporary role for those signed up, points loot, importing your records from CSV files, all report history, exporting any report as CSV, and automatic runs in some games.
 - **Premium Pro adds:** your own picture, banner, bio and voice for Alagos, event posts without the small Alagos line, permissions for each game, up to 10 points loot pools per group (Premium has 3), and help first.
 - If you had Premium before Premium Pro began, you keep Alagos's look and voice until that trial, pass or subscription ends.
 - Paid features are marked: a button reads, for example, **📄 Import / export (Premium)**, and a choice reads **· requires a Premium subscription**. In the free trial they read **(Premium trial)**.
