@@ -25,7 +25,7 @@ Championships for any sim: a grid with reserves, results, standings that update 
 ## How it works
 
 - Members add their own driver from **My profile** (name, number, and the id their results match: Steam, iRacing, EA, PSN or Xbox). Officers can add or fix anyone's.
-- Free runs one championship at a time. Premium adds your own points table, bonus points, dropped rounds, penalty points and race bans.
+- Free runs one championship at a time. Premium adds your own points table, bonus points, dropped rounds, and penalty points and race bans tracked for you.
 - Full-time drivers get their grid seat before reserves. Reserves move up by themselves.
 
 ## How to set it up
