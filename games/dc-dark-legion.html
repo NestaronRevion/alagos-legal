@@ -302,11 +302,3 @@ description: "Alagos for DC Dark Legion leagues: fair Train and Guardian rotatio
     </div>
   </div>
 </section>
-
-<script>
-  // From alagos.gg/dcdl: this page's invite buttons use the invite that shows a server came from there.
-  document.addEventListener('DOMContentLoaded', function () {
-    if (new URLSearchParams(location.search).get('from') !== 'dcdl') return;
-    document.querySelectorAll('a[href="/invite"]').forEach(function (a) { a.href = '/invite-dcdl'; });
-  });
-</script>
