@@ -83,7 +83,10 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .hero .flash { display: none; } }
 .hero .wrap { position: relative; padding-block: 32px 48px; display: grid; gap: 14px; }
 .hero .eyebrow { color: var(--bolt-bright); }
-.hero h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); font-weight: 800; }
+.hero h1 { font-weight: 800; }
+.hero h1 span { display: block; }
+.hero h1 .name { font-size: clamp(3.6rem, 10vw, 6.5rem); line-height: 0.95; letter-spacing: -0.02em; color: var(--bolt-bright); margin-left: -0.04em; }
+.hero h1 .say { font-size: clamp(1.5rem, 3.4vw, 2.3rem); margin-top: 0.4em; }
 .hero .lede { font-size: 1.15rem; color: var(--sky-muted); max-width: 78ch; text-wrap: pretty; }
 .hero .wink { font-style: italic; color: var(--sky-muted); font-size: 0.98rem; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
