@@ -40,7 +40,7 @@ Event posts show the time in your own timezone and who has signed up. You answer
 ### Add it to your calendar
 
 1. Press **📅 Add to calendar** on the event post.
-2. For Google Calendar, press the button. For Apple Calendar, Outlook and others, open the file.
+2. For Google Calendar, press the button. For Apple Calendar, Outlook and others, open the file. If nothing happens, use Import in your calendar's settings.
 
 Your calendar doesn't change by itself. If the event moves and you're signed up, Alagos DMs you the new time: press **📅 Update my calendar** there.
 
