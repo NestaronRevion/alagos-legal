@@ -38,11 +38,11 @@ description: "Alagos for DC Dark Legion leagues: fair Train and Guardian rotatio
         <p>Alagos picks the day's Conductor and carriages from the players who have really been showing up, gives every eligible player a turn before anyone rides twice, and posts the result for officers to set in the game.</p>
         <ul class="plainlist">
           <li><strong>Who counts:</strong> active players, not on leave, with confirmed attendance at the events your league chooses, over the number of days your league chooses <span class="def">(default: Guardian, Krypton Rush, Gotham and Forge Breach over the last 7 days)</span>. Signing up doesn't count; only attendance an officer confirmed does.</li>
-          <li><strong>The Conductor</strong> comes from your strongest players by power who have attended enough times.
+          <li><strong>The Conductor</strong> always comes from your Conductor reserve: your strongest players, kept for the job so the train is never led by someone easy to beat.
             <ul>
-              <li>You set how many attendances they need <span class="def">(default 2)</span>.</li>
-              <li>You set how many of your strongest players can be Conductor <span class="def">(top 15)</span>.</li>
-              <li>You set how many of those go first <span class="def">(the top 10)</span>.</li>
+              <li>You set who is in it: a number of players <span class="def">(top 15)</span> or everyone at a minimum power.</li>
+              <li>Whoever has waited longest goes next.</li>
+              <li>You set how many attendances they need <span class="def">(default 1)</span>. In a quiet week Alagos looks further back instead of picking someone weaker.</li>
             </ul>
           </li>
           <li><strong>Carriages</strong> need a minimum number of attendances <span class="def">(default 1)</span>. Seats are filled by preferred seat, then second choice, then no preference, then anyone eligible.
@@ -50,9 +50,9 @@ description: "Alagos for DC Dark Legion leagues: fair Train and Guardian rotatio
               <li><strong>Members choose their seats in My profile.</strong> A member can do this once they have a character on the roster: either one they claimed after an officer added it, or one they added themselves where the league allows it. Officers can also set anyone's seats from the roster.</li>
             </ul>
           </li>
-          <li><strong>Your strongest players stay out of the carriages.</strong> The players in the Conductor group, and anyone who has already been Conductor this cycle, don't ride.</li>
+          <li><strong>Your strongest players stay out of the carriages.</strong> The Conductor reserve, and anyone who has already been Conductor this cycle, don't ride. Only a small league that runs out of riders may seat one, and never one stronger than the Conductor.</li>
           <li><strong>Ranks you leave out</strong> never ride <span class="def">(default: none)</span>.</li>
-          <li><strong>Everyone gets a turn:</strong> nobody is picked twice until everyone eligible has had a go. The Conductor and the carriages each keep their own cycle.</li>
+          <li><strong>Everyone gets a turn:</strong> nobody rides a carriage twice until everyone eligible has had a go, and the reserve takes turns as Conductor.</li>
           <li><strong>Officers stay in control:</strong>
             <ul>
               <li>reroll any seat;</li>
@@ -65,7 +65,7 @@ description: "Alagos for DC Dark Legion leagues: fair Train and Guardian rotatio
         </ul>
         <p class="tierline"><span class="pill free">Free: run by hand</span><span class="pill prem">Premium: runs by itself every day</span></p>
       </div>
-      {% include shot.html src="/images/games/dcdl-train.png" alt="A finished train post in Discord: the run day, the carriage and Conductor cycles, and the Conductor and four carriages with each rider's power and seat preferences." caption="<strong>The train post.</strong> The day's Conductor and carriages, each with their power and seat preferences, and which cycle each is in." %}
+      {% include shot.html src="/images/games/dcdl-train.png" alt="A finished train post in Discord: the run day, the carriage cycle, and the Conductor and four carriages with each rider's power and seat preferences." caption="<strong>The train post.</strong> The day's Conductor and carriages, each with their power and seat preferences." %}
     </div>
   </div>
 </section>
@@ -114,13 +114,13 @@ description: "Alagos for DC Dark Legion leagues: fair Train and Guardian rotatio
       <table class="gtable">
         <thead><tr><th>Preset</th><th>Train</th><th>Guardian</th></tr></thead>
         <tbody>
-          <tr><th>Standard</th><td>Last 7 days of Guardian, Krypton Rush, Gotham and Forge Breach; 2 attendances to be Conductor</td><td>Last 7 days: Guardian first, Gotham if needed; Officer/R4 left out</td></tr>
-          <tr><th>Relaxed</th><td>14 days back; 1 attendance is enough to be Conductor</td><td>14 days back: Guardian first, Gotham if needed</td></tr>
+          <tr><th>Standard</th><td>Last 7 days of Guardian, Krypton Rush, Gotham and Forge Breach</td><td>Last 7 days: Guardian first, Gotham if needed; Officer/R4 left out</td></tr>
+          <tr><th>Relaxed</th><td>The same events, 14 days back</td><td>14 days back: Guardian first, Gotham if needed</td></tr>
           <tr><th>Any activity</th><td>Every event counts, your league's own event types too</td><td>Guardian first, then anyone from any other event</td></tr>
         </tbody>
       </table>
     </div>
-    {% include shot.html src="/images/games/dcdl-eligibility.png" alt="The Train eligibility form in Discord: days to look back, attendances needed for Conductor and carriages, and how many of the strongest players can be Conductor." caption="<strong>Train eligibility.</strong> With Premium, set every value yourself." %}
+    {% include shot.html src="/images/games/dcdl-eligibility.png" alt="The Train eligibility form in Discord: days to look back, attendances needed for Conductor and carriages, and the Conductor reserve's minimum power or number of players." caption="<strong>Train eligibility.</strong> With Premium, set every value yourself." %}
 
     <div class="premium-box" id="premium">
       <span class="eyebrow">Premium</span>
@@ -133,7 +133,7 @@ description: "Alagos for DC Dark Legion leagues: fair Train and Guardian rotatio
             <li><strong>How far back to look:</strong> 1 to 60 days. A short window rewards this week's regulars; a longer one is gentler on players who miss a week.</li>
             <li><strong>Which events count:</strong> any of the game's event types, your league's own types, or every event. For example, count only Gotham and Krypton Rush.</li>
             <li><strong>Attendances to be Conductor:</strong> 1 to 10.</li>
-            <li><strong>The Conductor group:</strong> how many of your strongest players can be Conductor (up to 50), and how many of those are picked first.</li>
+            <li><strong>The Conductor reserve:</strong> everyone at a minimum power, or your strongest players (up to 50). Alagos shows whether enough riders are left for the carriages.</li>
             <li><strong>Attendances for a carriage:</strong> 1 to 10.</li>
             <li><strong>Ranks left out of the train:</strong> any ranks you choose.</li>
           </ul>

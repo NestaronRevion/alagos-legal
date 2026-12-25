@@ -30,9 +30,10 @@ Guardian cities are the cities your league defends. Eligibility sets who the tra
 - **Archive** a city you no longer use. It keeps its history.
 - Eligibility presets (free):
   - **Standard** (default): the last 7 days.
-  - **Relaxed**: 14 days, and one attendance is enough to be Conductor.
+  - **Relaxed**: the last 14 days.
   - **Any activity**: every event counts.
-- **✏️ Customise** (Premium) sets each value yourself.
+- **Conductor reserve:** the players kept for Conductor, who never ride in a carriage. It's your 15 strongest, or everyone at a minimum power.
+- **✏️ Customise** (Premium) sets each value yourself, the reserve included.
 - Changes apply from the next run.
 
 ## How to set it up

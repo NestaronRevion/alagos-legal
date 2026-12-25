@@ -29,7 +29,8 @@ Free: run them by hand. Premium: they can run on a schedule (see [**Automatic tr
 - You need **Run the train** or **Run Guardian rotation** (officers by default).
 - Eligible: active players not on leave, with **confirmed attendance** at recent events.
 - **New server, or a small league?** Seats nobody qualifies for stay empty. Fill them yourself (below).
-- **Conductor:** the strongest players take turns. **Carriages:** everyone else, by their seat preference in `/my-profile`.
+- **Conductor:** only your **Conductor reserve**, whoever has waited longest first. The reserve is your 15 strongest players, or everyone at a minimum power you set (Premium). See [**Guardian cities and eligibility**](/guides/guardian-cities/).
+- **Carriages:** everyone else, by their seat preference in `/my-profile`.
 - **Guardian:** each city gets a Banker, an Architect and a Researcher alongside its city guardian.
 - Which events count, and rotating cities, are set in [**Guardian cities and eligibility**](/guides/guardian-cities/).
 
@@ -65,7 +66,8 @@ Running it again on the same day replaces that train (it asks first). **Edit tra
 
 ## Troubleshooting
 
-- **A player is never picked.** They need saved attendance at recent events and can't be on leave. **👥 Who can be picked** shows your rules. They may also have had their turn this cycle.
+- **A player is never picked.** They need saved attendance at recent events and can't be on leave. **👥 Who can be picked** shows your rules. They may also have had their turn this cycle, or be in the Conductor reserve, who don't ride in carriages.
+- **The same players keep being Conductor.** Your reserve is small. Under **👥 Who can be picked**, lower the minimum power or raise the number of players (Premium).
 - **It says today's run is already done.** Press **Pick new players** to replace it. To change one seat or post, use **Edit train** or **Edit Guardians** on the post instead.
 
 Questions? Ask on the Alagos support server.
