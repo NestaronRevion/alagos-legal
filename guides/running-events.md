@@ -35,7 +35,7 @@ An event is a post members sign up for: a raid, a match, a meeting. You make it 
 
 ## How to create one
 
-1. Press **🆕 New event** on the officer panel. Give it a **title**, pick the **day**, and type a **time** (`8:00 PM` or `20:00`). You can add a description.
+1. Press **🆕 New event** on the officer panel. Give it a **title** and a **Date / Time**, like `Friday 8 PM`, `tomorrow 20:00` or `Feb 14 8 PM`. You can add a description.
 2. **Ready to post** shows your event. Members can't see it yet.
 3. To add a limit, roles, a reminder or anything else, press **✏️ More settings**. **👁️ Preview** shows you the post as members will see it.
 4. Press **📢 Post event**.
