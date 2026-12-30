@@ -26,6 +26,7 @@ Alagos makes its channels for you, in an **Alagos** category, with the right per
 
 - **#audit-log**: problems an admin must fix. Admins and the owner see it.
 - **#officer-log**: game and event problems, reports and alerts. Officers, admins and the owner see it.
+- **#officers**: your officer panel. It's made during setup and is your Officer Log too.
 - **#events**: event posts. Everyone reads it; members answer with the buttons.
 - **#announcements**: scheduled announcements. Everyone reads it.
 - **#claim-requests** and **#feedback**: officers, admins and the owner see them.
@@ -37,7 +38,7 @@ Alagos needs the **Manage Channels** permission. If it's missing, the button sho
 
 ## How to set it up
 
-1. When Alagos asks where your first event should post, press **🪄 Make a channel for me**. For the others, run `/setup` → **⚙️ More options**.
+1. When Alagos asks where your first event should post, press **🪄 Make a channel for me**. For your officer panel, press **🪄 Make a private channel**.
 2. For the rest, open **⚙️ More options** → the channels step, press **🪄 Make channels** and tick the ones you want.
 
 You can rename the channels or move the category.

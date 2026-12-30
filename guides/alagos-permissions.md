@@ -31,6 +31,7 @@ What each permission Alagos asks for is used for. Alagos is never an administrat
 - **Manage Roles**: role panels and event roles. Alagos's role must be above the roles it gives.
 - **Manage Channels**: making its own channels, when you ask.
 - **Manage Messages**: clearing old event posts, when you ask.
+- **Pin Messages**: pinning your officer panel.
 - **Mention Everyone**: so an event can ping any role.
 - **Use External Emoji**: your server's emoji.
 - **View Audit Log**: to see who added Alagos, so setup goes to them.

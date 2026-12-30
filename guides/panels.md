@@ -31,8 +31,12 @@ Two messages with buttons, so people press a button instead of typing commands.
   - Your game's buttons. DC Dark Legion: **🏙️ Gotham**, **⚡ Krypton Rush**, **🚂 Train** and **🛡️ Guardian**.
   - **📊 Reports** and **⚙️ Settings**. **💰 Loot** and **🏆 Championships** appear once you use them.
 - Each button opens privately, and shows only what that person may use.
+- A game you add later puts its buttons on the officer panel by itself.
+- `/panel` opens your panel anywhere, and only you see it.
 
 ## How to set it up
+
+Setup makes your officer panel: run `/setup` if you haven't yet. To add the member panel or change either one:
 
 1. Open `/guild-settings show` → **Panels**.
 2. For each panel, pick the channel and tick the buttons you want.
