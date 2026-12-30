@@ -32,7 +32,7 @@ Sets up a game Alagos doesn't have, for your server only: members sign up by cla
 
 ## How to set it up
 
-1. Run `/setup`, go to **Your game** and pick **🛠️ Custom game**. Already set up? Open `/guild-settings show` → **Games** → **🛠️ Custom game**.
+1. Open `/guild-settings show` → **Games** → **🛠️ Custom game**. It's also in **🧭 Next steps** after your first event.
 2. Type your game's name.
 3. Press **Roles**: one a line with how many an event needs, such as `Tank: 2`.
 4. Press **Classes**: one a line with the roles it can play, such as `Crusader: Tank, Damage`.

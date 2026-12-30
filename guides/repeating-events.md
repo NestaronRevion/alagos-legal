@@ -60,7 +60,7 @@ Each week appears as its own post. See [**Creating an event**](/guides/running-e
 ## Troubleshooting
 
 - **My repeating event says ⏸️ paused.** Free has 1 repeating event, and the others pause when Premium ends. Subscribe to start them again, or see [**What you keep on Free**](/guides/what-you-keep/) to choose which one runs.
-- **This week's event wasn't posted.** The reason is in your Officer Log or Problems channel. Fix it, then open the event from `/event-list` and press **📢 Post event** on the **✅ Review** tab.
+- **This week's event wasn't posted.** The reason is in your Officer Log or Problems channel, or in a DM to the server owner if you have neither. Fix it, then open the event from `/event-list` and press **📢 Post event** on the **✅ Review** tab.
 - **The event moved by an hour when the clocks changed.** Open its **Schedule** tab and set **When the clocks change…**
 - **There is no Post event button on my series.** It says **Already running** because Alagos posts each event by itself. The button opens the latest post.
 - **I only want to miss one week.** Use **⏭️ Skip a week**. Cancelling the series ends every week after it.

@@ -25,7 +25,7 @@ Tells Alagos which of your channels to use for events, logs, claims and feedback
 ## How it works
 
 - **Officer Log**: problems an officer can fix, and reports. Set this first.
-- **Problems channel**: problems only an admin can fix. Keep it to admins.
+- **Problems channel**: problems only an admin can fix. Keep it to admins. None set? Serious ones go to the server owner by DM.
 - **Events channel**: where new events are posted.
 - **Event Reminder**: where reminders go (else the event's channel).
 - **Announcements**: where a new scheduled announcement starts.
