@@ -38,7 +38,7 @@ An event is a post members sign up for: a raid, a match, a meeting. You make it 
 1. Press **🆕 New event** on the officer panel. Give it a **title** and a **Date / Time**, like `Friday 8 PM`, `tomorrow 20:00` or `Feb 14 8 PM`. You can add a description.
 2. **Ready to post** shows your event. Members can't see it yet.
 3. To add a limit, roles, a reminder or anything else, press **✏️ More settings**. **👁️ Preview** shows you the post as members will see it.
-4. Press **📢 Post event**.
+4. Press **📢 Post event**. In the editor, **💾 Save and post** does the same.
 
 You can also run `/event-create`. Its day can be `Friday`, `tomorrow`, `Dec 26` or `2026-12-26`.
 
@@ -55,7 +55,7 @@ On the **Sign-ups** tab:
 
 ### Editing
 
-On the officer panel, open **📅 Event management** → **🗓️ Upcoming events** and pick an event. Or press **✏️ Edit event** under its post. Saving updates the post.
+On the officer panel, open **📅 Event management** → **🗓️ Upcoming events** and pick an event. Or press **✏️ Edit event** under its post. Saving updates the post, or posts the event if it isn't posted yet. A repeating event posts itself instead (see [**Repeating, skipping and cancelling**](/guides/repeating-events/)).
 
 ## What you'll see and where to get help
 
@@ -65,7 +65,7 @@ See [**Event templates**](/guides/event-templates/), [**Role slots**](/guides/ro
 
 ## Troubleshooting
 
-- **I made an event, but it isn't in the channel.** It's saved but not posted, so members can't see it. Open it from **🗓️ Upcoming events**, go to **✅ Review** and press **📢 Post event**.
+- **I made an event, but it isn't in the channel.** It isn't posted yet, so members can't see it. Open it from **🗓️ Upcoming events**, go to **✅ Review** and press **📢 Post event**.
 - **The event shows the wrong time.** Check the timezone in `/guild-settings show` → **Server setup**. Events you made before changing it keep their time, so edit those.
 - **Nobody was pinged.** Pick the role to ping on the event's **Notifications** tab.
 
