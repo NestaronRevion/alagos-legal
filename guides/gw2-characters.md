@@ -29,7 +29,7 @@ Add your characters once, then sign up by the role you're playing.
 
 ## How to sign up
 
-1. Open `/my-profile`, then the Guild Wars 2 tab.
+1. Open `/my-profile`, then **Games** → **Guild Wars 2**.
 2. Press **My characters**, then **➕ Add my character**.
 3. Give its **name** and **profession**.
 4. Open the character and pick the **build** you play, and a second build if you have one.

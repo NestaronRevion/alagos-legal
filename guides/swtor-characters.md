@@ -30,7 +30,7 @@ Add your characters once. Alagos then signs you up with the right one.
 
 ## How to sign up
 
-1. Open `/my-profile`, then the SWTOR tab.
+1. Open `/my-profile`, then **Games** and your game's tab.
 2. Press **My characters**, then **➕ Add my character**.
 3. Give its **name**, **server** and **Combat Style**.
 4. Open the character and pick your **Discipline**, and an **off-Discipline** if you play one.

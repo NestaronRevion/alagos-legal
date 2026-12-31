@@ -42,7 +42,7 @@ Press **Edit** beside these, list your old leagues (separated by commas) and pic
 
 ### Your characters
 
-1. Open your game's tab and press **Open** beside **My characters**.
+1. Press **Games**, pick your game, and press **Open** beside **My characters**.
 2. Pick one, then **✏️ Edit** or **⭐ Make my main**.
 3. Not on the roster yet? The **About me** tab may offer **Add my character**.
 

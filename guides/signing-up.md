@@ -59,7 +59,7 @@ Your calendar doesn't change by itself. If the event moves and you're signed up,
 
 - **I have the event twice in my calendar.** Some calendars add the updated file as a new entry. Delete the one with the old time.
 - **Discord says "This interaction failed".** Wait a few seconds and press the button again. If it keeps happening, tell an officer.
-- **It says I need a character.** Run `/my-profile`, open your game's tab, then **My characters**, and add one. No button to add one? Ask an officer. Then sign up again.
+- **It says I need a character.** Run `/my-profile`, press **Games**, then **My characters**, and add one. No button to add one? Ask an officer. Then sign up again.
 - **The sign-up buttons are gone or don't work.** Sign-ups have closed, or the event has started or was cancelled. Ask an officer.
 
 Questions? Ask on the Alagos support server.

@@ -31,7 +31,7 @@ Add your characters once. Alagos then signs you up with the right one.
 
 ## How to sign up
 
-1. Open `/my-profile`, then the WoW tab.
+1. Open `/my-profile`, then **Games** and your WoW version's tab.
 2. Press **My characters**, then **➕ Add my character**.
 3. Give its **name**, **realm** and **class**. Add its **item level** and a **logs link** if you like.
 4. Open the character and pick your **main spec**, and **off-spec** if you play one.
