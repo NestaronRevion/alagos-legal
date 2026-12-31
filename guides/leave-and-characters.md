@@ -55,7 +55,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/my-profile/"><span>◀ Before</span>Your profile and notifications</a><a class="next" href="/guides/anonymous-feedback/"><span>Next ▶</span>Anonymous feedback</a></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/my-profile/"><span>◀ Before</span>Your profile and notifications</a><a class="next" href="/guides/events-and-rewards/"><span>Next ▶</span>Your events and rewards</a></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>

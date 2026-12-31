@@ -57,7 +57,7 @@ Questions? Ask on the Alagos support server.
 
 </div>
 <div class="wrap">
-  <nav class="guide-nav"><a class="prev" href="/guides/leave-and-characters/"><span>◀ Before</span>Leave and your characters</a><span></span></nav>
+  <nav class="guide-nav"><a class="prev" href="/guides/events-and-rewards/"><span>◀ Before</span>Your events and rewards</a><span></span></nav>
   <p class="note">The same guide is in Alagos: type <code>/help</code> in your server. Questions: the <a href="/support">support server</a>.</p>
 </div>
 </main>
