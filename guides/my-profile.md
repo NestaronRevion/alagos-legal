@@ -33,7 +33,7 @@ description: "Your profile, the messages Alagos sends you, and your loot points.
 ## How to use it
 
 1. Run `/my-profile`, or press **My profile** on the member panel.
-2. On **Notifications**, press a message's button to turn it on (✅) or off (❌).
+2. On **Notifications**, press **Turn off** or **Turn on** beside a message. The tabs and **Next ▶** show the rest.
 3. **🌙 Quiet hours**: press **Set quiet hours** and give two times, such as 22:00 and 08:00.
 4. **⏸️ Pause all** stops every message until you press **▶ Resume**.
 5. Your DMs must be open: right-click the server icon → **Privacy Settings** → turn on **Direct Messages**.
