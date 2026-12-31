@@ -30,6 +30,8 @@ description: "Your profile, the messages Alagos sends you, and your loot points.
 - Not claimed your character yet? You can still set notifications. The rest needs [**Claiming your character**](/guides/claiming/) first.
 - Officers keep your active status and game details such as power or rank. Ask one if something's wrong.
 
+![My profile](/guides/images/member-profile-core.png)
+
 ## How to use it
 
 1. Run `/my-profile`, or press **My profile** on the member panel.
@@ -38,12 +40,16 @@ description: "Your profile, the messages Alagos sends you, and your loot points.
 4. **⏸️ Pause all** stops every message until you press **▶ Resume**.
 5. Your DMs must be open: right-click the server icon → **Privacy Settings** → turn on **Direct Messages**.
 
+![The Notifications tab](/guides/images/member-profile-notifications.png)
+
 Each message has a button to stop that kind, such as **Stop event reminder DMs**.
 
 ## What you'll see and where to get help
 
 - **Loot points**: the **About me** tab shows your balance in each pool. **Loot history** shows every line and the items you got.
 - **Games** → **DC Dark Legion**: your power and rank, **Train seats** and **Events and Krypton Rush times**.
+
+![The game tab](/guides/images/member-profile-game.png)
 
 Going on leave and your alts: see [**Leave and your characters**](/guides/leave-and-characters/). Your upcoming events and loot: see [**Your events and rewards**](/guides/events-and-rewards/).
 

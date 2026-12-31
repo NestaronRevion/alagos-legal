@@ -39,6 +39,8 @@ Two buttons on the member panel: **📅 My events** and **🎁 My rewards**. Onl
 2. Press an event's title to open its post. Sign up or change your answer there.
 3. For points, open **🎁 My rewards** and press **📜 Points history** to see where they came from.
 
+![My rewards](/guides/images/member-rewards.png)
+
 ### Your team in DC Dark Legion
 
 1. Open **📅 My events** and find the Gotham event. Once the teams are posted, your team is under it.
