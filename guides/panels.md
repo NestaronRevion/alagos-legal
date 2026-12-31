@@ -29,7 +29,7 @@ Two messages with buttons, so people press a button instead of typing commands.
   - **Events**: **🆕 New event**, **📅 Event management** (upcoming events, attendance, past events, templates) and **📢 Announcements**.
   - **Member management**: **👥 Roster** (with the character claims) and **💬 Read feedback**.
   - Your game's buttons. DC Dark Legion: **🏙️ Gotham**, **⚡ Krypton Rush**, **🚂 Train** and **🛡️ Guardian**.
-  - **📊 Reports** and **⚙️ Settings**. **💰 Loot** and **🏆 Championships** appear once you use them.
+  - **📊 Reports** and **⚙️ Settings**. **💰 Loot** and **🏆 Championships** appear once you use them. **🗳️ Vote for Alagos** (on top.gg) is last.
 - Each button opens privately, and shows only what that person may use.
 - A game you add later puts its buttons on the officer panel by itself.
 - `/panel` opens your panel anywhere, and only you see it.
