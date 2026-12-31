@@ -24,7 +24,7 @@ description: "Your profile, the messages Alagos sends you, and your loot points.
 
 ## How it works
 
-- **About me** tab: your attendance over the last 30 days, leave, previous leagues and referral.
+- **About me** tab: your attendance over the last 30 days (**See events** lists them), leave, previous leagues and referral.
 - **A tab for your game**, if your server plays one Alagos supports.
 - **Notifications** tab: which messages Alagos DMs you. All start **on**: event reminders, event moved or cancelled, off the bench or waitlist, claim decisions, problems fixed, and (DC Dark Legion) train seat, Guardian post and your Gotham team.
 - Not claimed your character yet? You can still set notifications. The rest needs [**Claiming your character**](/guides/claiming/) first.
@@ -33,8 +33,8 @@ description: "Your profile, the messages Alagos sends you, and your loot points.
 ## How to use it
 
 1. Run `/my-profile`, or press **My profile** on the member panel.
-2. On **Notifications**, press **✏️ Choose notifications** to pick what you get.
-3. **🌙 Quiet hours**: press **Change** and give two times, such as 22:00 and 08:00.
+2. On **Notifications**, press a message's button to turn it on (✅) or off (❌).
+3. **🌙 Quiet hours**: press **Set quiet hours** and give two times, such as 22:00 and 08:00.
 4. **⏸️ Pause all** stops every message until you press **▶ Resume**.
 5. Your DMs must be open: right-click the server icon → **Privacy Settings** → turn on **Direct Messages**.
 
