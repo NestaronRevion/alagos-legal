@@ -33,6 +33,14 @@ An event is a post members sign up for: a raid, a match, a meeting. You make it 
   - **Notifications**: a reminder, a role to ping, and a temporary role (Premium).
   - **✅ Review**: everything you set, to check before posting. ✏️ marks what isn't saved yet.
 
+![The Details tab](/guides/images/events-editor-core.png)
+
+![The Schedule tab](/guides/images/events-editor-schedule.png)
+
+![The Sign-ups tab](/guides/images/events-editor-signups.png)
+
+![The Notifications tab](/guides/images/events-editor-notifications.png)
+
 ## How to create one
 
 1. Press **🆕 New event** on the officer panel. Give it a **title** and a **Date / Time**, like `Friday 8 PM`, `tomorrow 20:00` or `Feb 14 8 PM`. You can add a description.
@@ -58,6 +66,10 @@ On the **Sign-ups** tab:
 On the officer panel, open **📅 Event management** → **🗓️ Upcoming events** and pick an event. Or press **✏️ Edit event** under its post. Saving updates the post, or posts the event if it isn't posted yet. A repeating event posts itself instead (see [**Repeating, skipping and cancelling**](/guides/repeating-events/)).
 
 ## What you'll see and where to get help
+
+![A posted event](/guides/images/events-post.png)
+
+![The event list](/guides/images/events-list.png)
 
 Members sign up from the post (see [**Signing up for events**](/guides/signing-up/)).
 

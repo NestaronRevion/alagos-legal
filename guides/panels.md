@@ -45,6 +45,8 @@ Setup makes your officer panel: run `/setup` if you haven't yet. To add the memb
 
 ## What you'll see and where to get help
 
+![A member panel](/guides/images/panel-member.png)
+
 ![An officer panel](/guides/images/panel-officer.png)
 
 Want your own buttons? See [**Custom panels**](/guides/custom-panels/).

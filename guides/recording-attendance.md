@@ -35,11 +35,17 @@ A player only gets credit for an event once an officer confirms they were there.
 2. Tick who came (below).
 3. Press **✅ Finish & Save**.
 
+![The attendance panel](/guides/images/attendance-hub.png)
+
 ### Ticking names
 
 **Name ranges.** Buttons like `A–Ch · 12/41` open checkboxes for part of the alphabet. Tick or untick, then submit.
 
+![A range of names](/guides/images/attendance-range.png)
+
 **🔍 Find by name.** Type several names, separated by commas or new lines. Exact names are ticked; close matches come back as buttons. If two players share a name, pick the one who was there.
+
+![Find by name](/guides/images/attendance-find.png)
 
 **👥 Add the people who signed up** shows when someone who signed up isn't on your roster. Pick who to add, correct their names, and they're ticked for you.
 

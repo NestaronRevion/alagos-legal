@@ -37,6 +37,8 @@ Event posts show the time in your own timezone and who has signed up. You answer
 2. Changed your mind? Press a different one.
 3. **🔔 Reminders** on the confirmation turns off reminders for this event only. For every event, use `/my-profile`.
 
+![An event post](/guides/images/member-event-post.png)
+
 ### Add it to your calendar
 
 1. Press **📅 Add to calendar** on the event post.
@@ -48,6 +50,8 @@ Your calendar doesn't change by itself. If the event moves and you're signed up,
 
 1. Press your role's button, or **Sign up** and pick it.
 2. From the answer you can pick a **second choice**, choose **which character**, or **Withdraw**.
+
+![Signed up for a role](/guides/images/member-role-signup.png)
 
 ## What you'll see and where to get help
 
