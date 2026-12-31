@@ -29,7 +29,7 @@ Two buttons on the member panel: **📅 My events** and **🎁 My rewards**. Onl
   - **Not signed up**: events you can still answer.
   - **No sign-up needed**, and any you said you can't make.
   - **Recent**: events you attended in the last 7 days.
-- Its **Attendance** tab shows how many of each kind of event you attended in the last 30 days.
+- Its **Attendance** tab shows how many of each kind of event you attended, over 7, 30, 60 or 90 days, or **All**.
 - **🎁 My rewards** shows your points and items in each loot pool. In DC Dark Legion it also shows your Red Boxes. The button only appears if your server gives rewards.
 - Claim your character first to see your attendance, team and rewards.
 
